@@ -1,7 +1,7 @@
 ---
 title: Minelab Vanquish 60 Vs X Terra pro And Elite
-datePublished: 2026-12-06T15:07:00
-draft: true
+datePublished: 2026-11-29T16:52:00
+draft: false
 noindex: false
 topic: beginners
 tags:
