@@ -15,7 +15,7 @@ heroVideo: RjuvHH185nY
 summary: Taking a metal detector onto a beach before/after the summer rush is the ultimate test of both patience and machine capability. With fewer recent coin drops and rings on the sand, you are relying on tidal movement, winter erosion, and simultaneous multi-frequency performance to pull older targets out of mineralized wet salt.
 seo:
   title: Minelab Vanquish 560 Beach Metal Detecting Guide & Settings (UK)
-  description: Join Minelab Detexpert Paul Cee on a UK beach metal detecting hunt with the Minelab Vanquish 560 before summer crowds arrive. Includes Multi-IQ beach settings, sand scoop tips, and FAQ.
+  description: Minelab Detexpert Paul Cee UK beach metal detecting hunt with the Minelab Vanquish 560. Includes Multi-IQ beach settings, sand scoop tips, and FAQ.
   keywords: Minelab Vanquish 560, Minelab Vanquish 560 beach metal detecting, Minelab Vanquish 560 beach settings, Minelab Vanquish 560 review, beach metal detecting UK, Multi-IQ beach settings, best metal detector for wet sand, off season beach metal detecting, UK beach metal detecting rules
 ---
 
