@@ -25,9 +25,9 @@ seo:
 
 ## Minelab Vanquish 60 Series vs X-TERRA Pro & Elite: Which Detector Should You Buy?
 
-Choosing your first metal detector—or deciding on your first proper upgrade—used to mean sacrificing serious performance to keep costs down. Today, Minelab’s entry-level and mid-range line-ups give newcomers genuine waterproof capability, light weights, and pro-grade target separation right out of the box.
+Choosing your _first metal detector_—or deciding on your first proper upgrade—used to mean sacrificing serious performance to keep costs down. Today, Minelab’s entry-level and mid-range line-ups give newcomers genuine waterproof capability, light weights, and pro-grade target separation right out of the box.
 
-If you are weighing up the **[Minelab Vanquish 60 Series](/minelab-vanquish-60-series/)** **(360, 460, and 560)** against the [**X-TERRA Pro** and **X-TERRA Elite**](/minelab-x-terra/), the right choice comes down to three things: how much you want to spend, how much manual control you want to learn, and where you plan to swing your coil.
+If you are weighing up the **[Minelab Vanquish 60 Series](/minelab-vanquish-60-series/)** **(360, 460, and 560)** against the [**X-TERRA Pro** and **X-TERRA Elite**](/minelab-x-terra/), the right choice comes down to three things: What is your budget, how much manual control you want to learn, and where you plan to swing your coil.
 
 ***
 
