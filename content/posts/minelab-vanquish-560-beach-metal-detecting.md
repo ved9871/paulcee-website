@@ -34,11 +34,7 @@ In this field test, I took the **[Minelab Vanquish 560](/minelab-vanquish-60-ser
 
 ***
 
-## Watch the Full Vanquish 560 Beach Hunt
-
 ## 
-
-Watch the full session on YouTube to see how the Vanquish 560 handles real UK coastal conditions, target signals, and recovery techniques in real time:
 
 [![A Ring found metal detecting on the beach with a Minelab Vanquish 560](/img/blogs/560_ring1.webp "*small*Minelab Vanquish Ring find")](/minelab-vanquish-60-series/)
 
