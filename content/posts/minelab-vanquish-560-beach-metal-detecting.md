@@ -36,7 +36,7 @@ In this field test, I took the **[Minelab Vanquish 560](/minelab-vanquish-60-ser
 
 ## 
 
-[![A Ring found metal detecting on the beach with a Minelab Vanquish 560](/img/blogs/560_ring1.webp "*small*Minelab Vanquish Ring find")](/minelab-vanquish-60-series/)
+[![A Ring found metal detecting on the beach with a Minelab Vanquish 560](/img/blogs/560_ring1.webp "Minelab Vanquish Ring find")](/minelab-vanquish-60-series/)
 
 ***
 
@@ -99,7 +99,7 @@ Beach detecting is physically demanding, especially when digging in wet, collaps
 
 >   **Some beaches** have pebbles so in effect a sand scoop is not really the choice for this kind of beach as it will not filter out the pebbles.
 
-[![A Minelab Vanquish 560 on the beach next to a swagier sand scoop](/img/blogs/swagier-scoop1.webp "*small*Swagier Sand scoop in the Uk")](/swagier-scoop/)
+[![A Minelab Vanquish 560 on the beach next to a swagier sand scoop](/img/blogs/swagier-scoop1.webp "Swagier Sand scoop in the Uk")](/swagier-scoop/)
 
 - **Waterproof Pinpointer:** A rugged pinpointer like the **Minelab PRO-FIND 35** or **PRO-FIND 40** speeds up recovery when a small coin or earring drops out of your scoop into dark wet sand.
 
