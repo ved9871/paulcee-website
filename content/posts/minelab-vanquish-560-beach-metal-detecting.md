@@ -38,8 +38,6 @@ In this field test, I took the **[Minelab Vanquish 560](/minelab-vanquish-60-ser
 
 [![A Ring found metal detecting on the beach with a Minelab Vanquish 560](/img/blogs/560_ring1.webp "Minelab Vanquish Ring find")](/minelab-vanquish-60-series/)
 
-***
-
 ## Can You Actually Make Money Metal Detecting UK Beaches Before Summer?
 
 Every detectorist has heard stories of someone paying for their machine with a single gold ring or a pocketful of pound coins after a busy bank holiday weekend. Attempting the same thing outside peak summer is a very different challenge—and a far better measure of what a detector can really do.
