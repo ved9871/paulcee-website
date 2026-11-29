@@ -23,7 +23,7 @@ Discover the latest listings for metal detecting rallies, Metal Detecting weeken
 - **Real-Time Updates:** Check back frequently for schedule changes, weather updates, and event cancellations, especially during the winter season when ground conditions or heavy storms can lead to short-notice postponements.
 - _Note: Winter weather and heavy winds can occasionally cause ground conditions to become unsafe for vehicles, resulting in advanced or last-minute cancellations. Always check our cancellation tracker for alternative dates before traveling._
 - _I**f You Do Join A Metal Detecting Group, please mention us when you join.**_
-- _Disclaimer\*\*_ The information on this page is provided for general information only. Event details are supplied by third parties or public sources and may change without notice, including dates, venues, or precise locations, which may be amended at short notice by organisers.    _PAUL CEE_  **_does not_** organise or control these events and accepts no responsibility for their accuracy. Please contact event organisers directly to confirm full details and exact location before attending.
+- _Disclaimer_ The information on this page is provided for general information only. Event details are supplied by third parties or public sources and may change without notice, including dates, venues, or precise locations, which may be amended at short notice by organisers.    _PAUL CEE_  **_does not_** organise or control these events and accepts no responsibility for their accuracy. Please contact event organisers directly to confirm full details and exact location before attending.
 
 ***
 
