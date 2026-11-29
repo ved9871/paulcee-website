@@ -1,0 +1,10 @@
+{
+  "name": "Cleaning Kit",
+  "key": "cmd-cleaning-kit",
+  "path": "/finds-cleaning-kit",
+  "cat": "accessory",
+  "img": "/img/blogs/loxley-kit.webp",
+  "compare": [],
+  "match": "cleaning|finds",
+  "order": null
+}
