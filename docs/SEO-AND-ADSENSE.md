@@ -41,6 +41,15 @@ The new site uses clean URLs (`/minelab-manticore/`, `/blog/minelab-manticore-se
 
 If Paul prefers zero URL change, WordPress can keep the `.html` paths instead. Either way, no URL is ever left without a destination.
 
+## Core Web Vitals (layout shift)
+
+Search Console flagged CLS above 0.1 on mobile (first detected on the old site in 2020). Two causes, one on each side:
+
+- **Ours, fixed 30 Nov 2026.** Web fonts loaded with `display=swap`, so text reflowed when IBM Plex Sans / Zilla Slab arrived. `src/site.css` now declares metric-matched fallback faces (measured size-adjust, ascent and descent overrides for Arial/Roboto, Times/Georgia, Courier New), and the in-content ad container reserves 280px.
+- **AdSense Auto ads.** Auto ads insert up to 7 units into a mobile page after it has rendered; the page then pushes down as each fills. This is the larger share and is controlled in Paul's AdSense account: Ads → By site → paulcee.co.uk → Edit → lower the **Ad load** slider, or turn off "In-page" formats and keep Anchor/Vignette. We cannot change it from the code.
+
+Field data (CrUX) is a 28-day window, so the Search Console status updates a few weeks after a change; press "Validate fix" once and let it run.
+
 ## Keeping search engines up to date
 
 - **Sitemap.** The production build writes `/sitemap.xml` (every indexable page, posts with their last-modified date). It is referenced from `robots.txt` and should be submitted once in Google Search Console and Bing Webmaster Tools; after that nothing needs resubmitting. Google only reads this file, there is no push channel for ordinary pages.

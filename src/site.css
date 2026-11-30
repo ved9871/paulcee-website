@@ -26,9 +26,9 @@
   --focus: #1f5fbf;
   --shadow: 0 1px 2px rgba(26, 24, 22, .06), 0 8px 24px -12px rgba(26, 24, 22, .22);
 
-  --f-display: "Zilla Slab", Georgia, serif;
-  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --f-display: "Zilla Slab", "Zilla Slab Fallback", "Zilla Slab Fallback 2", Georgia, serif;
+  --f-body: "IBM Plex Sans", "Plex Sans Fallback", "Plex Sans Fallback 2", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", "Plex Mono Fallback", ui-monospace, Consolas, monospace;
 
   --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
   --r-1: 6px; --r-2: 10px; --r-3: 16px;
@@ -52,6 +52,13 @@
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 88px; }
+/* Fallback fonts with the web fonts' metrics (measured: width ratio, ascent, descent), so text set in the system
+   font before the web font arrives takes exactly the same space and nothing jumps (Core Web Vitals CLS). */
+@font-face { font-family: "Plex Sans Fallback"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 101%; ascent-override: 103%; descent-override: 28%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Sans Fallback 2"; src: local("Roboto"); size-adjust: 110%; ascent-override: 103%; descent-override: 28%; line-gap-override: 0%; }
+@font-face { font-family: "Zilla Slab Fallback"; src: local("Times New Roman"), local("Times"); size-adjust: 102.7%; ascent-override: 94%; descent-override: 26%; line-gap-override: 0%; }
+@font-face { font-family: "Zilla Slab Fallback 2"; src: local("Georgia"); size-adjust: 85.4%; ascent-override: 94%; descent-override: 26%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Mono Fallback"; src: local("Courier New"); size-adjust: 100%; ascent-override: 103%; descent-override: 28%; line-gap-override: 0%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.65 var(--f-body); overflow-x: hidden; }
 img, svg, video, iframe { max-width: 100%; }
 img { height: auto; display: block; }
@@ -258,7 +265,9 @@ svg { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-wi
 .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* ad slots */
-.ad { margin: var(--s-6) 0; min-height: 120px; }
+/* Space is reserved before the ad arrives, so content below it doesn't move (CLS) */
+.ad { margin: var(--s-6) 0; min-height: 280px; }
+.ad ins.adsbygoogle { display: block; min-height: 280px; }
 .ad--preview { display: grid; place-content: center; gap: 4px; text-align: center; border: 1.5px dashed var(--line); border-radius: var(--r-2); color: var(--muted); font-size: .8125rem; background: repeating-linear-gradient(135deg, transparent 0 10px, color-mix(in srgb, var(--line) 35%, transparent) 10px 11px); }
 .ad--preview .mono { color: var(--brass); }
 .sidebar .ad { min-height: 250px; margin: 0; }
