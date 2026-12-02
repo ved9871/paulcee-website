@@ -33,7 +33,7 @@ export const NAV = [
   {
     label: 'Guides', groups: [
       { title: 'Getting started', items: [['beginners-guide-to-metal-detecting', "Beginner's guide"], ['top-5-beginners-metal-detectors', 'Top 5 beginner detectors'], ['old-maps-for-metal-detecting', 'Researching with old maps'], ['links', 'Permissions & useful links']] },
-      { title: 'Gear I use', items: [['detecting-accessories', 'Detecting accessories'], ['sand-scoops-for-metal-detecting', 'Sand scoops'], ['swagier-scoop', 'Swagier scoop'], ['emite-r-sand-scoops', 'Emite-R scoops'], ['evolution-spade', 'Evolution spade'], ['anderson-carbon-fibre-shafts', 'Anderson carbon shafts'], ['coiltek-nox-18-inch-coil', 'Coiltek NOX 18" coil']] },
+      { title: 'Gear I use', items: [['detecting-accessories', 'Detecting accessories'], ['swagier-scoop', 'Swagier scoop'], ['emite-r-sand-scoops', 'Emite-R scoops'], ['coiltek-nox-18-inch-coil', 'Coiltek NOX 18" coil']] },
     ],
   },
   {

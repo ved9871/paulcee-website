@@ -174,7 +174,7 @@ const icon = {
 // Editors can delete pages in the CMS. Menu entries pointing at a page that no longer exists are dropped
 // (with a warning) instead of becoming dead links that would fail the link check and block the deploy.
 for (const n of NAV) for (const g of n.groups || []) {
-  g.items = g.items.filter(([s]) => pages[s] || ROUTES.active[s] || console.warn(`WARN menu: "${n.label} › ${g.title}" link to missing page "${s}" dropped (page deleted in the CMS?)`));
+  g.items = g.items.filter(([s]) => pages[s] || console.warn(`WARN menu: "${n.label} › ${g.title}" entry "${s}" dropped (page deleted in the CMS${ROUTES.active[s] ? ', old address redirects' : ''})`));
 }
 const NAV_ALL = [...NAV.slice(0, 3), { label: 'Videos', href: 'videos/' }, ...NAV.slice(3)];
 
