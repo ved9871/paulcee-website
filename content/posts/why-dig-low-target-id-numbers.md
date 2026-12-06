@@ -1,7 +1,7 @@
 ---
 title: Why Dig Low Target Id Numbers
 datePublished: 2026-12-06T13:11:00
-draft: true
+draft: false
 noindex: false
 topic: beginners
 tags:
@@ -23,7 +23,7 @@ seo:
 
 # Why You Should Always Dig Minelab Target IDs Over 0
 
-On most Minelab metal detectors—such as the **Vanquish**, **X-TERRA**, and **Equinox** series—the Target ID scale splits cleanly at zero: negative numbers (`-9` to `0`) indicate ferrous iron, while positive numbers (`1` and above) point to non-ferrous targets. (If you are running a newer Vanquish model, you can see how I set up discrimination and tone breaks in my [Minelab Vanquish 60 settings guide](/minelab-vanquish-60-settings/).)
+On most Minelab metal detectors—such as the **Vanquish**, **X-TERRA**, and **Equinox** series—the Target ID scale splits cleanly at zero: negative numbers (`-19` to `0`) indicate ferrous iron, while positive numbers (`1` and above) point to non-ferrous targets. (If you are running a newer Vanquish model, you can see how I set up discrimination and tone breaks in my [Minelab Vanquish 60 settings guide](/minelab-vanquish-60-settings/).)
 
 It is tempting to notch out those low single digits (`1` to `8`) to skip small scraps of foil and pull-tabs. In the field, though, digging anything registering a repeatable non-ferrous signal above `0` is one of the smartest habits you can build. Here is why those borderline low numbers hold some of your best finds—how the **Minelab Manticore** (especially in **All Terrain Low Conductors**) handles them differently, and how to deal with "coke" along the way.
 
@@ -39,7 +39,7 @@ If you swing a **Minelab Manticore**, you will never see negative Target ID numb
 
 - **Red Visual Indicators:** When a target falls inside your Ferrous Limits, the Manticore displays a **red line underneath Black Target ID number** (or **RED Target ID numbers**, **_[if selected in your settings](/manticore-settings/)_**).
 - **Hearing Iron in All Metal Mode:** With standard discrimination active, targets inside your Ferrous Limits are silenced. When you switch into **All Metal Mode**, you hear the ferrous audio response alongside that red visual indicator—allowing you to judge whether a low `1–10` number is true iron or a good non-ferrous target sitting just outside the ferrous boundary.
-- **Why All Terrain Low Conductors Shines Here:** If you are specifically hunting small gold, cut hammered silver, or tiny non-ferrous relics, running the Manticore in **All Terrain Low Conductors** uses a higher detecting frequency and enhances the response on low-conductive targets right at the bottom end of the `0–99` scale. Because this mode detects low conductors better, setting your **Custom Ferrous Limits** properly (and checking borderline signals in **All Metal Mode**) is essential so you get crisp separation between tiny non-ferrous finds and ground clutter like coke. For my full breakdown of Ferrous Limits, audio profiles, and search modes, check out my [Minelab Manticore settings guide](manticore-settings/).
+- **Why All Terrain Low Conductors Shines Here:** If you are specifically hunting small gold, cut hammered silver, or tiny non-ferrous relics, running the Manticore in **All Terrain Low Conductors** uses a higher detecting frequency and enhances the response on low-conductive targets right at the bottom end of the **_`Target Id`_** scale. Because this mode detects low conductors better, setting your **Custom Ferrous Limits** properly (and checking borderline signals in **All Metal Mode**) is essential so you get crisp separation between tiny non-ferrous finds and ground clutter like coke. For my full breakdown of Ferrous Limits, audio profiles, and search modes, check out my [Minelab Manticore settings guide](manticore-settings/).
 
 ***
 
@@ -129,9 +129,11 @@ Coke is burnt coal residue containing dense carbon, which is electrically conduc
 
 ![Minelab Vanquish 540 laying on a grass field by a stream](/img/vnaquish-red.webp "Minelab Vanquish low target id numbers")
 
- Not all negative-scale Minelab detectors use the same number range above zero, which affects where low-conductive targets sit: 
+####  Not all negative-scale Minelab detectors use the same number range above zero, which affects where low-conductive targets sit: 
 
 - **Narrower \`-9\` to \`+40\` Scale (**[**Vanquish 340/440/540**](/minelab-vanquish-40-series/) **& Equinox 600/800):** Because these earlier Multi-IQ models compress all non-ferrous targets into just \`1\` to \`40\`, low-conductive items—such as fine gold chains, sub-gram nuggets, and tiny cut hammered silver—sit much closer to zero, often registering between **\`1\` and \`5\`**. 
-- **Expanded Scale (Vanquish 60 Series, X-TERRA Pro/Elite & Equinox 700/900):** Newer Minelab models use an expanded high-resolution scale (up to `+99`), which stretches out the mid range. A tiny gold or cut silver target that hits \`2\` or \`3\` on an Equinox 800 or Vanquish 540 will often read higher—around **\`5\` to \`15\`**—on the newer range. Regardless of which scale your detector uses, **anything repeatable above \`0\` is still non-ferrous**—just keep in mind that \`1\` to \`4\` on a Vanquish 40 series or Equinox 600/800 covers a much wider slice of small gold and silver than \`1\` to \`4\` on the newer expanded-scale Minelab Metal Detectors.
+- **Expanded Scale (Vanquish 60 Series, X-TERRA Pro/Elite & Equinox 700/900):** Newer Minelab models use an expanded high-resolution scale (up to `+99`), which stretches out the mid range. A tiny gold or cut silver target that hits \`2\` or \`3\` on an Equinox 800 or Vanquish 540 will often read higher—around **\`5\` to \`15\`**—on the newer range. Regardless of which scale your detector uses, **anything repeatable above \`0\` is still non-ferrous**—just keep in mind that \`1\` to \`4\` on a Vanquish 40 series or Equinox 600/800 covers a much wider slice of small gold and silver than \`1\` to \`4\` on the newer expanded-scale Minelab Metal Detectors. 
+
+> "If you Are Upgrading from a pervious Model of detector and Dig by numbers then this new ID scale will have to be learnt once again."
 
 {{youtube id="GVdLppIdjpw" title="Why you should dig low target ID Numbers"}}
