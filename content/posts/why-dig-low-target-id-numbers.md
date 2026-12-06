@@ -17,7 +17,7 @@ heroVideo: ''
 summary: Learn why digging Target IDs over 0 on your Minelab uncovers small gold and hammered silver—plus how Manticore Ferrous Limits and coke work in All Metal.
 seo:
   title: Why You Should Dig Minelab Low Target IDs Explained
-  description: Learn why digging Low positive Target IDs on Minelab metal detectors like the Vanquish, X-TERRA, Equinox, and Manticore uncovers small gold, hammered coins, and manticore ferrous limits
+  description: Learn why digging Low positive Target IDs on Minelab metal detectors, Vanquish, X-TERRA, Equinox, and Manticore, small gold, hammered coins, and manticore ferrous limits.
   keywords: Minelab Target ID over 0, digging positive target IDs Minelab, Minelab Manticore All Terrain Low Conductors, Minelab Manticore ferrous limits, Minelab coke reading, Minelab All Metal mode
 ---
 
