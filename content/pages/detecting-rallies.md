@@ -7,7 +7,7 @@ showEvents: true
 seo:
   title: Detecting Rallies & Events
   description: The Best Metal Detecting Rally and Weekend Metal Detecting events in the UK and worldwide. The latest dates updates
-  keywords: Metal detecting rallies 2027, UK metal detecting events, detecting weekends, treasure hunting rallies, Minelab 500 rally, UK History Finders, metal detecting holidays, detecting digs UK
+  keywords: Metal detecting rallies 2027, UK metal detecting events, detecting weekends, metal detecting weekend, Minelab 500 rally, metal detecting rally, metal detecting holidays, detecting rally
 ---
 
 ## **Welcome to the Ultimate Guide for Metal Detecting Events & Rallies**
