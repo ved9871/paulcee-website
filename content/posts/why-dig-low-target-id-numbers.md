@@ -39,7 +39,7 @@ If you swing a **Minelab Manticore**, you will never see negative Target ID numb
 
 - **Red Visual Indicators:** When a target falls inside your Ferrous Limits, the Manticore displays a **red line underneath Black Target ID number** (or **RED Target ID numbers**, **_[if selected in your settings](/manticore-settings/)_**).
 - **Hearing Iron in All Metal Mode:** With standard discrimination active, targets inside your Ferrous Limits are silenced. When you switch into **All Metal Mode**, you hear the ferrous audio response alongside that red visual indicator—allowing you to judge whether a low `1–10` number is true iron or a good non-ferrous target sitting just outside the ferrous boundary.
-- **Why All Terrain Low Conductors Shines Here:** If you are specifically hunting small gold, cut hammered silver, or tiny non-ferrous relics, running the Manticore in **All Terrain Low Conductors** boosts sensitivity and enhances the audio response on low-conductive targets right at the bottom end of the `0–99` scale. Because this mode pushes low conductors harder, setting your **Custom Ferrous Limits** properly (and checking borderline signals in **All Metal Mode**) is essential so you get crisp separation between tiny non-ferrous finds and ground clutter like coke. For my full breakdown of Ferrous Limits, audio profiles, and search modes, check out my [Minelab Manticore settings guide](manticore-settings/).
+- **Why All Terrain Low Conductors Shines Here:** If you are specifically hunting small gold, cut hammered silver, or tiny non-ferrous relics, running the Manticore in **All Terrain Low Conductors** uses a higher detecting frequency and enhances the response on low-conductive targets right at the bottom end of the `0–99` scale. Because this mode detects low conductors better, setting your **Custom Ferrous Limits** properly (and checking borderline signals in **All Metal Mode**) is essential so you get crisp separation between tiny non-ferrous finds and ground clutter like coke. For my full breakdown of Ferrous Limits, audio profiles, and search modes, check out my [Minelab Manticore settings guide](manticore-settings/).
 
 ***
 
@@ -95,7 +95,7 @@ If you detect on UK farmland, old footpaths, or Victorian sites, you will eventu
 
 ## A Simple Rule of Thumb in the Field
 
-When you get a low non-ferrous signal above `0` (with no red ferrous line or red ID numbers on the Manticore), sweep over it from **two perpendicular directions** forming an `+` over the target. If the Target ID repeats cleanly with a crisp audio response—even if it occasionally blips toward iron—dig it. Every seasoned detectorist knows that small gold and cut silver sound identical to foil until they are sitting in your hand.
+When you get a low non-ferrous signal above `0` (with no red ferrous line or red ID numbers on the Manticore), sweep over it from **two perpendicular directions** forming an `+` over the target. If the Target ID repeats cleanly with a crisp audio response—even if it occasionally blips toward iron—dig it. Every seasoned detectorist knows that **small gold and cut silver** sound **identical to foil** until they are sitting in your hand.
 
 ***
 
@@ -103,11 +103,11 @@ When you get a low non-ferrous signal above `0` (with no red ferrous line or red
 
 ### Do all Minelab detectors show negative Target IDs for iron?
 
-No. While models like the **[Vanquish](/minelab-vanquish-60-series/)**, **[X-TERRA](/minelab-x-terra/)**, and **[Equinox](/minelab-equinox/)** display negative numbers (`-19` to `0`) for ferrous targets, the **Minelab Manticore** uses a **`0` to `99`** scale with no negative numbers. Instead, the Manticore flags ferrous targets that fall inside your **Ferrous Limits** with a **red line under a black Target ID** (or **red Target ID numbers**, if enabled) and plays a ferrous tone when **All Metal Mode** is active.
+No. While models like the **[Vanquish](/minelab-vanquish-60-series/)**, **[X-TERRA](/minelab-x-terra/)**, and **[Equinox](/minelab-equinox/)** display negative numbers (`-19` to `0`) for ferrous targets, the **Minelab Manticore** uses a **`0` to `99`** scale with no negative numbers. Instead, the Manticore flags ferrous targets that fall inside your **Ferrous Limits** with a **red line under a black Target ID** (or **red Target ID numbers**, if enabled) and plays a Low ferrous tone when **All Metal Mode** is active.
 
 ### Which Minelab Manticore mode is best for low Target IDs like small gold and cut silver?
 
-**All Terrain Low Conductors** is specifically tuned to maximize sensitivity and audio clarity on low-conductive targets at the bottom of the `0–99` scale, such as fine gold chains, sub-gram nuggets, and cut hammered coins. Pairing it with properly tuned **[Custom Ferrous Limits](manticore-settings/)**
+**All Terrain Low Conductors** is specifically tuned to maximize sensitivity on low-conductive targets at the bottom of the `0–99` scale, such as fine gold chains, sub-gram nuggets, and cut hammered coins. Pairing it with properly tuned **[Custom Ferrous Limits](manticore-settings/)**
 
 [![Minelab Manticore 2D screen showing Custom Ferrous limits and a low target ID Number](/img/discrim_manti.webp "Minelab Manticore Custom Ferrous limits")](https://www.paulcee.co.uk/manticore-settings/)
 
@@ -132,6 +132,6 @@ Coke is burnt coal residue containing dense carbon, which is electrically conduc
  Not all negative-scale Minelab detectors use the same number range above zero, which affects where low-conductive targets sit: 
 
 - **Narrower \`-9\` to \`+40\` Scale (**[**Vanquish 340/440/540**](/minelab-vanquish-40-series/) **& Equinox 600/800):** Because these earlier Multi-IQ models compress all non-ferrous targets into just \`1\` to \`40\`, low-conductive items—such as fine gold chains, sub-gram nuggets, and tiny cut hammered silver—sit much closer to zero, often registering between **\`1\` and \`5\`**. 
-- **Expanded Scale (Vanquish 60 Series, X-TERRA Pro/Elite & Equinox 700/900):** Newer Minelab models use an expanded high-resolution scale (up to `+99`), which stretches out the mid range. A tiny gold or cut silver target that hits \`2\` or \`3\` on an Equinox 800 or Vanquish 540 will often read higher—around **\`5\` to \`15\`**—on the newer range. Regardless of which scale your detector uses, **anything repeatable above \`0\` is still non-ferrous**—just keep in mind that \`1\` to \`4\` on a Vanquish 40 series or Equinox 600/800 covers a much wider slice of small gold and silver than \`1\` to \`4\` on the newer expanded-scale machines.
+- **Expanded Scale (Vanquish 60 Series, X-TERRA Pro/Elite & Equinox 700/900):** Newer Minelab models use an expanded high-resolution scale (up to `+99`), which stretches out the mid range. A tiny gold or cut silver target that hits \`2\` or \`3\` on an Equinox 800 or Vanquish 540 will often read higher—around **\`5\` to \`15\`**—on the newer range. Regardless of which scale your detector uses, **anything repeatable above \`0\` is still non-ferrous**—just keep in mind that \`1\` to \`4\` on a Vanquish 40 series or Equinox 600/800 covers a much wider slice of small gold and silver than \`1\` to \`4\` on the newer expanded-scale Minelab Metal Detectors.
 
 {{youtube id="GVdLppIdjpw" title="Why you should dig low target ID Numbers"}}
