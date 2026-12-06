@@ -12,18 +12,20 @@ seo:
 
 ## **Welcome to the Ultimate Guide for Metal Detecting Events & Rallies**
 
-Discover the latest listings for metal detecting rallies, Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
+Discover the latest listings for metal detecting rally's , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
 
 ***
 
 ### What to Expect from Our Metal Detecting Event Listings
 
-- **Diverse Digs:** Find everything from single-day local club searches to massive multi-day weekend rallies.
+- **Diverse Digs:** Find everything from single-day local club searches to massive multi-day weekend rally.
 - **Community-Sourced Events:** We show listings from independent groups, official organizations, and Facebook metal detecting clubs.
 - **Real-Time Updates:** Check back frequently for schedule changes, weather updates, and event cancellations, especially during the winter season when ground conditions or heavy storms can lead to short-notice postponements.
 - _Note: Winter weather and heavy winds can occasionally cause ground conditions to become unsafe for vehicles, resulting in advanced or last-minute cancellations. Always check our cancellation tracker for alternative dates before traveling._
 - _I**f You Do Join A Metal Detecting Group, please mention us when you join.**_
-- _Disclaimer_ The information on this page is provided for general information only. Event details are supplied by third parties or public sources and may change without notice, including dates, venues, or precise locations, which may be amended at short notice by organisers.    _PAUL CEE_  **_does not_** organise or control these events and accepts no responsibility for their accuracy. Please contact event organisers directly to confirm full details and exact location before attending.
+- _Disclaimer_ The information on this page is provided for general information only. Event details are supplied by third parties or public sources and may change without notice, including dates, venues, or precise locations, which may be amended at short notice by organisers. 
+
+> _PAUL CEE_  **_does not_** organise or control these events and accepts no responsibility for their accuracy. Please contact event organisers directly to confirm full details and exact location before attending.
 
 ***
 
