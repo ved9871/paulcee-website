@@ -37,7 +37,7 @@ Discover the latest listings for metal detecting rally's , Metal Detecting Event
 
 📍 Location **Event on Minelab 500 Event page**
 
-This event is perfect for both seasoned detectorists and newcomers looking to dive into the thrill of treasure hunting. Join fellow enthusiasts from around the world as we explore prime detecting grounds and share tips and tricks.
+This event is perfect for both seasoned detectorists and newcomers looking to dive into the thrill of treasure hunting. Join fellow enthusiasts from around the world and explore prime detecting grounds and share tips and tricks.
 
 [Full Listing on Minelab 500 event page!](https://www.paulcee.co.uk/minelab-500-rally/)
 
@@ -61,7 +61,38 @@ Promote your digs to thousands of active detectorists! Whether you are hosting a
 
 ***
 
-> **⚠️ International Legal Notice**  
+## **Frequently Asked Questions About Metal Detecting Rallies UK**
+
+## **1. What is a metal detecting rally?**
+
+A metal detecting rally is a ticketed event held on land where the organiser has already arranged access from the landowner, public liability insurance for all attendees, and a process for reporting finds, including potential Treasure. Depending on the event, this might be a single day on one field or a full weekend with camping, food, and trade stands included.
+
+### **2. Do I need to be a member of the NCMD Or AMDS to attend a rally?**
+
+In most cases, yes. The majority of organised UK rallies require either [NCMD or AMDS](/links/) membership, mainly because membership includes the public liability insurance that protects the landowner, the organiser, and you while you’re on site. NCMD and AMDS membership is inexpensive, activates quickly through a digital card and app, and under-16s can be added to an adult member’s account.
+
+### **3. When is Detectival 2027?**
+
+Detectival is typically held in September. Confirmed dates and ticket details for 2027 are released earlier in the year. Weekend tickets tend to sell out, so [keep an eye on announcements.](/detectival/)
+
+### **4. How do I find metal detecting rallies near me?**
+
+
+The [Paul Cee Detecting events page](/detecting-rallies/) is one of the most useful starting points, with listings Updated regularly. Facebook detecting groups are often the fastest source for smaller, local club digs. Joining a local club is another route in, giving you access to regular digs on land the club already has permission for.
+
+### **5. What should I bring to my first metal detecting rally?**
+
+At a minimum: your detector, Headphones, a pinpointer, a digging tool, and something to keep your finds organised. Weatherproof clothing is essential whatever the forecast. For multi-day events, check what facilities are provided before assuming you need to bring everything yourself. And check your power bank or detector batteries the night before, it’s the thing people most often forget.
+
+{{product key="power-x"}}
+
+{{product key="coinpod"}}
+
+{{product key="pro-pouch"}}
+
+***
+
+> **⚠️ _International Legal Notice_**  
 
 > **Your Responsibility:** Metal detecting laws vary significantly across Europe. Ignorance of the law is not a defence. You must ensure you have valid permissions and public liability insurance (such as NCMD or FID) before travelling abroad.
 
