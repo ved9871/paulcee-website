@@ -12,7 +12,7 @@ seo:
 
 ## **Welcome to the Ultimate Guide for Metal Detecting Events & Rallies**
 
-Discover the latest listings for metal detecting rally's , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
+Discover the latest listings for metal detecting rallies , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
 
 ***
 
@@ -33,7 +33,7 @@ Discover the latest listings for metal detecting rally's , Metal Detecting Event
 
 ### 🏆 Minelab 500 Metal Detecting Rally
 
-📅 Dates **Coming in 2027**
+📅 Dates **August 2027**
 
 📍 Location **Event on Minelab 500 Event page**
 
@@ -76,7 +76,6 @@ In most cases, yes. The majority of organised UK rallies require either [NCMD or
 Detectival is typically held in September. Confirmed dates and ticket details for 2027 are released earlier in the year. Weekend tickets tend to sell out, so [keep an eye on announcements.](/detectival/)
 
 ### **4. How do I find metal detecting rallies near me?**
-
 
 The [Paul Cee Detecting events page](/detecting-rallies/) is one of the most useful starting points, with listings Updated regularly. Facebook detecting groups are often the fastest source for smaller, local club digs. Joining a local club is another route in, giving you access to regular digs on land the club already has permission for.
 
