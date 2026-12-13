@@ -12,7 +12,7 @@ summary: |-
   here Minelab Equinox developer explains what is iron bias and how to use it
 seo:
   title: minelab Equinox Iron Bias explained
-  description: minelab Equinox IRON BIAS Explained by minelab engineers, at how the iron bias works
+  description: minelab Equinox IRON BIAS Explained by minelab engineers, how the iron bias works on the minelab Equinox and X-terra metal detectors and what it is used for
   keywords: minelab equinox iron bias, equinox iron bias setting, set up equinox metal detector, minelab equinox settings
 ---
 
@@ -24,4 +24,4 @@ what is iron bias on the Equinox? We have a tech talk for Minelab Metal Detectin
 
 who sent the engineer who brought the Equinox to life to Detectival to do a tech talk on the equinox and how the iron bias works on the equinox metal detector
 
-![Crawfords Metal Detectors banner with discount code paulcee10](/img/WEB_AD2026a.webp "Equinox discount at Crawfords with code paulcee10")
+![Crawfords Metal Detectors banner with discount code paulcee10](/img/WEB_AD2026a.webp "Equinox coils discount at Crawfords")
