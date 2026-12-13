@@ -73,6 +73,8 @@ Compared to a standard stock coil, the 14-inch length gives you noticeably more 
 
 {{product key="coiltek14x9"}}
 
+{{product key="easyswing4"}}
+
 ***
 
 ![Coiltek 15 inch NOX round Double-D search coil for deep relics and open fields on Minelab Vanquish 360 460 560 and X-Terra Pro Elite](/img/blogs/coiltek-15-inch-nox-coil.webp "Coiltek search coil for Minelab Detectors")
