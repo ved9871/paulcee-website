@@ -13,7 +13,7 @@ seo:
 
 ## **Welcome to the Ultimate Guide for Metal Detecting Events & Rallies**
 
-Discover the latest listings for metal detecting rallies , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
+Discover the latest listings for metal detecting rallys , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
 
 ***
 
@@ -54,7 +54,7 @@ Please report all finds of interest to your local **Finds Liaison Officer (FLO)*
 
 ***
 
-#### Are You a Metal Detecting Event Organizer?
+## Are You a Metal Detecting Event Organizer?
 
 Promote your digs to thousands of active detectorists! Whether you are hosting a 1-day charity dig or a multi-day weekend rally, you can **list your event for free** by filling out our submission form (\*conditions apply).
 
@@ -64,7 +64,7 @@ Promote your digs to thousands of active detectorists! Whether you are hosting a
 
 ## **Frequently Asked Questions About Metal Detecting Rallies UK**
 
-## **1. What is a metal detecting rally?**
+### **1. What is a metal detecting rally?**
 
 A metal detecting rally is a ticketed event held on land where the organiser has already arranged access from the landowner, public liability insurance for all attendees, and a process for reporting finds, including potential Treasure. Depending on the event, this might be a single day on one field or a full weekend with camping, food, and trade stands included.
 
