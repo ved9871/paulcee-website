@@ -15,7 +15,7 @@ heroVideo: CJFqjjiVxdc
 summary: Learn how to use a minelab vanquish metal detector
 seo:
   title: Minelab Vanquish how to use - Blog
-  description: How to use a minelab vanquish, from beginner to pro, with all the settings you will need
+  description: How to use a minelab vanquish, from beginner to pro, with all the settings you will need to start in your metal detecting adventure.
   keywords: minelab, vanquish, metal, detector, tips, guide, how, to, use
 ---
 
