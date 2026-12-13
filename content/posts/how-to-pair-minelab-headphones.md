@@ -15,7 +15,7 @@ heroVideo: VEBEUnaj5DE
 summary: How to pair minelab ML 80 Headphones
 seo:
   title: How to pair minelab Headphones
-  description: How to pair minelab Vanquish 540 headphones, a step by step easy guide on bluetooth connection
+  description: How to pair minelab Vanquish 540 ML 80 headphones, a step by step easy guide on bluetooth connection to a metal detector
   keywords: Vanquish uk, minelab vanquish, minelab bluetooth, how, to, connect
 ---
 
