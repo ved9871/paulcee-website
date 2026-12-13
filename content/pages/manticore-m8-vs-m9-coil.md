@@ -1,17 +1,18 @@
 ---
 title: Manticore M8 Vs M9 Coil
 noindex: false
+showEvents: false
 seo:
   title: Manticore M8 Vs M9 Coil
-  description: Minelab Manticore Search Coils which is the best the M8 coil or the M9 coil
+  description: Minelab Manticore Search Coils, which is the best the M8 coil or the M9 coil, where and how to use these coils
   keywords: Minelab Manticore M8, Minelab Manticore M9, Manticore sniper coil, M8 vs M9 coil, Manticore small coil comparison, Manticore trashy sites, elliptical vs round search coil, Manticore M8 review, Manticore M9 review, metal detecting iron separation
 ---
 
-[![Minelab M8 search coil for the Manticore lying in crop stubble, marked Review](/img/m8.webp "Reviewing the M8 coil on a stubble field") ](https://crawfordsmd.com/minelab-m8?tracking=fa202437c9)
+\[![Minelab M8 search coil for the Manticore lying in crop stubble, marked Review](/img/m8.webp "Reviewing the M8 coil on a stubble field") \](https://crawfordsmd.com/minelab-m8?tracking=fa202437c9)
 
 <a href="https://crawfordsmd.com/minelab-m8?tracking=fa202437c9" class="btn">Buy Now</a>
 
-[![Minelab M9 search coil with a cut hammered coin resting on it, marked Review](/img/m9-web.webp "The M9 coil with a cut silver find resting on top") ](https://crawfordsmd.com/minelab-m9?tracking=fa202437c9)
+\[![Minelab M9 search coil with a cut hammered coin resting on it, marked Review](/img/m9-web.webp "The Manticore M9 coil search coil Uk") \](https://crawfordsmd.com/minelab-m9?tracking=fa202437c9)
 
 <a href="https://crawfordsmd.com/minelab-m9?tracking=fa202437c9" class="btn">Buy Now</a>
 
