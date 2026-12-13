@@ -1,9 +1,10 @@
 ---
 title: Detectival
 noindex: false
+showEvents: false
 seo:
   title: Detectival
-  description: Metal Detecting Rally DETECTIVAL
+  description: Metal Detecting Rally DETECTIVAL, where and when it will be held in the Uk
   keywords: detectival, metal detecting, metal detecting events, metal detecting rally this year
 ---
 
