@@ -1,7 +1,7 @@
 ---
 title: 'Coiltek Search Coils for Minelab: Compatibility & Guide'
 datePublished: 2026-12-13T13:23:00
-draft: true
+draft: false
 noindex: false
 topic: coils-and-gear
 tags:
