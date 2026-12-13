@@ -13,7 +13,7 @@ heroVideo: 44kWHDVk55I
 summary: Minelab Equinox Discrimination settings
 seo:
   title: Minelab Equinox Discrimination - Blog
-  description: Restore Missing segments on a minelab Equinox Discrimination screen, easy to follow and quick fix
+  description: Restore Missing segments on a minelab Equinox Discrimination screen, easy to follow and quick fix for common problems
   keywords: minelab equinox, discrimination settings, equinox settings, restore settings, messed up settings
 ---
 
