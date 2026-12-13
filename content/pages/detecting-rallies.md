@@ -1,7 +1,7 @@
 ---
 aliases:
   - /detecting-rallies-2026/
-  - /detecting-rallies/
+  - /detecting-rallies-events/
 title: Metal Detecting Rallies | UK & World Events Guide
 noindex: false
 showEvents: true
