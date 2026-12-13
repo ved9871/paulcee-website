@@ -16,7 +16,7 @@ heroVideo: uNVQcrNjyfY
 summary: Minelab Vanquish 340 vs Nokta/Makro simplex + over mineralised soil and small hammered coin
 seo:
   title: Vanquish 340 Vs Simplex - Blog
-  description: Minelab Vanquish vs Nokta Simplex, which is better on mineralized ground and black sand
+  description: Minelab Vanquish vs Nokta Simplex, which is better on mineralized ground and black sand, a comparison you should see
   keywords: Minelab Vanquish, Nokta simplex, vs, best, beginner, detector
 ---
 
