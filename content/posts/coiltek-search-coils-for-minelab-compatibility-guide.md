@@ -14,7 +14,7 @@ tags:
   - Minelab Metal Detectors
 cover: /img/blogs/coiltek-for-minelab.webp
 heroVideo: ''
-summary: A real-world guide to Coiltek NOX and 18" MYTHTEK coils—covering weights, field roles, and exact Minelab compatibility.
+summary: A real-world guide to Coiltek NOX and 18" MYTHTEK coils—covering weights, detecting areas, and  Minelab Detector compatibility.
 seo:
   title: 'Coiltek Search Coils for Minelab: Compatibility & Guide'
   description: Complete guide to Coiltek NOX and 18" MYTHTEK search coils for Minelab Vanquish 360/460/560, X-Terra Pro/Elite, and Manticore—weights, roles, and fit.
@@ -35,13 +35,13 @@ Here is how the Coiltek line-up breaks down across compatible Minelab detectors,
 
 _Note: Weights below are approximate and include the skid plate, since nobody hunts without one._
 
-| **Coil Model** | **Compatible Detectors** | **Approx. Weight** | **Shape & Configuration** | **My Verdict: Role** |
+| **Coil Model** | **Compatible Detectors** | **Approx. Weight** | **Shape & Configuration** | **Verdict: Role** |
 | --- | --- | --- | --- | --- |
 | **10x5" NOX** | Vanquish 360/460/560, X-Terra Pro/Elite (and Equinox) | \~420g | Elliptical DD | Specialty (Heavy trash Beach & tight spots) |
 | **14x9" NOX** | Vanquish 360/460/560, X-Terra Pro/Elite (and Equinox) | \~570g | Elliptical DD | Beach And water Detecting |
 | **15" NOX** | Vanquish 360/460/560, X-Terra Pro/Elite (and Equinox) | \~660g | Round DD | Specialty (Deep silver & open ground) |
-| **18" NOX** | Vanquish 360/460/560, X-Terra Pro/Elite (and Equinox) | \~970g | Round DD | Specialty (Maximum depth & vast acreage) |
-| **18" MYTHTEK** | Minelab Manticore (Multi-IQ+ only) | \~980g | Round DD | Specialty (Extreme depth & huge acreage) |
+| **18" NOX** | Vanquish 360/460/560, X-Terra Pro/Elite (and Equinox) | \~970g | Round DD | Specialty (Maximum depth & coverage) |
+| **18" MYTHTEK** | Minelab Manticore (Multi-IQ+ only) | \~980g | Round DD | Specialty (Extreme depth & ground coverage) |
 
 ***
 
@@ -56,7 +56,9 @@ One of the best things about the **[Vanquish 360, 460, and 560](/minelab-vanquis
 - **Weight:** \~420g
 - **What it’s for:** **Specialty** — Roman sites, tight woods, Beach and shallow small jewellery.
 
-When you walk onto an old permission where the ground sounds like a machine gun of iron signal, a standard 11" coil easily gets blinded by target masking. Fitting the  CoilTek 10x5" NOX onto a compatible Vanquish, Equinox or X-Terra lets you slice right between the nails and helps pull out masked coins or non-ferrous relics that others walked right over. Plus, that narrow elliptical nose weaves through thick stubble, brambles, and rocky areas of the beach without snagging. At roughly 420 grams, you can swing it from dawn till dusk without your shoulder complaining.
+When you walk onto an old permission where the ground sounds like a machine gun of iron signal, a standard 11" coil easily gets blinded by target masking. Fitting the  CoilTek 10x5" NOX onto a compatible Vanquish, Equinox or X-Terra lets you slice right between the nails and helps pull out masked coins or non-ferrous relics that others walked right over. Plus, that narrow elliptical nose weaves through thick stubble, brambles, and rocky areas of the beach without snagging. At roughly 420 grams, you can swing it from dawn till dusk.
+
+{{product key="coiltek10x5"}}
 
 ***
 
@@ -69,6 +71,8 @@ When you walk onto an old permission where the ground sounds like a machine gun 
 
 Compared to a standard stock coil, the 14-inch length gives you noticeably more coverage per sweep, which adds up to a lot more ground covered over a session. At the same time, keeping the width at 9 inches means you retain sharp tip sensitivity for pinpointing or working around tufts of grass. It handles mineralized wet saltwater sand smoothly, and the balance on the shaft feels remarkably good for a coil of this size.
 
+{{product key="coiltek14x9"}}
+
 ***
 
 ![Coiltek 15 inch NOX round Double-D search coil for deep relics and open fields on Minelab Vanquish 360 460 560 and X-Terra Pro Elite](/img/blogs/coiltek-15-inch-nox-coil.webp "Coiltek search coil for Minelab Detectors")
@@ -78,11 +82,15 @@ Compared to a standard stock coil, the 14-inch length gives you noticeably more 
 - **Weight:** \~660g
 - **What it’s for:** **Specialty** — Clean fields, deep relics, and cleaner beaches.
 
-This is where serious depth hunting begins. You wouldn't put a 15-inch round coil on to hunt a trashy local park—it sees too much ground at once for that. Instead, you break this out when the targets are deep and spread out: ploughed fields, clean pasture, or massive stretches of beach. It pushes your detector’s depth further down on coin- and relic-sized targets while remaining manageable enough to swing without full harness gear.
+This is where serious depth hunting begins. You wouldn't put a 15-inch round coil on to detect a trashy local park—it sees too much ground at once for that. Instead, you break this out when the targets are deep and spread out: ploughed fields, clean pasture, or massive stretches of beach. It pushes your detector’s depth further down on coin- and relic-sized targets while remaining manageable enough to swing without full harness gear. 
+
+These coils are also ideal for a [metal detecting Rally](/detecting-rallies/) where you are at first trying to cover as much land as possible in a short time
+
+{{product key="coiltek15nox"}}
 
 ***
 
-![](/img/blogs/coiltek-18-inch-coils.webp)
+![Coiltek 18 inch round Double-D search coil for the minelab vanquish, minelab X-terra, Equinox](/img/blogs/coiltek-18-inch-coils.webp "Coiltek Minelab 18 inch search coil")
 
 ### 4. The 18" NOX Round Coil (Specialty Use)
 
@@ -91,20 +99,24 @@ This is where serious depth hunting begins. You wouldn't put a 15-inch round coi
 
 Sitting at the very top of the NOX range, the 18" round coil is built for covering massive areas and reaching deep targets that smaller coils simply cannot touch. Like the 15", it belongs mainly on clean, low-trash ground—think open pastures, ploughed fields, or wide stretches of empty beach. At around 970 grams, it is noticeably nose-heavy on an extended shaft, so pairing it with a bungee is strongly recommended for longer sessions.
 
+{{product key="nox18"}}
+
 ***
 
 ## For Manticore Users: The Coiltek 18" MYTHTEK
 
 Because the Minelab Manticore runs on the higher-power **Multi-IQ+** engine, **_none of the NOX coils_** are compatible with it. For small- or mid-sized coil work on the Manticore, you stick with Minelab’s own M8, M9, M11, and M15 coils. Where Coiltek steps in for Manticore owners is at the extreme end of the scale with the **18" MYTHTEK**.
 
-![Coiltek 18 inch MYTHTEK round Double-D search coil designed exclusively for the Minelab Manticore Multi-IQ Plus metal detector](/img/blogs/coiltek-18-inch-mythtek-manticore-coils.webp)
+![Coiltek 18 inch MYTHTEK round Double-D search coil designed exclusively for the Minelab Manticore Multi-IQ Plus metal detector](/img/blogs/coiltek-18-inch-mythtek-manticore-coils.webp "Minelab Manticore CoilTek Coil")
 
 ### The 18" MYTHTEK Round Coil (Specialty Use)
 
 - **Weight:** \~980g
 - **What it’s for:** **Specialty** — Maximum depth, massive open pastures, and beach.
 
-Built specifically for the Manticore and waterproof down to 5 meters (16 feet), the 18" MYTHTEK is the largest search coil available for the Manticore. It is unapologetically a specialty coil. You don't swing a HUGE search coil in iron-infested sites; you fit it when you are walking miles of clean pasture, ploughed fields, trying to clean up from a hoard site or vast stretches of flat beach where targets are sparse and deep. At roughly 980 grams, you will likely want a bungee for a full day’s detecting, as few other coils cover as much ground per sweep or punch deeper on larger relics and deep coins.
+Built specifically for the [Minelab Manticore](/minelab-manticore/) and waterproof down to 5 meters (16 feet), the 18" MYTHTEK is the largest search coil available for the Manticore. It is unapologetically a specialty coil. You don't swing a HUGE search coil in iron-infested sites; you fit it when you are walking miles of clean pasture, ploughed fields, trying to clean up from a hoard site or vast stretches of flat beach where targets are sparse and deep. At roughly 980 grams, you will likely want a bungee for a full day’s detecting, as few other coils cover as much ground per sweep or punch deeper on larger relics and deep coins.
+
+{{product key="mythtek18"}}
 
 ***
 
@@ -139,7 +151,7 @@ The **14x9" NOX** elliptical coil is the best general-use all-rounder for compat
 
 ### Which Coiltek coil is best for heavy iron and trashy sites?
 
-The **10x5" NOX** elliptical coil (\~420g) is purpose-built for high-trash parks, old homesteads, and iron-infested permissions. Its narrow footprint reduces target masking between closely spaced nails and non-ferrous targets, and its compact profile manoeuvres easily through thick stubble, woods, and rocky ground.
+The **10x5" NOX** elliptical coil (\~420g) is purpose-built for high-trash areas, dry sand beaches, and iron-infested permissions. Its narrow footprint reduces target masking between closely spaced nails and non-ferrous targets, and its compact profile manoeuvres easily through thick stubble, woods, and rocky ground.
 
 ### Are Coiltek search coils waterproof?
 
