@@ -118,6 +118,8 @@ Built specifically for the [Minelab Manticore](/minelab-manticore/) and waterpro
 
 {{product key="mythtek18"}}
 
+{{product key="proswing"}}
+
 ***
 
 ## Which One Should You Actually Buy?
