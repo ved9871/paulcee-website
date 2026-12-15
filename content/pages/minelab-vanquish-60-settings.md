@@ -18,7 +18,7 @@ Welcome to the definitive guide for the Minelab Vanquish 60. Whether you are unb
 
 ![Paul Cee, Minelab Detexpert, smiling with arms folded in a field](/img/2026-thumb_fi4vubdi.webp "Paul Cee walks through the Vanquish 560 setup")
 
----
+***
 
 ![Minelab Vanquish 560 Pro-Pack red logo](/img/VANQUISH-560PROPACK-RED.webp "The 560 Pro-Pack sits at the top of the 60 series")
 
@@ -38,7 +38,7 @@ The Multi-IQ engine handles different grounds automatically, but your mode selec
 
 <strong>In the Fields:</strong> Learn how to set up for Relic Hunting, allowing you to hear deep silver and brass targets that other modes might mask out.
 
----
+***
 
 ### 💡 Paul Cee’s Golden Rule
 
@@ -50,11 +50,11 @@ This Series of Tutorial Videos for the Minelab Vanquish is in Several Parts, Cov
 
 ### 
 
-#### Target ID
+#### What is a Target ID
 
 The main digital readout. Silver and coins show higher numbers.
 
-#### Depth
+#### How does the depth gauge
 
 Shows how deep you need to dig. Fewer arrows mean a shallower find.
 
@@ -68,7 +68,23 @@ This Tutorial Video will show you all About.
 
 {{youtube id="HqnuQtYPjlw" title="Minelab Vanquish Tutorial, What Are Target Id's and sensitivity"}}
 
----
+***
+
+### How does the Minelab Vanquish Noise cancel
+
+Learn how to make the Vanquish 60 series quiet when detecting near other people or sources of EMI.
+
+### What is the horseshoe button for
+
+We Take a look at what and why you use the horseshoe button and what it does
+
+### What does a good target sound lie when metal detecting
+
+Learn the difference between a good target and Iron
+
+{{youtube id="b3MtFE_79yo" title="Minelab Vanquish Tutorial"}}
+
+***
 
 **_Crawfords Metal Detectors • Paul Cee and Luc Van Assche Expert Series_**
 
