@@ -1,7 +1,7 @@
 ---
 title: minelab-vanquish-60-series-beginners-guide
 datePublished: 2026-12-15T19:32:00
-draft: true
+draft: false
 noindex: false
 topic: beginners
 tags:
