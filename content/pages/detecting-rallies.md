@@ -46,7 +46,9 @@ This event is perfect for both seasoned detectorists and newcomers looking to di
 
 {{youtube id="_3l6_dv-6M8" title="Minelab 500 metal detecting rally Hoard of Saxon Coins"}}
 
-### ---
+### 
+
+***
 
 > **⚠️ Important Rules & Protocol**  
 
@@ -78,7 +80,7 @@ Detectival is typically held in September. Confirmed dates and ticket details fo
 
 ### **4. How do I find metal detecting rallies near me?**
 
-The [Paul Cee Detecting events page](/detecting-rallies/) is one of the most useful starting points, with listings Updated regularly. Facebook detecting groups are often the fastest source for smaller, local club digs. Joining a local club is another route in, giving you access to regular digs on land the club already has permission for.
+Use a dedicated UK rally directory like this page, check regional Facebook detecting groups, or join a local NCMD-affiliated club.
 
 ### **5. What should I bring to my first metal detecting rally?**
 
@@ -89,55 +91,3 @@ At a minimum: your detector, Headphones, a pinpointer, a digging tool, and somet
 {{product key="coinpod"}}
 
 {{product key="pro-pouch"}}
-
-***
-
-> **⚠️ _International Legal Notice_**  
-
-> **Your Responsibility:** Metal detecting laws vary significantly across Europe. Ignorance of the law is not a defence. You must ensure you have valid permissions and public liability insurance (such as NCMD or FID) before travelling abroad.
-
-### Quick Guide to European Restrictions
-
-## What Are the Metal Detecting Laws in Europe for UK Travellers?
-
-Metal detecting laws vary drastically across Europe, and UK detectorists cannot assume UK-style rules apply abroad. In countries like Ireland and France, detecting without a hard-to-get state license is illegal, whereas the Netherlands allows shallow detecting with landowner permission.
-
-***
-
-### Is metal detecting legal in France?
-
-- No, not without a permit. Under the French Heritage Code, it is illegal to use a metal detector to search for objects of historical, prehistoric, or archaeological interest without authorization from the Regional Prefect—which is rarely granted to hobbyists.
-
-***
-
-### Can you take a metal detector to Ireland?
-
-- No. Under the National Monuments Act, it is strictly illegal to use a metal detector to search for archaeological objects anywhere in the Republic of Ireland, or to possess one near a monument without prior written consent from the Minister.
-
-***
-
-### Are you allowed to metal detect in Spain?
-
-- In most regions, no. Metal detecting on historical or archaeological sites is prohibited across Spain, and autonomous regions like Andalusia enforce strict licensing laws that are rarely issued to visiting tourists.
-
-***
-
-### Is metal detecting allowed on beaches in Italy?
-
-- Beach detecting for modern coins and jewellery is generally tolerated along most Italian coastlines, provided you check local council (\*Comune\*) seasonal rules. Searching inland for antiquities is strictly illegal, as all archaeological finds belong to the Italian state.
-
-***
-
-### Do you need a license to metal detect in Belgium?
-
-- Yes. In Flanders, anyone aged 18 or over must apply for a recognized metal detectorist license through the Flanders Heritage Agency (\*Onroerend Erfgoed\*), dig no deeper than 30 cm, and report archaeological finds.
-
-***
-
-### What are the metal detecting rules in the Netherlands?
-
-- Metal detecting is legal in the Netherlands on private land with the owner's permission, provided you dig no deeper than 30 cm, avoid registered archaeological monuments, and report significant finds to the Portable Antiquities of the Netherlands (PAN).
-
-***
-
-> Disclaimer: This guide is for general information only and national or regional laws can change without notice. Always verify current local legislation and secure valid travel/detecting insurance before taking a detector abroad.
