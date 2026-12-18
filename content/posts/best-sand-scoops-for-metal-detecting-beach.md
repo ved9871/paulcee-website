@@ -1,6 +1,8 @@
 ---
 title: best sand scoops for metal detecting beach
 datePublished: 2020-03-26T17:26:00
+draft: false
+noindex: false
 topic: coils-and-gear
 tags:
   - sand
@@ -28,5 +30,3 @@ whether you are a beginner at metal detecting or a seasoned detectorist on the b
 stainless steel Sands scoops and carbon fibre shafts, and what metal shafts to use
 
 ![Five stainless steel sand scoops and a carbon fibre shaft with D handle on grass](/img/P1050147b.webp "Scoops and shafts compared, with the D handle in front")
-
-D HANDLE FOR SAND SCOOP SHAFT
