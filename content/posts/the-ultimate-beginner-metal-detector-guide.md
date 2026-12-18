@@ -19,11 +19,9 @@ seo:
 
 ## The Ultimate Beginner’s Guide to Metal Detecting
 
-> For most UK beginners, a **Simultaneous Multi-Frequency (SMF)** detector is the most versatile first choice because it handles both farmland and wet, salty beaches without constant retuning. Expect to spend roughly **£120–£350** for an entry-level single-frequency or starter kit (such as the Minelab X-Terra Voyager), or **£400–£900** for a waterproof mid-range all-rounder like the Minelab Vanquish 60 series or X-Terra Elite. Always pair your machine with a handheld pinpointer, a sturdy digging tool, and explicit landowner permission before heading out.
+> Quick Summary: For most UK beginners, a **Simultaneous Multi-Frequency (SMF)** detector is the most versatile first choice because it handles both farmland and wet, salty beaches without constant retuning. Expect to spend roughly **£120–£350** for an entry-level single-frequency or starter kit (such as the Minelab X-Terra Voyager), or **£400–£900** for a waterproof mid-range all-rounder like the Minelab Vanquish 60 series or X-Terra Elite. Always pair your machine with a handheld pinpointer, a sturdy digging tool, and explicit landowner permission before heading out.
 
-Starting out in metal detecting is exciting, but choosing the right equipment can quickly feel overwhelming. Between operating frequencies, ground balance settings, and discrimination patterns, it is easy to get lost before you have even dug your first target.
-
-Whether your goal is uncovering hammered silver coins on farmland, scanning beaches for lost rings, or finding historical artefacts in local fields, having the right setup makes all the difference.
+Choosing your first metal detector can feel overwhelming once you start reading about operating frequencies, ground balance, and Target ID numbers. This practical UK guide cuts through the jargon—comparing core detector technologies, realistic budgets, essential kit, field technique, and UK detecting laws—so you can pick the right machine for your local fields, parks, or beaches and start digging good targets with confidence.
 
 ***
 
@@ -200,6 +198,22 @@ A detector alone is only half the kit. Equipping yourself with the right gear en
 <strong>• Scheduled Monuments:</strong> Detecting on Scheduled Monuments, Ministry of Defence land, or Sites of Special Scientific Interest (SSSIs) is strictly illegal.
 
 <strong>• The Treasure Act 1996:</strong> Any potential treasure finds (gold or silver objects over 300 years old, or coin hoards) must be reported to your local Finds Liaison Officer (FLO) within 14 days of when you are aware of it being treasure, under the [Portable Antiquities Scheme](/links/) (PAS).
+
+***
+
+## Common Beginner Mistakes to Avoid
+
+- **Relying Too Heavily on the Screen**
+
+It is tempting to stare at the Target ID numbers and only dig the "perfect" high tones, but the ground does not always read the manual. Small gold, thin hammered silver coins, and deep targets sitting next to iron often give jumpy or lower numbers. Listen to the audio tone first, check the signal from a couple of angles, and if it sounds clean and repeatable, dig it.
+
+- **Swinging Too Fast and Lifting at the Ends**
+
+When you are excited to cover a new field, it is easy to sweep the coil like a pendulum—lifting it off the ground at the left and right edges of every swing. Every inch the coil lifts above the soil costs you depth and missed finds. Slow down, keep the coil flat and low right through the whole sweep, and overlap each step so you actually cover the ground properly.
+
+- **Giving Up Too Soon on Junk-Heavy Sites**
+
+Every detectorist digs plenty of ring pulls, foil, and rusty nails—even with top-end machines. Modern parks and busy beaches can feel frustrating on your first few outings, especially if you try to crank the sensitivity to the max to compensate. Drop your sensitivity slightly so the machine runs calm and stable, use a pinpointer to speed up your recoveries, and treat every target you dig as learning the language of your detector.
 
 ***
 
