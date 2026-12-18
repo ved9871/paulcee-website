@@ -1,31 +1,43 @@
 ---
-title: clean corroded old copper coins
+title: How to Clean Corroded Old Copper Coins (UK Detecting Guide)
 datePublished: 2026-01-09T08:45:00
 draft: false
 noindex: false
 topic: finds
 tags:
-  - coin
-  - cleaning
-  - ultrasonic
-  - cleaner
-  - clean
-  - corroded
-  - coins
-  - coin
-  - tumbler
+  - Coin cleaning
+  - Copper coins
+  - Finds care
+  - metal detecting
+  - beginners
 cover: /img/b-tumbler_web.webp
 heroVideo: hT9R-bmuCDU
-summary: how to clean corroded old copper coins
+summary: Learn how to safely clean corroded copper coins found metal detecting—comparing water, gentle soap, composite pencils, and when to leave rare coins untouched.
 seo:
   title: clean corroded old copper coins
-  description: how to clean corroded coins, how to clean old copper coins, coin cleaning kit, clean coins metal detecting, coin cleaning methods, what will clean an old coin
+  description: Learn how to safely clean corroded copper coins found metal detecting—comparing water, gentle soap, composite pencils, and when to leave rare coins untouched.
   keywords: how to clean old copper coins, how to clean corroded coins, how to clean coins in bulk, coins found with a metal detector, ultrasonic cleaner, clean coins in acid
 ---
 
 ![Paul Cee smiling with folded arms in a field, wearing a Detexpert shirt](/img/2026-thumb_fi4vubdi.webp "Paul Cee shares how he cleans corroded finds")
 
 ![Before and after of a corroded George VI penny cleaned back to bright copper](/img/tumbler_web.webp "From green corrosion to clear detail after tumbling")
+
+***
+
+> Quick Summary: The safest way to clean corroded old copper coins found metal detecting is to start with lukewarm distilled water and a soft coin brush, then pat dry with a cotton cloth. For stubborn crust on common field finds, a composite cleaning pencil helps lift dirt without harsh acids. Save baking soda, vinegar, ketchup, or rotary tumbling strictly for worthless or heavily corroded modern copper coins—rare, Roman, and hammered finds are generally best left untouched so you do not strip their patina or value.
+
+***
+
+| Method | Safety Level | Best For | Key Warning |
+| --- | --- | --- | --- |
+| Distilled Water | Safest | Light soil and dirt | Avoid Tap Water (may contain Chlorine) |
+| Weak Soap | Safe | Stubborn Dirt (After Water) | Avoid Dishwasher Solutions |
+| Composite Cleaning Pencil | Moderate | Encrusted Corroded finds | Abrasive can cause scratching, use very light pressure |
+| Baking Soda paste | Aggressive | Low Value copper coins | Abrasive will scratch surfaces |
+| Vinegar or tomato ketchup | High Risk | Worthless or modern coins, or just to get some information | Acidic Can remove surface, cause pitting and reduce collector value |
+
+***
 
 ## How to clean corroded copper coins
 
@@ -35,8 +47,7 @@ If you have coins that have little value and you are not planning to collect or 
 
 ***
 
-\
-**_Clean old coins with water._**
+## Clean old coins with water.
 
 To clean your coins without risking damage to the surface and a reduction of value, you should use only water. Grasp a coin by the edges, and hold it under a gentle stream of lukewarm distilled water. Flip the coin over so that the reverse side is also wet. Then, gently pat the coin dry with a soft cotton towel. This will remove some superficial dirt without scratching the coin.
 
@@ -44,7 +55,7 @@ If you live in a city, the tap water will be treated with chlorine. This chemica
 
 ***
 
-<strong><strong>Clean old coins in a weak soap solution.</strong></strong>
+## Clean old coins in a weak soap solution.
 
 If the distilled water was too weak to effectively clean the surface of a dirty or encrusted coin, the only other non-damaging option is to use a weak soap solution. Pour a small amount of a weak liquid soap into a large bowl, and then fill the bowl with tepid distilled water. Grasp your coin by the edges, and swirl it around in the soap solution. Then rinse the coin under distilled water and pat dry with a clean cloth
 
@@ -52,7 +63,7 @@ Do not use dish detergent to clean your coins; it’s too powerful and abrasive.
 
 ***
 
-### Baking Soda and Water
+## Baking Soda and Water
 
 A lot of metal detecting people have used and still do use baking soda and water to clean surface dirt from coins. This method often leaves a shine on detailed points of the coins. Simply mix a little baking soda and water together and slide the coin between your fingers.
 
@@ -62,15 +73,15 @@ To clean an old coin with vinegar, pour a cup of vinegar into a glass or bowl, a
 
 ***
 
-### Scrub old pennies with ketchup
+## Scrub old pennies with ketchup
 
 To clean a copper penny, squeeze out a small amount of tomato ketchup onto the face and back of the coin. While you’re grasping the coin firmly by its edges, use a clean toothbrush to lightly scrub the flat surfaces of the coin.
 
 The salt and vinegar in the ketchup will remove tarnish from the penny. Then rinse the coin clean under distilled water and pat dry with a clean cloth.
 
-This method works best on pennies produced before 1982. Pre-1982 pennies were made using real copper, whereas post-1982 pennies contain zinc, which will not be cleaned with ketchup. Be aware that ketchup is mildly acidic, and so may end up reducing the penny’s value.
+In the UK, this method works best on 1p and 2p coins minted before September 1992, which were made from bronze (mostly copper). Post-1992 UK 1p and 2p coins are copper-plated steel—you can quickly tell them apart because they will stick to a magnet—and ketchup can react poorly with the plating once it wears through. Keep in mind that ketchup is mildly acidic, so only use it on low-value, corroded coins you are not planning to sell.
 
-Never clean coins with abrasives or acids.
+## Never clean Good coins with abrasives or acids.
 
 Although abrasive products are often advertised on TV or in stores as effective for cleaning coins, this is not the case. Acidic cleaners remove some of the material of the coin’s surface during the process of cleaning it. Although this will make the coin look cleaner and improve its shine, the coin will be damaged and its value diminished.
 
@@ -78,17 +89,34 @@ Similarly, you should never scrub or scrape coins in order to remove tarnish or 
 
 ***
 
+## What About Tumbling Corroded Copper Coins?
+
+If you have a handful of crusty, low-value decimal pennies or heavily greened Victorian coppers from the beach or farmland, a rotary tumbler can save a lot of elbow grease. Load the coins with warm water, a small drop of gentle soap, and aquarium gravel (or stainless steel shot), and let the tumbler do the work over a few hours—checking them regularly so you do not overdo it. Remember to keep copper coins separate from silver or clad coins so they do not discolour the batch, and never put Rare, Roman, or hammered coins in a tumbler.
+
+***
+
 {{product key="cmd-cleaning-kit"}}
 
-## Finds Cleaning Kit
+## The Cleaning Kit I Actually Use
 
-The Crawfords Finds Cleaning Kit has been put together specifically for detectorists who want a practical and safe way to clean freshly discovered finds in the field or at home. Whether you are working on hammered silver, modern coinage, copper artefacts or general metal detecting finds, this kit gives you the essential tools needed for careful restoration and presentation.
+If you want to skip the guesswork—and avoid raiding the kitchen cupboard for vinegar or harsh scrubbers—having a few proper tools on the bench makes a huge difference. The Crawfords Finds Cleaning Kit puts everything together in one place for sorting out freshly dug finds without wrecking them.
 
-Every item included has been selected to help remove dirt, compacted soil and corrosion while reducing the risk of damaging delicate surfaces. From precision cleaning to final presentation, this is an ideal starter bundle for both beginner and experienced detectorists.
+Inside the bundle you get:
+
+- Loxley Coin Vice – holds the coin securely by the edges so you can work cleanly with both hands instead of slipping and scratching the face.
+- Composite Cleaning Pencil – ideal for gently picking away stubborn, dried-on soil and crusty corrosion from copper and bronze finds.
+- CMD Coin Brush – great for knocking off loose field dirt before you decide whether a coin needs anything stronger.
+- Aventor Copper & Bronze Cleaning Fluid – handy when you are working on corroded copper finds that just need that extra bit of help.
+- Aventor Gold & Silver Cleaning Fluid – worth having in the drawer for when a better find turns up.
+
+> I always say take it slow with old coins: start with the brush, move carefully with the composite pencil if the detail is hidden under crust, and only reach for cleaning fluids when you know the coin is safe to treat. Having it all in one kit saves buying bits separately and keeps everything ready for when you get back from a field.
 
 ### What’s Included?
 
-- [Loxley Coin Vice](https://crawfordsmd.com/loxley-coin-vice)
+- Loxley Coin Vice
+
+{{product key="finds-vice"}}
+
 - [Composite Cleaning Pencil](https://crawfordsmd.com/composite-pencil)
 - [Aventor Gold & Silver Cleaning Fluid](https://crawfordsmd.com/aventor-coin-gold-silver)
 - [Aventor Copper & Bronze Cleaning Fluid](https://crawfordsmd.com/aventor-coin-copper-bronze)
@@ -102,8 +130,22 @@ Every item included has been selected to help remove dirt, compacted soil and co
 - General coin cleaning and detailing
 - Metal detecting finds preparation
 
-### Why Choose the Crawfords Finds Cleaning Kit?
+***
 
-Cleaning finds is part of the journey in metal detecting. Some discoveries emerge from the soil beautifully preserved, while others need patience, care and the correct tools to reveal their story. This bundle gives detectorists a reliable and affordable way to start preserving and presenting their finds properly.
+## Frequently Asked Questions
 
-Whether you are cleaning your first Roman coin or carefully working on a hammered silver cut half, the Crawfords Finds Cleaning Kit provides the essentials trusted by detectorists across the UK.
+### Should you clean old copper coins you find metal detecting?
+
+As a rule of thumb, avoid cleaning rare, Roman, medieval hammered, or potentially valuable coins—removing the natural patina generally reduces their historical and collector value. Only consider cleaning common, heavily corroded, or worthless copper coins where you simply want to reveal the detail for personal display.
+
+### Does vinegar ruin old copper coins?
+
+Vinegar is mildly acidic, so it removes a thin layer of surface metal along with the tarnish. On rare or collectable coins this typically leaves a pitted, unnatural finish and lowers their value. If you do experiment with vinegar, save it strictly for worthless, heavily encrusted modern copper coins and rinse thoroughly in distilled water afterwards.
+
+### Can you use tap water on copper coins?
+
+It is generally better to use lukewarm distilled water rather than tap water. Treated tap water often contains chlorine and trace minerals that can discolour or react with the copper surface over time, especially if the coin is left to air-dry instead of being gently patted dry with a soft cotton cloth.
+
+### How do you remove green corrosion (verdigris) from copper coins?
+
+Start gently with a soft coin brush or a soak in lukewarm distilled water to loosen surface soil. For stubborn, crusty green deposits on common field finds, carefully work at the crust using a composite cleaning pencil while holding the coin steady by its edges—this lifts away encrusted dirt without relying on harsh acids or wire brushes.
