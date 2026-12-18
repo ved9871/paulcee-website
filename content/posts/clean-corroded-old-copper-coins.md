@@ -3,7 +3,7 @@ title: How to Clean Corroded Old Copper Coins (UK Detecting Guide)
 datePublished: 2026-01-09T08:45:00
 draft: false
 noindex: false
-topic: finds
+topic: beginners
 tags:
   - Coin cleaning
   - Copper coins
