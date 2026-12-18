@@ -22,13 +22,13 @@ seo:
   keywords: cmd voucher, cmd code, crawfords metal detectors, savings voucher, metal detecting uk
 ---
 
-The New Gift card from Crawfords Metal Detectors.
+## The Gift card from Crawfords Metal Detectors.
 
 ![Blue Crawfords Metal Detectors gift card resting on a palm leaf](/img/cmd-gift-card-1.webp "small: Top-up gift card for detectors and accessories")
 
-## Is the ideal gift for the metal detectorist. 
+## The ideal gift for a metal detectorist. 
 
-can be topped up with the unique code, and used as a savings plan for your next purchase. Whether that is a new metal detector or metal detecting accessories.
+- Can be topped up with the unique code, and used as a savings plan for your next purchase. Whether that is a new metal detector or metal detecting accessories.
 
 The CMD Gift card can be purchased or topped up [HERE.](https://www.crawfordsmd.com/metal-detecting-accessories/gift-ideas/cmd-Gift-voucher)
 
