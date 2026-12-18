@@ -173,6 +173,8 @@ A detector alone is only half the kit. Equipping yourself with the right gear en
 
 <strong>• Over-Ear Headphones:</strong> Blocks wind noise, increases machine battery life, and ensures you hear faint, deep audio whispers.
 
+{{product key="loxleyheadphones"}}
+
 ***
 
 ### 5. Field Technique: Best Practices for Better Finds
