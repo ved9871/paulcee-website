@@ -1,6 +1,8 @@
 ---
 title: Lakeside Nature Reserve
 datePublished: 2020-04-06T15:16:00
+draft: false
+noindex: false
 topic: detecting
 tags:
   - lakeside
@@ -18,8 +20,6 @@ seo:
 
 ![Reed bed on a lake at Lakeside Nature Reserve, Scunthorpe, with industry beyond](/img/P1050183.webp "Lakeside Nature Reserve in North Lincolnshire during lockdown")
 
-A Walk During The Corona Virus Lockdown to Lakeside Nature Reserve Scunthorpe North Lincolnshire.
+## A Walk to Lakeside Nature Reserve, Scunthorpe North Lincolnshire.
 
-Lots of stunning sights and wild animals and so close to the town centre for this nature reserve that was formaly
-
-a Scunthorpe Steel Works Village
+Lots of stunning sights and wild animals and so close to the town centre for this nature reserve that was formerly a Scunthorpe Steel Works Village
