@@ -1,37 +1,31 @@
 ---
 title: The Ultimate Beginner Metal Detector Guide
 datePublished: 2026-08-31T11:11:00
+draft: false
+noindex: false
 topic: beginners
 tags:
-  - beginner
-  - metal
-  - detector
-  - metal
-  - detecting
-  - guide
-  - best
-  - metal
-  - detector
-  - uk
-  - coin
-  - shooting
-  - vlf
-  - vs
-  - multi
-  - frequency
+  - beginners
+  - metal detecting
+  - Buying guide
 cover: /img/b-voyager-screen.webp
-summary: Discover how to choose the best beginner metal detector
+heroVideo: ''
+summary: A practical UK beginner's guide to metal detecting. Learn how VLF, Multi-Frequency, and PI detectors compare, realistic budgets (£120–£900+), essential kit, and UK laws.
 seo:
   title: Beginner Metal Detector Guide - Blog
-  description: Discover how to choose the best beginner metal detector. Compare VLF vs multi-frequency technology, essential accessories, and UK detecting rules.
-  keywords: beginner metal detector, metal detecting guide, best metal detector uk, coin shooting, vlf vs multi frequency
+  description: A practical UK beginner's guide to metal detecting. Learn how VLF, Multi-Frequency, and PI detectors compare, realistic budgets (£120–£900+), essential kit, and UK laws.
+  keywords: beginner metal detector, metal detecting guide, best metal detector uk, how to metal detect, vlf vs multi frequency
 ---
 
 ## The Ultimate Beginner’s Guide to Metal Detecting
 
+> For most UK beginners, a **Simultaneous Multi-Frequency (SMF)** detector is the most versatile first choice because it handles both farmland and wet, salty beaches without constant retuning. Expect to spend roughly **£120–£350** for an entry-level single-frequency or starter kit (such as the Minelab X-Terra Voyager), or **£400–£900** for a waterproof mid-range all-rounder like the Minelab Vanquish 60 series or X-Terra Elite. Always pair your machine with a handheld pinpointer, a sturdy digging tool, and explicit landowner permission before heading out.
+
 Starting out in metal detecting is exciting, but choosing the right equipment can quickly feel overwhelming. Between operating frequencies, ground balance settings, and discrimination patterns, it is easy to get lost before you have even dug your first target.
 
 Whether your goal is uncovering hammered silver coins on farmland, scanning beaches for lost rings, or finding historical artefacts in local fields, having the right setup makes all the difference.
+
+***
 
 ### 1. How Metal Detectors Work: Core Technologies
 
@@ -47,31 +41,37 @@ How the Signal Cycle Works:
 
 <strong>4. Audio &amp; Target ID:</strong> The processor produces a distinct tone and numerical readout on your display.
 
-Choosing the Right Technology:
+***
 
-<strong>• VLF (Very Low Frequency):</strong> Best for farmland, parks, and general coin hunting. Offers high discrimination accuracy, budget-friendly pricing, and long battery life, but struggles in wet, mineralised saltwater sand.
+## Choosing the Right Technology:
 
-<strong>• Simultaneous Multi-Frequency (SMF):</strong> Best for all-terrain, wet beaches, and mixed targets. Delivers great depth, ignores saltwater mineralisation, and offers top target separation.
+| Technology | Best For | Key Strength | Limitations |
+| --- | --- | --- | --- |
+| VLF (Very Low Frequency) Single Frequency | Fields, Parks, General Detecting | Budget Friendly | Struggles on Salty Beaches |
+| Multi Frequency (Multi IQ and Multi IQ+) | Everywhere | Stable Target I.D. Good Depth | Typically a higher price |
+| Pulse Induction (P.I.) | Gold Detecting, Salt Wet Sand, Mineralized Ground | Best Depth in Mineralized ground | Minimal Discrimination (You Will Dig More junk) |
 
-<strong>• Pulse Induction (PI):</strong> Best for deep sea diving and extreme gold prospecting. Delivers the deepest penetration in heavily mineralised soils, but provides minimal iron discrimination (you will dig more junk).
+***
 
-2\. Key Features to Look For
+## 2. Key Features to Look For
 
-Operating Frequency:
+### Operating Frequency:
 
-![Minelab Multi-IQ chart showing simultaneous frequencies from 5 kHz to 40 kHz](/img/multi-iq-Simplified-Curves.webp "Multi-IQ runs 5 to 40 kHz at once, from large silver to small gold")
+### ![Minelab Multi-IQ chart showing simultaneous frequencies from 5 kHz to 40 kHz](/img/multi-iq-Simplified-Curves.webp "Multi-IQ what is it and how does it work")
 
-<strong>• Low Frequency (3–10 kHz):</strong> Long wavelengths penetrate deep into clean soil, making them ideal for larger copper/silver coins and deep relics.
+<strong>• Low Frequency (4–10 kHz):</strong> Long wavelengths penetrate deep into clean soil, making them ideal for larger copper/silver coins and deep relics.
 
-<strong>• High Frequency (30+ kHz):</strong> Short wavelengths pick up tiny, low-conductivity targets such as thin hammered coins, small gold jewellery, and fine chains.
+<strong>• High Frequency (40+ kHz):</strong> Short wavelengths pick up tiny, low-conductivity targets such as thin hammered coins, small gold jewellery, and fine chains.
 
-<strong>• Multi-Frequency:</strong> Broadcasts multiple frequencies simultaneously, capturing both small shallow targets and large deep items in a single sweep.
+<strong>• Multi-Frequency (Multi IQ And Multi IQ+):</strong> Broadcasts multiple frequencies simultaneously, capturing both small shallow targets and large deep items in a single sweep.
 
-Discrimination &amp; Target ID (TID):
+***
+
+### Discrimination &amp; Target ID (TID):
 
 ![Minelab Vanquish 560 screen showing volume level 6 with a thumb on the buttons](/img/560-vol_c8fhftm8.webp "The Vanquish 560 shows target ID numbers along the top of the screen")
 
-Discrimination allows your detector to ignore unwanted trash like rusty nails, foil, and modern pull-tabs. The screen displays a numerical reference to identify what lies beneath the coil:
+**Discrimination** allows your detector to **_ignore unwanted trash_** like rusty nails, foil, and modern pull-tabs. The screen displays a numerical reference to identify what lies beneath the coil:
 
 <strong>• Low IDs (-19–0):</strong> Ferrous metals (iron, steel nails, wire).
 
@@ -79,59 +79,101 @@ Discrimination allows your detector to ignore unwanted trash like rusty nails, f
 
 <strong>• High IDs (31–99):</strong> High-conductive metals (copper, bronze, silver coins).
 
-Ground Balancing &amp; Recovery Speed:
+***
+
+### Ground Balancing &amp; Recovery Speed:
 
 ![Minelab Equinox 900 tutorial thumbnail with the words how to ground balance](/img/900-ground-balance_v7wbufjq.webp "Ground balancing tunes the detector to the soil underfoot")
 
 <strong>• Ground Balance:</strong> Natural ground contains trace minerals that cause false signals. Automatic Ground Balance continuously monitors and tunes out soil chatter on the fly—making it ideal for beginners.
 
-![Minelab X-Terra Elite getting started guide thumbnail with the control box on a beach](/img/XTE-intro_WEB.webp "Getting started with the X-Terra Elite Expedition Pack")
+<strong>• Recovery Speed:</strong> This measures how fast your machine resets between targets. A fast recovery speed lets you detect a silver coin lying just inches away from an iron nail without masking the good signal. Entry Level metal detectors usually have pre-set Recovery speeds which are built into the Search Modes. Advanced detectors let you adjust the recovery speed for different scenarios.
 
-<strong>• Recovery Speed:</strong> This measures how fast your machine resets between targets. A fast recovery speed lets you detect a silver coin lying just inches away from an iron nail without masking the good signal.
-
-To browse beginner machines and starter kits, visit Crawfords Metal Detectors:
-
-[https://crawfordsmd.com/metal-detectors/beginners-childrens-detectors](https://crawfordsmd.com/metal-detectors/beginners-childrens-detectors)
+***
 
 ### 3. How Much Should You Spend?
 
-![Minelab X-Terra Voyager kit with coil, headphones, spare batteries, backpack and spade](/img/voyager-pack_w1lg3wcq.webp "The X-Terra Voyager bundle is a ready-to-go starter kit")
+| Tier | Typical Uk Budget | Key Features | Best For | Models Viewed |
+| --- | --- | --- | --- | --- |
+| Entry Level | £120 - £350 | Pre-set Search Modes, Lightweight, Single Frequency, Basic Discrimination | Beginners, New Users | Minelab Voyager. X-Terra Pro, Vanquish 360 |
+| Mid- Range | £400- £850 | Waterproof, Faster Recovery Speed, More Features | Dedicated Beginners | Vanquish 460  and 560, X-Terra Elite |
+| High End | £900+ | Maximum Performance, More Settings & Features | Experienced Detectorist or not looking to upgrade for a while | Minelab Manticore, Equinox 700/900 |
+
+***
+
+![Minelab X-Terra Voyager beginner metal detector starter kit with coil, headphones, and backpack](/img/voyager-pack_w1lg3wcq.webp "The X-Terra Voyager bundle is a ready-to-go starter kit")
 
 <strong>• Entry-Level (£120 – £350):</strong> Includes pre-set search modes, lightweight frames, single frequency, and basic iron discrimination. Best for first-time hobbyists wanting an intuitive, plug-and-play machine.
 
-![Minelab Vanquish 60 series detector resting on a stubble field under a cloudy sky](/img/60-field_kb6gk9vb.webp "Light enough for a full day sweeping a stubble field")
+![Minelab Vanquish 60 series detector resting on a stubble field under a cloudy sky](/img/60-field_kb6gk9vb.webp "Minelab Vanquish Beginners metal detector")
 
-![Minelab X-Terra Elite Expedition Pack control box on a sandy beach](/img/XTE-intro.webp "The X-Terra Elite is a capable beach machine at mid-range money")
+{{product key="v360"}}
+
+{{product key="x-terra-pro"}}
+
+{{product key="voyager"}}
+
+***
 
 <strong>• Mid-Range (£400 – £850):</strong> Includes simultaneous multi-frequency, waterproof housings, fast recovery speeds, and custom audio. Best for dedicated beginners and intermediate users seeking all-terrain versatility.
 
-![Minelab Equinox 900 control box lying over short green grass](/img/nox-900a_30mpj44c.webp "Equinox 900: waterproof multi-frequency detecting for beach and field")
+![Minelab X-Terra Elite Expedition Pack control box on a sandy beach](/img/XTE-intro.webp "The X-Terra Elite is a capable beach machine at mid-range money")
 
-![Minelab Manticore leaning on a wooden groyne on a beach at sunrise](/img/manticore_webpage_w87pkd3e.webp "Early beach session with the Manticore, a detector you will not outgrow")
+{{product key="x-terra-elite"}}
+
+{{product key="vanquish-560"}}
+
+***
 
 <strong>• High-End (£900+):</strong> Delivers maximum detection depth, low-latency wireless audio, and advanced ground filtering. Best for experienced detectorists hunting difficult or worked-out historical sites.
+
+![Minelab Equinox 900 control box lying over short green grass](/img/nox-900a_30mpj44c.webp "Equinox 900: waterproof multi-frequency detecting for beach and field")
+
+{{product key="equinox-900"}}
+
+![Minelab Manticore leaning on a wooden groyne on a beach at sunrise](/img/manticore_webpage_w87pkd3e.webp "Minelab Manticore is ideal for beach metal detecting")
+
+{{product key="manticore"}}
+
+***
 
 ### 4. Essential Accessories for Every Hunt
 
 A detector alone is only half the kit. Equipping yourself with the right gear ensures smoother digs and protects your finds:
 
-![Minelab Pro-Find 40 pinpointer with its red grip on the grass beside a detector](/img/pro-find-40-image-web_9zwmcxnf.webp "A pinpointer speeds up every dig and protects your finds")
+![Minelab Pro-Find 40 pinpointer with its red grip on the grass beside a detector](/img/pro-find-40-image-web_9zwmcxnf.webp "Minelab Pro-find waterproof handheld metal detector")
 
 <strong>• Handheld Pinpointer:</strong> A compact probe that pinpoints targets inside the dug plug, cutting recovery time in half and protecting delicate coins from trowel scratches.
 
-![Two serrated stainless steel hand diggers in sheaths on a wall beside beach sand](/img/20230422_064036.webp "Serrated hand diggers cut clean plugs in turf and sand")
+{{product key="pro-find-40"}}
+
+***
+
+[![Two serrated stainless steel hand diggers in sheaths on a wall beside beach sand](/img/20230422_064036.webp "Hand digging tool for metal detecting")](/loxley-digging-bundle?tracking=fa202437c9)
+
+{{product key="pro-spade"}}
 
 <strong>• Specialist Digging Tool / Spade:</strong> A serrated hand trowel for clean cuts in turf, or a dedicated long-handled spade for ploughed pasture.
 
-![CMD finds pouch with a pinpointer in its holder lying on grass](/img/cmd-pouch_vpw4m5nl.webp "Two pockets keep good finds apart from rusty junk")
+***
 
-<strong>• Finds Pouch:</strong> Dual-pocket carry bags keep valuable artefacts safe while keeping dug iron rubbish separated for disposal.
+<strong>• A Good quality Finds Pouch :</strong> for good finds and trash
+
+![CMD finds pouch with a pinpointer in its holder lying on grass](/img/cmd-pouch_vpw4m5nl.webp "Finds pouch for metal detecting finds, Beginner to pro")
+
+{{product key="pro-pouch"}}
+
+{{product key="coinpod"}}
+
+***
 
 <strong>• Over-Ear Headphones:</strong> Blocks wind noise, increases machine battery life, and ensures you hear faint, deep audio whispers.
 
-Browse digging tools, pin pointers, and accessories at Crawfords Metal Detectors:
+![Good cheap headphones for metal detecting Loxley RX3 are shown](/img/loxley-rx3-headphones.webp "Good cheap headphones for metal detecting beginners")
 
-[https://crawfordsmd.com/metal-detecting-accessories](https://crawfordsmd.com/metal-detecting-accessories)
+<strong>• Over-Ear Headphones:</strong> Blocks wind noise, increases machine battery life, and ensures you hear faint, deep audio whispers.
+
+***
 
 ### 5. Field Technique: Best Practices for Better Finds
 
@@ -143,6 +185,10 @@ Browse digging tools, pin pointers, and accessories at Crawfords Metal Detectors
 
 <strong>4. Leave No Trace:</strong> Cut neat, three-sided plugs in grassy areas, fold the flap back, recover the item, and firmly replace the turf so the site looks untouched.
 
+{{youtube id="u4WKMaN1cNs" title="Beginners Guide to Metal Detecting"}}
+
+***
+
 ### 6. UK Metal Detecting Laws and Code of Conduct
 
 <strong>• Landowner Permission:</strong> Always obtain clear permission from the private landowner before stepping onto any land. Detecting without permission constitutes trespass and theft.
@@ -151,4 +197,34 @@ Browse digging tools, pin pointers, and accessories at Crawfords Metal Detectors
 
 <strong>• Scheduled Monuments:</strong> Detecting on Scheduled Monuments, Ministry of Defence land, or Sites of Special Scientific Interest (SSSIs) is strictly illegal.
 
-<strong>• The Treasure Act 1996:</strong> Any potential treasure finds (gold or silver objects over 300 years old, or coin hoards) must be reported to your local Finds Liaison Officer (FLO) within 14 days of when you are aware of it being treasure, under the Portable Antiquities Scheme (PAS).
+<strong>• The Treasure Act 1996:</strong> Any potential treasure finds (gold or silver objects over 300 years old, or coin hoards) must be reported to your local Finds Liaison Officer (FLO) within 14 days of when you are aware of it being treasure, under the [Portable Antiquities Scheme](/links/) (PAS).
+
+***
+
+## Frequently Asked Questions
+
+### How much does a good beginner metal detector cost in the UK?
+
+A reliable entry-level metal detector in the UK typically costs between **£120 and £350**. For around £149 you can pick up a complete starter kit like the **Minelab X-Terra Voyager** (including headphones, digging tool, and backpack) for dry inland ground, while spending roughly £200–£300 unlocks simultaneous multi-frequency (SMF) machines such as the \*\*Minelab Vanquish 360\*\* or \*\*Nokta Score\*\* for mixed ground and wet beaches.
+
+### Do you need a licence to metal detect in the UK?
+
+You do not need a government licence to own or use a metal detector, **but you generally must have landowner permission** before stepping onto any land—including farmland, parks, woods, and common land. 
+
+On Crown Estate foreshore in England, Wales, and Northern Ireland (between mean high and mean low water), detecting is generally allowed under permissive consent provided you follow their terms and conditions, avoid hard-pack excavation, and report finds. Some areas—such as the River Thames foreshore, leased beaches, and certain council-owned coastlines—have separate permit schemes or bans, and Scheduled Monuments, National Trust sites, and SSSIs are off-limits.
+
+### What is the difference between VLF and Multi-Frequency metal detectors?
+
+A **VLF (Very Low Frequency)** detector transmits a single frequency, which works well and keeps costs down on dry farmland and parks, but often struggles with false signals on wet, mineralised salt sand. A **Simultaneous Multi-Frequency (SMF)** detector (such as **Minelab's Multi-IQ and Multi IQ+**) transmits multiple frequencies at once—giving you better depth, stronger target separation in mineralized soil, and stable performance on wet beaches without needing to constantly switch modes.
+
+### Can you use a beginner metal detector on wet beach sand?
+
+Only if it uses simultaneous multi-frequency (SMF) technology or is specifically designed for salt water. Most entry-level single-frequency VLF detectors chatter and lose depth on wet, salty sand due to ground mineralisation. If you plan to detect on beaches regularly, start with an affordable SMF machine like the **Minelab Vanquish 360** or step up to a fully waterproof mid-range detector like the **Minelab X-Terra Elite**.
+
+### What do you have to do if you find treasure in the UK?
+
+In **England, Wales, and Northern Ireland**, any find that meets the legal definition of treasure under the **Treasure Act 1996** (such as gold or silver objects at least 300 years old, or two or more precious-metal coins of that age found together) must be reported to the local coroner or Finds Liaison Officer (FLO) within **14 days** of discovering it may be treasure. In **Scotland**, different rules apply under the law of _Bona Vacantia_ (Treasure Trove), where all archaeological finds belong to the Crown and must be reported.
+
+### What essential accessories do beginners need alongside a detector?
+
+Alongside the detector itself, the four most useful extras are a **handheld pinpointer** (to locate targets quickly inside the dug plug without scratching coins), a **sturdy digging tool** (a small hand digging tool for turf or a long-handled spade for ploughed fields), a **dual-pocket finds pouch** (to keep good finds separate from scrap metal), and **Headphones** (to block wind noise, hear faint deep signals, and most metal detecting clubs and events require the use of headphones).
