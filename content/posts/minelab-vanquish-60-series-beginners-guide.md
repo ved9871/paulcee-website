@@ -1,5 +1,5 @@
 ---
-title: minelab-vanquish-60-series-beginners-guide
+title: Minelab Vanquish 60 Series Beginners Guide
 datePublished: 2026-12-15T19:32:00
 draft: false
 noindex: false
@@ -13,11 +13,11 @@ tags:
   - Metal Detector Settings
 cover: /img/blogs/minelab-vanquish-tutorials-pt-3.webp
 heroVideo: https://youtu.be/b3MtFE_79yo
-summary: Learn how to set up and master your Minelab Vanquish 360, 460, or 560 out in the field, from running automatic noise cancel to understanding what the horseshoe button actually does. Follow along as we break down how to tell crisp coin tones from iron grunts, pinpoint accurately, and dig neat plugs that keep landowners happy.
+summary: Just picked up a Minelab Vanquish 360, 460, or 560? Here is my practical UK beginners guide covering search modes, sensitivity, Target IDs, headphones, and digging tips to get you started.
 seo:
-  title: 'Minelab Vanquish 60 Series Guide: Settings & Digging Tips'
+  title: 'Minelab Vanquish 60 Series Beginners Guide: Setup, Settings & Digging Tips'
   description: Learn how to set up your Minelab Vanquish 360, 460, or 560. Covers automatic noise cancel, the horseshoe button, good target tones, and neat plug digging.
-  keywords: Minelab Vanquish 60 series settings, Minelab Vanquish 360, Minelab Vanquish 460, Minelab Vanquish 560, Minelab Vanquish beginner guide, what does the horseshoe button do on Minelab Vanquish, Minelab Vanquish noise cancel, how to pinpoint with Minelab Vanquish, Minelab Vanquish VDI numbers, metal detecting for beginners UK
+  keywords: Minelab Vanquish 60 series beginners guide, Vanquish 360, Vanquish 460, Vanquish 560, Vanquish 60 settings, Multi-IQ metal detector UK, beginner metal detecting guide
 ---
 
 ## Minelab Vanquish 60 Series Beginner’s Guide: 
