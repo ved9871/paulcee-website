@@ -101,12 +101,6 @@ The unique collapsible shaft system of the Vanquish 40 series is still one of th
 
 ***
 
-### The Verdict
-
-New technology is flashy, but **proven performance will find coins and relics.** The Minelab Vanquish 40 Series has found millions of coins, rings, and relics across the globe. It is rugged, reliable, and ready to go.
-
-**Don't wait for the future. Start finding history today with the Vanquish 40 Series.**
-
 ![Man testing a Minelab Vanquish at a metal detecting rally in a ploughed field](/img/DSC01037_ejo2dtya.webp "Putting the Vanquish through its paces at a rally")
 
 **_The BEST Metal detector for beginners and Kids out of the Box is a turn on and go metal detector that works on the beach or on land, ideal also as a back up metal detector. Super small compact design fits easily in a backpack._**
@@ -118,6 +112,10 @@ New technology is flashy, but **proven performance will find coins and relics.**
 ![Four Energizer lithium AA batteries in the Minelab Vanquish 540 battery compartment](/img/P1040955_a_ncbv36py.webp "Runs on ordinary AA batteries")
 
 {{product key="vanquish-540"}}
+
+> **The Verdict** 
+
+**New technology gets the headlines, but proven performance is what fills your finds pouch. The Minelab Vanquish 40 Series has found millions of coins, rings, and relics around the world. It is rugged, reliable, easy to fold into a backpack, and works on both land and wet beach sand straight out of the box—whether you are a complete beginner, buying for a younger detectorist, or just after a dependable backup machine**.
 
 ***
 
