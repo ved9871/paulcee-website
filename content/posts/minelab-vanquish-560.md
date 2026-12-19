@@ -3,21 +3,13 @@ title: "Minelab Vanquish 560 Review: What's New vs the Vanquish 540"
 datePublished: 2025-09-19T15:39:00
 draft: false
 noindex: false
-topic: minelab-vanquish
+topic: beginners
 tags:
-  - minelab
-  - vanquish
-  - '560'
-  - vanquish
-  - '60'
-  - series
-  - new
-  - minelab
-  - vanquish
-  - vanquish
-  - '460'
-  - vanquish
-  - '360'
+  - minelab vanquish 560 specification
+  - Minelab Vanquish 360
+  - minelab vanquish 460
+  - minelab vanquish help
+  - Metal detecting for beginners
 cover: /img/b-v560-spec.webp
 heroVideo: nrMw2oEBDyQ
 summary: 'Full look at the Minelab Vanquish 560: 5 m waterproofing, -19 to 99 target IDs, Equinox/Coiltek coil compatibility, and side-by-side 560 vs 540 specs.'
