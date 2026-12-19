@@ -15,7 +15,7 @@ cover: /img/b-comparison.webp
 heroVideo: HZkSggRUZrg
 summary: what is the differance between the minelab Vanquish 340 and Vanquish 540
 seo:
-  title: Minelab Vanquish 340 or Vanquish 540 - Blog
+  title: Minelab Vanquish 340 or Vanquish 540
   description: what does the minelab vanquish 540 have that the vanquish 340 is missing, both have multi iq but the vanquish 540 has more settings and features
   keywords: minelab vanquish vs, vanquish 340, vanquish 540, minelab vanqish compare, crawfords metal detectors
 ---
