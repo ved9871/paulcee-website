@@ -18,8 +18,8 @@ summary: |-
   Minelab Vanquish 540 Metal Detector UK
   First roman Brooch Find
 seo:
-  title: Minelab Vanquish 540 Roman - Blog
-  description: roman finds today with the vanquish 540, metal detecting on fields, a great 1sr metal detector available from crawfords metal detectorss
+  title: Minelab Vanquish 540 Roman Finds
+  description: roman finds today with the vanquish 540, metal detecting on fields, a great 1st metal detector available from crawfords metal detectors
   keywords: minelab vanquish 540 uk, crawfords metal detectors, minelab vanquish settings
 ---
 
@@ -34,5 +34,3 @@ UK ROMAN FINDS The Minelab Vanquish 540 Pro metal detecting on fields Super smal
 MINELAB VANQUISH Metal Detecting
 
 {{product key="vanquish-540"}}
-
-[MINELAB IN DEPTH](https://www.paulcee.co.uk/social-sites/)
