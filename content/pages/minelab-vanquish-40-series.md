@@ -12,7 +12,7 @@ seo:
 
 ## Minelab Vanquish 40 series
 
-![minelab vanquish a budget metal detector for beginners](/img/20190914_114002_pvnq70ue.webp "*small* Vanquish 540 screen at a metal detecting rally")
+![minelab vanquish a budget metal detector for beginners](/img/20190914_114002_pvnq70ue.webp "Vanquish 540 screen at a metal detecting rally")
 
 > Quick Summary: The Minelab Vanquish 40 Series (340, 440, and 540) remains one of the best value turn-on-and-go Multi-IQ lineups in the UK. Choose the 340 for pure simplicity on a tight budget, the 440 for the everyday sweet spot with a dedicated Pinpoint button, or the 540 for Bluetooth aptX Low Latency audio, a red backlight, Iron Bias control, and rechargeable AA batteries in the box.
 
