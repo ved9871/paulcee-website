@@ -5,14 +5,10 @@ draft: false
 noindex: false
 topic: other-detectors
 tags:
-  - Minelab
-  - Go
-  - find
-  - '40'
-  - Entry
-  - level
-  - detector
-  - review
+  - Minelab Go Find
+  - cheap metal detector
+  - a good cheap metal detector
+  - metal detector for kids
 cover: /img/b-go-find-40-web.webp
 heroVideo: -tQ8UPpDcYw
 summary: Minelab Gofind series of metal detectors, review and testing
@@ -29,5 +25,3 @@ seo:
 ## The go-find metal detector is it any good
 
 on test for [minelab](/minelab-manticore/) and [Crawfords metal detecting store](http://www.crawfordsmd.com). This is a prototype model and doesn't have the Bluetooth feature enabled. There will be 3 in the range and are superb entry level machines. From what I've already tested this is going to be a great machine, Recovery and discrimination is pretty swift. It has L.E.D display and coloured lights to help with identifying good targets and iron. Looking forward to getting this out and hopefully will be a great review. Have a great weekend and happy hunting
-
-I will be testing and Reviewing this Detector over the weekend
