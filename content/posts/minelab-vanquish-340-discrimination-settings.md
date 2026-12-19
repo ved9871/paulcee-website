@@ -5,18 +5,14 @@ draft: false
 noindex: false
 topic: sanquish-settings
 tags:
-  - minelab
-  - vanquish
-  - '340'
-  - metal
-  - detector
-  - discrimination
-  - settings
+  - minelab vanquish 340
+  - vanquish minelab
+  - 340 vanquish
 cover: /img/b-vanq_tutorials_discrim_web.webp
 heroVideo: hqBnFZE2Q80
 summary: Minelab Vanquish 340 Discrimination Settings for effective metal detecting
 seo:
-  title: Minelab Vanquish 340 Discrimination settings - Blog
+  title: Minelab Vanquish 340 Discrimination settings
   description: how to use and set up discrimination on a minelab vanquish metal detector
   keywords: minelab vanquish, discrimination settings, how to, help, metal detector, uk settings
 ---
