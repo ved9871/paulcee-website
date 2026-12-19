@@ -3,7 +3,7 @@ title: Minelab Vanquish Setup & Settings Guide (340, 440 & 540)
 datePublished: 2019-10-26T18:03:00
 draft: false
 noindex: false
-topic: minelab-vanquish
+topic: beginners
 tags:
   - Minelab Vanquish
   - vanquish 540
