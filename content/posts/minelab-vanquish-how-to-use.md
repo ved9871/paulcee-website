@@ -184,9 +184,9 @@ Proper Coil Control:
 
 <strong>• Backfill:</strong> Always backfill your holes neatly, leaving no trace. This respects the land and ensures future access.
 
-<strong>Understanding Signals:</strong>
+***
 
-\\
+<strong>Understanding Signals:</strong>
 
 ![Minelab Vanquish screen showing Target ID 22 on a coin signal in dry ground](/img/vanquish-coinshoot.webp "A solid, repeatable Target ID of 22 on a good coin signal")
 
@@ -270,7 +270,6 @@ Ideal for keeping those worked hard for finds safe.
 - Perform Noise Cancel.
 - Check for electromagnetic interference (power lines, mobile phones, other detectors).
 - Ensure your coil cable is tightly wound around the shaft.
-
 - No Power:
 - Check battery charge.
 - Ensure batteries are inserted correctly.
@@ -297,7 +296,7 @@ The Minelab Vanquish price varies by model. <strong>_Always purchase from author
 
 ![Detectorist holding a Minelab Vanquish on mineralised ground, thumbnail comparing Vanquish and Simplex+](/img/vanq_simplex_vhqpcfgl.webp "Vanquish against the Simplex+ on mineralised ground")
 
-<strong>Minelab Vanquish vs. [Other Detectors\]:</strong> You might see discussions comparing the Minelab Vanquish vs. other detectors like the Nokta Legend or even Minelab's own Equinox series. The Vanquish stands out for its simplicity, Multi-IQ performance, and excellent value for money. It's often seen as the stepping stone into advanced detecting without the complexity or higher price tag of professional machines. If you love the Vanquish, you might consider an [Equinox](/minelab-equinox/) or [Vanquish 60 Series](/minelab-vanquish-60-series/) and [ X-Terra Elite](/minelab-x-terra/) down the line for even more advanced features, but the Vanquish will serve you exceptionally well for years to come.
+<strong>Minelab Vanquish vs. [Other Detectors\]:\</strong> You might see discussions comparing the Minelab Vanquish vs. other detectors like the Nokta Legend or even Minelab's own Equinox series. The Vanquish stands out for its simplicity, Multi-IQ performance, and excellent value for money. It's often seen as the stepping stone into advanced detecting without the complexity or higher price tag of professional machines. If you love the Vanquish, you might consider an [Equinox](/minelab-equinox/) or [Vanquish 60 Series](/minelab-vanquish-60-series/) and [ X-Terra Elite](/minelab-x-terra/) down the line for even more advanced features, but the Vanquish will serve you exceptionally well for years to come.
 
 Conclusion: Get Out and Detect!
 
