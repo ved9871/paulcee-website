@@ -4,7 +4,10 @@ datePublished: 2026-01-09T08:31:00
 draft: false
 noindex: false
 topic: minelab-equinox
-tags: []
+tags:
+  - equinox iron bias
+  - Minelab Equinox
+  - Minelab Equinox settings
 cover: /img/b-iron-bias-explained.webp
 heroVideo: o6n_H_onH3o
 summary: |-
