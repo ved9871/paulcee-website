@@ -3,7 +3,7 @@ title: Minelab Vanquish Battery pack
 datePublished: 2020-09-07T17:03:00
 draft: false
 noindex: false
-topic: manticore-settings
+topic: coils-and-gear
 tags:
   - Minelab Vanquish Battery
   - Vanquish power bank
