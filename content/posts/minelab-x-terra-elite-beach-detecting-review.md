@@ -1,5 +1,5 @@
 ---
-title: minelab-x-terra-elite-beach-detecting-review
+title: Minelab X-Terra Elite Beach Detecting Best Wet Sand Settings
 datePublished: 2026-12-12T13:07:00
 draft: false
 noindex: false
@@ -12,12 +12,12 @@ cover: /img/blogs/elite-beach.webp
 heroVideo: udV6b54iFCU
 summary: Tested on UK wet saltwater sand, the Minelab X-Terra Elite brings Multi-IQ depth, iron separation, and IP68 waterproofing at a mid-range price. Here are the proven beach settings, coil options, and how it compares to the Equinox 900.
 seo:
-  title: 'Minelab X-Terra Elite Beach Detecting Review: Best Wet Sand Settings'
+  title: Minelab X-Terra Elite Beach Detecting Best Wet Sand Settings
   description: Real-world Minelab X-Terra Elite beach metal detecting review. See proven Beach 2 settings, deep coin Target IDs, compatible coils, and Equinox 900 comparison.
   keywords: Minelab X-Terra Elite beach review,  Minelab X-Terra Elite beach settings,  Minelab X-Terra Elite wet sand,  X-Terra Elite vs Equinox 900
 ---
 
-## Minelab X-Terra Elite Beach Detecting Review: 
+## Minelab X-Terra Elite Beach Detecting Settings 
 
 **_Real-World Wet Sand Performance & Setup_**
 
