@@ -1,6 +1,8 @@
 ---
 title: Minelab Vanquish Beach
 datePublished: 2020-02-02T21:35:00
+draft: false
+noindex: false
 topic: minelab-vanquish
 tags:
   - Minelab
@@ -12,7 +14,7 @@ cover: /img/b-vanquish_1.webp
 heroVideo: u9OzVsaWk6U
 summary: Minelab Vanquish Beach Metal Detecting A Beginners story
 seo:
-  title: Minelab Vanquish Beach test - Blog
+  title: Minelab Vanquish Beach Test
   description: how does a beginner start metal detecting with a minelab vanquish, from detecting in water to dry sand the vanquish will work
   keywords: minelab vanquish beach, minelab vanquish settings, paul cee minelab vanquish, crawfords metal detectors, paul cee
 ---
