@@ -3,7 +3,7 @@ title: Minelab Vanquish Sensitivity Settings
 datePublished: 2020-05-09T15:38:00
 draft: false
 noindex: false
-topic: minelab-vanquish
+topic: beginners
 tags:
   - Minelab vanquish Sensitivity
   - Vanquish settings
