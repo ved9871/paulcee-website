@@ -3,7 +3,7 @@ title: HOW to Use A Minelab Vanquish
 datePublished: 2025-06-08T19:02:00
 draft: false
 noindex: false
-topic: minelab-vanquish
+topic: beginners
 tags:
   - Minelab Vanquish
   - How to use
