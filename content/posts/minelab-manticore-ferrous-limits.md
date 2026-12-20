@@ -23,27 +23,36 @@ seo:
 
 ## The Minelab Manticore has a feature called Ferrous Limits
 
-### which allows you to control how the detector classifies ferrous targets.
+### which allows you to control how the detector classifies ferrous targets
 
-The **upper ferrous limits** control how the detector classifies large, round ferrous objects, such as iron nails. The **lower ferrous limits** control how the detector classifies flat, thin ferrous objects, such as sheet metal and bottle-caps.
+> Quick Summary: This earlier 2023 video walks through the basics of Minelab Manticore Ferrous Limits. For my updated 2026 guide with 2D ID Map screenshots and Custom Ferrous Limits examples from UK fields, see my newer [Manticore Ferrous Limits guide](/blog/manticore-ferrous-limits/).
 
-By adjusting the Ferrous Limits, you can customise the detector's response to ferrous targets. For example, if you want to reduce the number of iron nails that the detector reports as non-ferrous, you can lower the upper ferrous limits. Or, if you want to better detect flat, thin ferrous objects, you can raise the lower ferrous limits.
+***
 
-The default Ferrous Limits settings have selective factory pre-sets These settings provide a good balance of target separation and sensitivity to ferrous targets. However, you may need to adjust the Ferrous Limits depending on the type of terrain you are detecting in and the types of targets you are looking for.
+### How Upper and Lower Ferrous Limits Work
 
-## To adjust the Ferrous Limits on the Minelab Manticore, follow these steps:
+Ferrous Limits on the Minelab Manticore control what the detector classifies as iron on the 2D ID Map—they are separate from your discrimination pattern.
 
-1. Press the **Menu** button.
-2. Use the arrow keys to select **Settings**.
-3. Use the arrow keys to select **Ferrous Limits**.
-4. Use the arrow keys to adjust the upper and lower ferrous limits.
-5. Press the **Enter** button to save your changes.
+The upper ferrous limit covers nails, screws, and small ferrous items that tend to plot above the centre conductivity line. Raising the upper limit widens the shaded iron band so more iron falsing is classified as iron.
 
-## Here are some tips for adjusting the Ferrous Limits on the Minelab Manticore:
+The lower ferrous limit covers flat, thin ferrous objects such as steel bottle caps and sheet metal that tend to plot below the centre conductivity line. Raising the lower limit expands the lower iron band to catch more of those flat iron targets.
+
+When you are detecting on cleaner ground with light iron, lowering both limits narrows the iron bands, opening up more of the 2D screen for maximum separation and target recovery.
+
+***
+
+### How to Adjust Ferrous Limits on the Minelab Manticore
+
+1. Open the Settings menu on your Manticore and select Ferrous Limits.
+2. Choose Upper or Lower depending on the type of iron falsing you are seeing on the 2D screen.
+3. Adjust the level slightly while testing over a known nail, bottle cap, or good coin target.
+4. Save your changes and test on your field—or store the shape in one of the Custom slots if you want to keep a setting for a specific site.
+
+***
+
+#### Here are some tips for adjusting the Ferrous Limits on the Minelab Manticore:
 
 - Start with the default settings and adjust them from there.
 - Use a test target, such as an iron nail or a bottle cap, to help you adjust the limits.
 - Experiment with different settings to see what works best for you.
 - Be aware that adjusting the Ferrous Limits can affect the detector's response to other types of targets.
-
-I hope this helps!
