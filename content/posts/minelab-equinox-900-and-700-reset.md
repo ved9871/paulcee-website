@@ -5,11 +5,9 @@ draft: false
 noindex: false
 topic: equinox-settings
 tags:
-  - equinox
-  - '900'
-  - Equinox 900 tutorial
-  - settings
-  - reset
+  - minelab equinox reset
+  - equinox 900 tutorial
+  - beginners guide to metal detecting
 cover: /img/b-equinox-900-tutorials.webp
 heroVideo: w1cDbmp-PUc
 summary: Two ways to reset a Minelab Equinox 900, 800, 700, or 600—step-by-step guide to a full factory reset or resetting a single search profile.
@@ -31,7 +29,7 @@ seo:
 
 ***
 
-Performing a FULL Factory RESET on your Minelab Equinox 900 and 700 metal detector can be necessary for several reasons, and these are for the Equinox 900, 800, 700 and 600 detectors
+Performing a **_FULL Factory RESET_** on your Minelab Equinox 900 and 700 metal detector can be necessary for several reasons, and these are for the Equinox 900, 800, 700 and 600 detectors
 
 - **Technical Issues:** If the device is experiencing software glitches, errors, or unusual behaviour, a factory reset can often resolve these issues by restoring the Equinox's default settings.
 - **Customisation:** If you've made numerous adjustments to your Minelab Equinox settings and want to revert to the original factory settings, a reset allows you to start afresh.
