@@ -6,8 +6,8 @@ noindex: false
 topic: manticore-settings
 tags:
   - Minelab Manticore Settings
-  - Minelab Manticore
-  - Tutorial
+  - Minelab Manticore tutorial
+  - minelab manticore noise cancel
 cover: /img/b-manticore_emi.webp
 heroVideo: FKQsXUGtfuc
 summary: Practical tips for taming EMI on the Minelab Manticore—electric fences, underground cables, rallies, Wi-Fi, and mobile phone interference.
