@@ -1,5 +1,5 @@
 ---
-title: Minelab Manticore 2D Screen Guide Reading Target ID Maps
+title: 'Minelab Manticore 2D Screen Guide: Reading Target ID Maps'
 datePublished: 2025-12-24T11:11:00
 draft: false
 noindex: false
@@ -13,7 +13,7 @@ cover: /img/b-210523_manticore.webp
 heroVideo: Kt3HQN17ank
 summary: Beginner's guide to the Minelab Manticore 2D ID Map screen. Learn to spot solid coin dots, smears, and steel bottle caps using Multi-IQ+ target traces.
 seo:
-  title: Minelab Manticore 2D Screen Guide Reading Target ID Maps
+  title: 'Minelab Manticore 2D Screen Guide: Reading Target ID Maps'
   description: Beginner's guide to the Minelab Manticore 2D ID Map screen. Learn to spot solid coin dots, smears, and steel bottle caps using Multi-IQ+ target traces.
   keywords: Minelab Manticore, 2D Screen, Target ID Map, gold detection, metal detecting, beginner guide, trash identification, treasure hunting, metal detector tips
 ---
