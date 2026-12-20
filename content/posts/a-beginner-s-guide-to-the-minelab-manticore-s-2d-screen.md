@@ -1,22 +1,20 @@
 ---
-title: A Beginner’s Guide to the Minelab Manticore’s 2D Screen
+title: Minelab Manticore 2D Screen Guide Reading Target ID Maps
 datePublished: 2025-12-24T11:11:00
 draft: false
 noindex: false
 topic: minelab-manticore
 tags:
-  - minelab
-  - manticore
-  - settings
-  - 2d
-  - ferrous
-  - limits
+  - minelab manticore
+  - manticore settings
+  - manticore ferrous limits
+  - manticore 2d screen
 cover: /img/b-210523_manticore.webp
 heroVideo: Kt3HQN17ank
-summary: Confused by the Minelab Manticore's screen? Learn how to read the 2D Target ID Map to distinguish gold from bottle caps and dig less trash.
+summary: Beginner's guide to the Minelab Manticore 2D ID Map screen. Learn to spot solid coin dots, smears, and steel bottle caps using Multi-IQ+ target traces.
 seo:
-  title: A Beginner’s Guide to the Minelab Manticore’s 2D Screen
-  description: Confused by the Minelab Manticore's screen? Learn how to read the 2D Target ID Map to distinguish gold from bottle caps and dig less trash.
+  title: Minelab Manticore 2D Screen Guide Reading Target ID Maps
+  description: Beginner's guide to the Minelab Manticore 2D ID Map screen. Learn to spot solid coin dots, smears, and steel bottle caps using Multi-IQ+ target traces.
   keywords: Minelab Manticore, 2D Screen, Target ID Map, gold detection, metal detecting, beginner guide, trash identification, treasure hunting, metal detector tips
 ---
 
@@ -26,9 +24,9 @@ seo:
 
 ### Learn how to read the Minelab Manticore 2D Target ID Map 
 
-To distinguish gold from bottle caps and dig less trash.
+> Quick Summary: The Minelab Manticore's 2D ID Map (Target Trace) plots both conductivity (left to right) and ferrous content (top to bottom) at the same time. Clean non-ferrous coins and jewellery usually plot as tight dots on the centre horizontal line, while iron nails, steel bottle caps, and jagged foil tend to smear or pull into the upper or lower ferrous bands.
 
-Introduction
+To distinguish gold from bottle caps and dig less trash.
 
 Every metal detectorist knows the feeling. You get a solid, target tone signal. The Target ID number looks promising. You dig a perfect plug, anticipating a silver coin, only to pull out… a rusty bottle cap. Again.
 
@@ -66,13 +64,13 @@ Here is the simple breakdown of the screen layout:
 
 ***
 
-## How to use the Manticore 2D Screen F.A.Q's
+## How to Read Manticore 2D Screen Traces
 
 Here is how to interpret the shapes ("traces") you see on the screen to decide if you should dig.
 
 - 1\. The Solid Dot (Dig It!)
 
-<strong>The Target:</strong> A silver coin or copper penny (Modern Copper coins do have an "iron Core" and will sometimes give a tone as-well as going into the upper ferrous limits.
+<strong>The Target:</strong> A silver coin or copper penny (modern UK copper-plated steel coins have an iron core and can pull into the upper ferrous limit.)
 
 <strong>The Screen:</strong> You will see a tight, round dot sitting perfectly on the centre horizontal line. It doesn't move much as you swing back and forth. This is a clean, conductive target.
 
@@ -106,6 +104,30 @@ It’s the difference between hearing a description of an object and actually se
 
 ### Ready to Unleash the Beast?
 
-The learning curve of the Minelab Manticore is much shorter than you think. Once you learn to recognize the "good shapes" from the "bad shapes," you will find yourself digging much less trash and recovering deeper targets than ever before.
+The learning curve of the Minelab Manticore is much shorter than you think. Once you learn to recognise the "good shapes" from the "bad shapes," you will find yourself digging much less trash and recovering deeper targets than ever before.
 
-<strong>[Shop the Minelab Manticore Here](https://crawfordsmd.com/minelab-manticore?tracking=fa202437c9)</strong>
+{{product key="manticore"}}
+
+***
+
+## Minelab Manticore 2D Screen: Frequently Asked Questions
+
+### What do the horizontal and vertical axes show on the Manticore 2D ID Map?
+
+ Left to right measures target conductivity (higher numbers on the right, lower numbers on the left). Up and down measures ferrous content: clean non-ferrous targets sit along the centre horizontal line, while ferrous iron targets pull upward into the top band (typically nails and small iron) or downward into the bottom band (typically flat iron such as steel bottle caps).
+
+### Why does a target trace smear instead of showing a tight dot?
+
+ A tight, round dot on the centre line usually means a uniform, flat, or round non-ferrous target such as a coin or ring. A diagonal smear or blob typically indicates an irregularly shaped piece of lead, aluminium can slaw, twisted foil, or two targets sitting very close together beneath the coil.
+
+### How can I tell a steel bottle cap from a good coin on the 2D screen?
+
+ On many detectors, a steel bottle cap can sound like a good coin. On the Manticore 2D screen, a bottle cap may start near the centre line but will usually drag or hook downward into the lower ferrous band as you sweep over it. If the trace consistently pulls into the iron band, it is generally worth leaving in the ground. There are some modern bottle tops that have a high aluminium content and will give off a very good tone, if you have recover speed set higher you will hear the jagged edge audio as a BBBRRRR sound because of the edges.
+
+### Should I dig every solid dot on the centre line?
+
+ Not always, though a tight dot on the centre line is usually your highest-probability signal. It is still worth listening to the audio tone first—trusting your ears alongside the 2D trace helps you decide faster, especially in trashy parks where modern foil or ring pulls can also produce clean dots.
+
+### Can I adjust the upper and lower ferrous bands shown on the 2D screen?
+
+ Yes. In Multi-IQ+ modes, you can raise or lower the upper and lower Ferrous Limits to widen or narrow the iron bands on the 2D ID Map depending on how trashy your field is. For step-by-step instructions and 2D screen examples, see my [Manticore Ferrous Limits guide.](/blog/manticore-ferrous-limits/)
