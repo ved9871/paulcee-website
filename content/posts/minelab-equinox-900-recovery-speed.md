@@ -29,6 +29,8 @@ seo:
 
 The Minelab Equinox 900 and Equinox 700 feature recovery speed settings that allow users to adjust how quickly the detector responds to multiple targets in close proximity. Recovery speed refers to the detector's ability to process and distinguish between different targets that are close together, or detecting deep.
 
+Once you have your recovery speed dialled in for the field, pair it with the rest of my tried-and-tested setup from my [Equinox 900 best settings guide](/blog/equinox-900-best-settings/) for UK land and beaches.
+
 ***
 
 ## **Lower vs Higher Recovery Speed: When to Use Each**
@@ -38,9 +40,9 @@ The Minelab Equinox 900 and Equinox 700 feature recovery speed settings that all
 
 _Faster recovery speeds_ are beneficial in areas with lots of targets or for quickly detecting multiple targets close to each other. It enhances the detector's ability to respond to different targets in quick succession.
 
-Adjusting the recovery speed allows users to fine-tune the detector's performance based on the specific conditions of the search area. A slower recovery speed might be preferable in areas with less abundant targets, while a faster recovery speed could be more effective in trashy areas or when trying to cover ground quickly. Again using a **_smaller search coil in high trash_** areas or a large coil could be used for punching deep in an area where targets are at depth could be more beneficial.
+Adjusting the recovery speed allows users to fine-tune the detector's performance based on the specific conditions of the search area. A slower recovery speed might be preferable in areas with less abundant targets, while a faster recovery speed could be more effective in trashy areas or when trying to cover ground quickly. Again using a **_smaller search coil in high trash_** areas or a large coil could be used for punching deep in an area where targets are at depth could be more beneficial. On wide, open pasture where iron is light and you want to punch deeper with a lower recovery speed, see my [Coiltek NOX 18-inch coil review](/coiltek-nox-18-inch-coil/) for how a big coil behaves in the field.
 
-Experimenting with different [recovery speed settings](/minelab-equinox/) in various environments can help users optimize the Equinox 900's performance to find targets efficiently while minimising signal overlap and interference from nearby objects.
+Experimenting with different recovery speed settings in various environments can help users optimize the Equinox 900's performance to find targets efficiently while minimising signal overlap and interference from nearby objects.
 
 ***
 
@@ -65,3 +67,5 @@ Experimenting with different [recovery speed settings](/minelab-equinox/) in var
 ### Does coil size affect which Recovery Speed I should use?
 
  Yes. In dense iron or cluttered areas, pairing a faster Recovery Speed (6 to 8 on the 900) with a smaller coil such as the EQX 06 gives you the cleanest separation. On wide, clean fields or beaches, running a lower Recovery Speed with the standard 11-inch coil or a larger option like the EQX 15 or Coiltek 18-inch NOX helps cover more ground and reach deeper targets.
+
+If you have tweaked recovery speed and a few other menus and want a clean slate to start over, follow my quick [Minelab Equinox 900 and 700 reset guide.](/blog/minelab-equinox-900-and-700-reset/)
