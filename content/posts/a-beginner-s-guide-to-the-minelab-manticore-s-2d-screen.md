@@ -90,6 +90,8 @@ This visual accuracy is powered by Multi-IQ+ technology. Because the Manticore i
 
 It’s the difference between hearing a description of an object and actually seeing a picture of it.
 
+If nails or flat steel bottle caps keep leaking into the non-ferrous zone, you can adjust the upper and lower iron bands—see my [Manticore Ferrous Limits guide for 2D screen](/blog/manticore-ferrous-limits/) examples and Custom 1 setup tips.
+
 ***
 
 ### Rapid-Fire Tips for Manticore Beginners
@@ -100,11 +102,15 @@ It’s the difference between hearing a description of an object and actually se
 
 <strong>Test It Yourself:</strong> Before you head to the field, bury a coin and a bottle cap in your garden. Swing over them and watch how the screen reacts differently to each.
 
+To get the cleanest, most reliable target traces on the 2D screen, pair it with tested sensitivity, recovery speed, and mode choices from my [Minelab Manticore settings guide.](/manticore-settings/)
+
 ***
 
 ### Ready to Unleash the Beast?
 
 The learning curve of the Minelab Manticore is much shorter than you think. Once you learn to recognise the "good shapes" from the "bad shapes," you will find yourself digging much less trash and recovering deeper targets than ever before.
+
+In dense, iron-heavy patches where multiple targets smear together on the display, dropping down to a smaller coil helps separate signals cleanly—check out my [Manticore M8 vs M9 coil comparison](/manticore-m8-vs-m9-coil/) to see which suits your ground best.
 
 {{product key="manticore"}}
 
