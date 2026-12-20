@@ -3,16 +3,16 @@ title: Must-Have Metal Detecting Accessories for UK Detectorists
 noindex: false
 showEvents: false
 seo:
-  title: Metal Detecting cheap accessories
-  description: The must-have cheap detecting accessories. From budget pinpointers to tough digging tools, get essential gear to upgrade your hunt without breaking the bank.
-  keywords: Metal Detecting Accessories, Budget Detecting Gear, Metal Detecting Gear, Cheap Metal Detector Parts, Beginner Detectorist Kit, Detector Add-ons
+  title: Must-Have Metal Detecting Accessories for UK Detectorists
+  description: Essential UK metal detecting accessories recommended by Paul Cee. Explore finds pouches, cleaning pencils, WM 09 audio, RNB Power-X, and gift cards.
+  keywords: metal detecting accessories, CMD Pro Finds Pouch, Minelab WM 09, RNB Power-X, Composite Cleaning Pencil, detecting gear UK
 ---
 
 ## Gear up for your next treasure hunt without breaking the bank.
 
 > Quick Summary: Good accessories save time and keep finds safe without breaking the bank. My go-to everyday kit covers a drained finds pouch (CMD Pro), a pocket cleaning pencil and spray bottle for field care, a Minelab WM 09 module for wireless headphones, and an RNB Power-X 10Ah battery pack for long rally days. Use code PaulCee10 at Crawfords Metal Detectors for a reader discount on accessories.
 
-Our collection of must-have cheap metal detecting accessories features high-value essentials every detectorist needs—from precise pinpointers and durable digging tools to protective covers and finds pouches. Whether you are a beginner looking to build your first kit or a pro needing reliable backup gear, these affordable tools improve your recovery speed and protect your equipment for less.
+Our collection of must-have cheap metal detecting accessories features high-value essentials every detectorist needs—from precise pin-pointers and durable digging tools to protective covers and finds pouches. Whether you are a beginner looking to build your first kit or a pro needing reliable backup gear, these affordable tools improve your recovery speed and protect your equipment for less.
 
 ***
 
@@ -30,6 +30,8 @@ The finds pouch has a mesh base which will allow dust, dirt, sand and water to e
 
 The pouch is held by an adjustable waist strap with a quick release buckle. All this makes the Pro Pouch our most versatile and useful finds pouch in stock to date, a must for any serious detectorist.
 
+If you are heading to the coast, pair a drained pouch with a decent scoop—my [guide to the best sand scoop for beach metal detecting](/blog/best-sand-scoop-beach-metal-detecting/) compares plastic, aluminium, and heavy-duty stainless steel options including Swagier and Emite-R.
+
 ***
 
 <a href="https://crawfordsmd.com/field-multi-tool?tracking=fa202437c9" class="btn">Buy Cleaning Pencil</a>
@@ -42,13 +44,10 @@ A multi-tool from the makers of the Composite Cleaning Pencil, for cleaning find
 
 **_The four insert nibs included in the tool are:-_**
 
-Composite white point, for removing encrusted dirt from the artefact surface.
-
-Composite black point, for gently cleaning around fine surface details.
-
-Brass needle point, a solid brass point for removing stubborn dirt with precision.
-
-Brass Brush, for light abrasion cleaning to remove dirt and crust.
+- Composite white point, for removing encrusted dirt from the artefact surface.
+- Composite black point, for gently cleaning around fine surface details.
+- Brass needle point, a solid brass point for removing stubborn dirt with precision.
+- Brass Brush, for light abrasion cleaning to remove dirt and crust.
 
 ***
 
@@ -64,13 +63,12 @@ The CMD Metal Detecting Gift Card is the perfect solution! Whether it’s for a 
 
 The CMD Gift Card can be redeemed for any item available at Crawfords, including:
 
-Metal detectors from top brands like Minelab.
+- Metal detectors from top brands like Minelab.
+- Essential digging tools, pin pointers, and headphones.
+- Protective covers, spare parts, and cleaning kits.
+- Exclusive CMD products.
 
-Essential digging tools, pin pointers, and headphones.
-
-Protective covers, spare parts, and cleaning kits.
-
-Exclusive CMD products.
+If you are just getting started and still putting your first detecting kit together, take a look at my [beginner's guide to metal detecting in the UK](/blog/beginners-guide-to-metal-detecting-in-the-uk/) for practical advice on choosing a detector, permissions, and basic gear.
 
 ***
 
@@ -88,17 +86,12 @@ The WM09 supports the latest generation of wireless metal detectors from Minelab
 
 Supported Detectors
 
-X-Terra Pro
-
-X-Terra Elite
-
-Equinox 700
-
-Equinox 900
-
-Manticore
-
-Includes a USB charge cable with magnetic connection.
+- X-Terra Pro
+- X-Terra Elite
+- Equinox 700
+- Equinox 900
+- Manticore
+- Includes a USB charge cable with magnetic connection.
 
 ***
 
@@ -132,18 +125,28 @@ The redesigned stem-mounting system allows the Power-X to support a wider range 
 
 **_Compatible Metal Detectors_**
 
-**_Minelab Manticore_**
+**_Minelab Manticore, Minelab Equinox 900, Equinox 800, Minelab Equinox 700, Minelab Equinox 600, Minelab X-Terra Elite, Minelab X-Terra Pro, and more with similar round stems._**
 
-**_Minelab Equinox 900_**
+***
 
-**_Minelab Equinox 800_**
+## Metal Detecting Accessories: Frequently Asked Questions
 
-**_Minelab Equinox 700_**
+### Which Minelab detectors are compatible with the WM 09 Wireless Audio Module?
 
-**_Minelab Equinox 600_**
+ The Minelab WM 09 works with the X-Terra Pro, X-Terra Elite, Equinox 700, Equinox 900, and Manticore. It lets you plug your preferred wired headphones into the module so you are not tethered directly to the detector shaft. It includes a 3.5mm jack socket, a threaded waterproof socket, and a magnetic USB charging cable.
 
-**_Minelab X-Terra Elite_**
+### What makes the CMD Pro Finds Pouch good for UK detecting?
 
-**_Minelab X-Terra Pro_**
+ It uses an internal divider to keep good finds separate from scrap metal, plus a mesh base so dirt, dust, sand, and water drain out rather than piling up at the bottom. It also includes a pinpointer holster, a D-clip for your lanyard, a Velcro flap pocket, a front zipped pocket, and a detachable inner pouch for small cleaning tools.
 
-**_and more with similar round stems_**
+### Which metal detectors fit the RNB Power-X 10Ah battery pack?
+
+ The RNB Power-X uses interchangeable stem-mounting inserts so it fits the Minelab Manticore, Equinox 900, 800, 700, and 600, X-Terra Elite, X-Terra Pro, and other detectors with similar round shafts (or square with the included Rubber mounts). With a 10,000mAh (10Ah) capacity and a weight of around 234 grams, it is designed for long rallies or multi-day trips where charging is limited.
+
+### How do the Composite Cleaning Pencil and CMD Spray Bottle work together in the field?
+
+ Giving a coin or relic a light mist of water from the CMD Spray Bottle softens loose soil before you touch it. You can then brush away surface grime gently with a soft coin brush or use the folding Composite Cleaning Pencil multi-tool—using its white point, black point, brass needle, or brass brush—to lift encrusted dirt without risking deep scratches.
+
+### What can a Crawfords Metal Detectors gift card be spent on?
+
+ The CMD gift card can be redeemed on items stocked by Crawfords, including metal detectors from brands like Minelab, digging tools, pin-pointers, headphones, protective covers, spare parts, cleaning kits, and exclusive CMD products.
