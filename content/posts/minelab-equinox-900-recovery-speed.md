@@ -14,7 +14,7 @@ summary: Learn how Minelab Equinox 900 and 700 recovery speed works, how the two
 seo:
   title: Minelab Equinox 900 & 700 Recovery Speed Settings Guide
   description: Understand Minelab Equinox 900 (1-8) and Equinox 700 (1-3) recovery speed settings. Learn when to run low for depth vs high for iron separation on UK sites.
-  keywords: equinox 900, nox recovery speed, equinox settings, minelab equinox recovery speed, best settings.
+  keywords: Minelab Equinox 900, Minelab Equinox 700, Equinox recovery speed, Equinox 900 settings, target separation, metal detecting UK
 ---
 
 ![Minelab Equinox 900 tutorial thumbnail with the words recovery speed](/img/equinox-900-tutorials_recovery-speed.webp "Tutorial: what recovery speed does on the Equinox 900 and 700")
