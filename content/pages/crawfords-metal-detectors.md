@@ -8,7 +8,7 @@ seo:
   keywords: Crawfords Metal Detectors, Minelab UK distributor, PaulCee10 discount code, metal detector shop, metal detecting accessories UK, Paul Cee
 ---
 
-![Crawfords Metal Detectors CMD logo in white](/img/cmd-white-alpha.webp "*small*Crawfords Metal Detectors, the UK shop Paul Cee works with")
+![Crawfords Metal Detectors CMD logo in white](/img/cmd-white-alpha.webp "small: Crawfords Metal Detectors, the UK shop Paul Cee works with")
 
 [![Paul Cee smiling in a Detexpert t-shirt and cap with arms folded](/img/2026-thumb_0bwkmdko.webp "Crawfords Metal Detectors and Paul Cee")](/crawfords-metal-detectors/)
 
