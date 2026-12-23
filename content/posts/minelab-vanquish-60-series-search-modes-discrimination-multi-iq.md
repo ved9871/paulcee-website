@@ -3,7 +3,7 @@ title: 'Minelab Vanquish 60 Series: Search Modes, Discrimination & Multi-IQ'
 datePublished: 2026-12-23T15:03:00
 draft: false
 noindex: false
-topic: sanquish-settings
+topic: beginners
 tags:
   - minelab vanquish 360
   - minelab vanquish 460
