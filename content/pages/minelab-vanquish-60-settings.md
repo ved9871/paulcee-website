@@ -86,6 +86,18 @@ Learn the difference between a good target and Iron
 
 ***
 
+Part 4 of the Minelab Vanquish 60 Series Expert Series. In this episode, we’re out in the UK with the Vanquish 560 to keep things simple, practical, and easy to apply on your very next outing.
+
+Whether you’re running the **Vanquish 360, 460, or 560**, understanding how your machine handles the ground and sorts targets is the fastest way to dig more good finds and less rubbish. Below, we cover:
+
+- **Search Modes** across the 360, 460, and 560
+- **Discrimination & Notching** (including a live ring-pull vs. hammered penny test)
+- **Multi-IQ Simultaneous Multi-Frequency** (what it is and why it makes such a difference)
+
+{{youtube id="yBk6W8f0kvM" title="Vanquish 360, 460 &amp; 560 Search Modes, Discrimination Test &amp; Multi-IQ Explained"}}
+
+***
+
 **_Crawfords Metal Detectors • Paul Cee and Luc Van Assche Expert Series_**
 
 [ 🛒 Check Current Prices at Crawfords MD ](https://crawfordsmd.com/metal-detectors/minelab)
