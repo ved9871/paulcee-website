@@ -14,7 +14,7 @@ summary: Overview of the Minelab X-Terra Voyager starter kit—including full sp
 seo:
   title: 'Minelab X-Terra Voyager: Complete UK Starter Kit & Specs'
   description: Minelab X-Terra Voyager review and full UK specs. Complete starter kit with headphones, backpack, spade, 11" x 8.5" DD coil, and 4 easy search modes.
-  keywords: minelab voyager, cheap metal detector, good beginner metal detector, brawfords metal detectors, minelab x-terra, minelab voyager info. where to buy a minelab voyager
+  keywords: Minelab X-Terra Voyager, X-Terra Voyager review, Minelab Voyager specs, beginner metal detector kit UK, X-Terra Voyager Tactical Edition, Minelab vs Vanquish 360, Crawfords Metal Detectors, metal detecting UK
 ---
 
 ## Minelab X-Terra Voyager
