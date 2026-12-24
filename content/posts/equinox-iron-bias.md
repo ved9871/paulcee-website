@@ -3,7 +3,7 @@ title: Equinox Iron Bias
 datePublished: 2026-01-09T08:31:00
 draft: false
 noindex: false
-topic: minelab-equinox
+topic: equinox-settings
 tags:
   - equinox iron bias
   - Minelab Equinox
