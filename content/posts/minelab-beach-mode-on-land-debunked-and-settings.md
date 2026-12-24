@@ -1,7 +1,7 @@
 ---
 title: minelab beach mode on land debunked and settings
 datePublished: 2026-12-24T09:31:00
-draft: true
+draft: false
 noindex: false
 topic: beginners
 tags:
