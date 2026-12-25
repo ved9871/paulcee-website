@@ -12,8 +12,8 @@ cover: /img/b-voyager-screen.webp
 heroVideo: ''
 summary: A practical UK beginner's guide to metal detecting. Learn how VLF, Multi-Frequency, and PI detectors compare, realistic budgets (£120–£900+), essential kit, and UK laws.
 seo:
-  title: Beginner Metal Detector Guide - Blog
-  description: A practical UK beginner's guide to metal detecting. Learn how VLF, Multi-Frequency, and PI detectors compare, realistic budgets (£120–£900+), essential kit, and UK laws.
+  title: The Ultimate Beginner Metal Detector Guide
+  description: A practical UK beginner's guide to metal detecting. Learn how VLF, Multi-Frequency, and PI detectors compare, realistic budgets (£120–£900+) and UK laws.
   keywords: beginner metal detector, metal detecting guide, best metal detector uk, how to metal detect, vlf vs multi frequency
 ---
 
