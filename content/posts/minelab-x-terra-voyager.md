@@ -1,5 +1,5 @@
 ---
-title: Minelab X-Terra Voyager
+title: 'Minelab X-Terra Voyager: Complete UK Starter Kit & Specs'
 datePublished: 2023-11-24T17:41:00
 draft: false
 noindex: false
