@@ -4,7 +4,10 @@ datePublished: 2018-11-07T17:15:00
 draft: false
 noindex: false
 topic: minelab-equinox
-tags: []
+tags:
+  - minelab equinox
+  - saltwater
+  - beach metal detecting Uk
 cover: /img/b-now_water.webp
 heroVideo: h6oH5wxp-Lc
 summary: Real-world saltwater test of the Minelab Equinox on Bournemouth Beach with Koss underwater headphones, waterproof ratings, and rinsing tips.
