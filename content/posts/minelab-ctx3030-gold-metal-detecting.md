@@ -4,10 +4,13 @@ datePublished: 2018-11-07T17:22:00
 draft: false
 noindex: false
 topic: ctx-3030
-tags: []
+tags:
+  - minelab ctx 3030
+  - minelab beach detector
+  - minelab ctx 3030 gold
 cover: /img/b-GOPR0669_CTX.webp
 heroVideo: FAOkJMOb0RA
-summary: CTX 3030 Beach Settings find stunning gold
+summary: Finding a 22k gold ring on the wet sand and slopes of Bournemouth Beach using a custom Minelab CTX 3030 beach program.
 seo:
   title: 'Minelab CTX 3030 Gold Ring: Bournemouth Beach Detecting'
   description: Finding a 22k gold ring on the wet sand and slopes of Bournemouth Beach with the Minelab CTX 3030 using a custom beach program, plus UK tips.
@@ -20,7 +23,7 @@ seo:
 
 > Quick Summary: Working the wet sand and sloping areas of Bournemouth Beach with a custom Minelab CTX 3030 beach program turned up a 22k gold ring. Higher-carat gold rings are heavy and tend to settle at the base of beach slopes and along the wet sand drop-off where lighter sand washes away—making slopes one of the first places to check on any UK beach.
 
-Using my custom CTX 3030 Beach program, metal detecting the wet sand and the slopes on Bournemouth Beach paid off with a stunning 22k gold ring.
+Using my custom [CTX 3030](/ctx3030/) Beach program, metal detecting the wet sand and the slopes on Bournemouth Beach paid off with a stunning 22k gold ring.
 
 Digging deep signals on wet beach slopes is much easier with a strong scoop—compare the Swagier and Emite-R models I recommend in my [best sand scoop guide.](/best-sand-scoop/)
 
