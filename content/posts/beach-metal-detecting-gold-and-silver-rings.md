@@ -18,7 +18,7 @@ seo:
 
 ## Metal Detecting Bournemouth Beach
 
-Quick Summary: Dry sand around busy seating areas and the shallow paddling line are two of the most productive zones for lost gold and silver rings on UK beaches like Bournemouth. On this trip, the Minelab CTX 3030 handled the wet sand and salt water along the paddling line while the XP Deus covered the dry sand—resulting in two rings and a good haul of coins before the beach was remodelled for the air show.
+> Quick Summary: Dry sand around busy seating areas and the shallow paddling line are two of the most productive zones for lost gold and silver rings on UK beaches like Bournemouth. On this trip, the Minelab CTX 3030 handled the wet sand and salt water along the paddling line while the XP Deus covered the dry sand—resulting in two rings and a good haul of coins before the beach was remodelled for the air show.
 
 In this session on Bournemouth Beach, I turned up two rings and plenty of coins using the Minelab CTX 3030 and XP Deus across both the dry sand and the paddling line. While this older Bournemouth session was filmed with the CTX 3030, if you are detecting wet sand and surf today with Minelab's latest flagship, check out my [Minelab Manticore UK beach settings guide.](/blog/minelab-manticore-uk-beach-settings/)
 
