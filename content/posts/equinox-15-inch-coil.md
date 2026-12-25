@@ -13,11 +13,9 @@ tags:
   - Minelab
 cover: /img/eqx15.webp
 heroVideo: BeJEug1wOng
-summary: |-
-  Minelab Equinox 15 inch double D search coil available to order
-  Review
+summary: Minelab Equinox 15 inch double D search coil Review
 seo:
-  title: Minelab Equinox 15 inch coil - Blog
+  title: Minelab Equinox 15 inch coil
   description: 15 inch search coil for the minelab equinox and x-terra Pro metal detectors, improve depth a still have fast recovery speed with this elliptical coil
   keywords: minelab equinox, minelab X-Terra Pro, elliptical, search, coil, crawfords metal detectors, paul cee minelab
 ---
