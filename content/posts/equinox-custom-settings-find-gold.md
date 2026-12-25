@@ -5,12 +5,9 @@ draft: false
 noindex: false
 topic: minelab-equinox
 tags:
-  - Equinox
-  - settings
-  - program
-  - beach
-  - detecting
-  - Bournemouth
+  - Minelab Equinox Settings
+  - Minelab Equinox Tutorial
+  - Minelab Equinox Beach Settings
 cover: /img/b-240818_gold.webp
 heroVideo: 2r8JzqbMI4I
 summary: How custom Minelab Equinox beach settings found two gold rings and a silver ring on Bournemouth Beach across the dry sand and slope.
