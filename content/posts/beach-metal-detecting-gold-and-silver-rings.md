@@ -4,7 +4,11 @@ datePublished: 2017-09-03T16:08:00
 draft: false
 noindex: false
 topic: beach-detecting
-tags: []
+tags:
+  - bournemouth beach
+  - minelab ctx 3030
+  - beach detecting
+  - metal detecting uk
 cover: /img/b-300817am.webp
 heroVideo: dtvHEqKLIOk
 summary: Beach metal detecting at Bournemouth for gold and silver rings. Dry sand and paddling-line tips using the Minelab CTX 3030 and XP Deus, plus UK advice.
