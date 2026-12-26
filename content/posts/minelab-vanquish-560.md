@@ -1,5 +1,5 @@
 ---
-title: "Minelab Vanquish 560 Review: What's New vs the Vanquish 540"
+title: Minelab Vanquish 560 Review
 datePublished: 2025-09-19T15:39:00
 draft: false
 noindex: false
@@ -14,7 +14,7 @@ cover: /img/b-v560-spec.webp
 heroVideo: nrMw2oEBDyQ
 summary: 'Full look at the Minelab Vanquish 560: 5 m waterproofing, -19 to 99 target IDs, Equinox/Coiltek coil compatibility, and side-by-side 560 vs 540 specs.'
 seo:
-  title: 'Minelab Vanquish 560 Review: Upgrades vs 540 & Specs'
+  title: Minelab Vanquish 560 Review
   description: 'Full look at the Minelab Vanquish 560: 5 m waterproofing, -19 to 99 target IDs, Equinox/Coiltek coil compatibility, and side-by-side 560 vs 540 specs.'
   keywords: minelab vanquish 560, vanquish 60 series, vanquish 460, vanquish 360
 ---
