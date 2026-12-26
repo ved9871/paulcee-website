@@ -20,9 +20,9 @@ seo:
 
 ## Coiltek NOX 14x9" Coil Review
 
-is a Fantastic addition to you Minelab Equinox Coil Collection if you dont already own the Minelab 15 inch Coil.
+> Quick Summary: The Coiltek NOX 14x9" elliptical Double-D coil offers strong depth and sensitivity for Minelab Equinox users who do not already own a 15" round coil. Its solid build makes it noticeably heavy for all-day field detecting without a harness, but it excels when submerged in shallow UK surf and currents where its weight helps hold the coil steady.
 
-I think this NOX coil is more suited to detecting in the water than for long sessions on inland fields. If you own the Minelab CTX 3030 with the Coiltek 14x9" coil, you will already be familiar with the weight—it is not really suited to all-day field use without a harness or support. When submerged in water, though, that weight helps it handle currents and waves with ease.
+I think this NOX coil is more suited to detecting in the water than for long sessions on inland fields. If you own the [Minelab CTX 3030](/ctx3030/) with the Coiltek 14x9" coil, you will already be familiar with the weight—it is not really suited to all-day field use without a harness or support. When submerged in water, though, that weight helps it handle currents and waves with ease.
 
 Although it is a large coil, the Coiltek NOX 14x9" stays very sensitive and delivers great depth.
 
