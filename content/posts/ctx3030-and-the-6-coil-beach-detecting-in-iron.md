@@ -12,7 +12,7 @@ summary: Real-world UK beach test of the Minelab CTX 3030 with the 6" coil—sho
 seo:
   title: 'Minelab CTX 3030 6" Coil: Beach Detecting in Heavy Iron'
   description: Testing the Minelab CTX 3030 with the 6" coil on an iron-littered UK beach using the Paul Cee Deep Beach program—plus target separation tips.
-  keywords: ctx 3030 6 inch coil, 6 inch coil depth, minelab sniper coil, minelab metal detector uk
+  keywords: Minelab CTX 3030 6 inch coil, CTX 3030 beach detecting, metal detecting in iron, Paul Cee Deep Beach program, small coil beach detecting, UK beach metal detecting, CTX 3030 target separation, Crawfords Metal Detectors, Paul Cee
 ---
 
 ![Title graphic for CTX 3030 6 inch coil on an iron covered beach with coins and a relic](/img/080117.webp "Coins and relics from an iron-littered beach with the 6 inch coil")
