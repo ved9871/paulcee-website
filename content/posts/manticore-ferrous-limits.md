@@ -43,7 +43,7 @@ When you start detecting watch the manticore 2D screen and look at the informati
 
 ![Minelab Manticore 2D screen on sand showing target ID 21 and the ferrous limit bands](/img/ferrous-limit-screen.webp "small: Iron signal leaking out of the upper ferrous limit on the 2D screen")
 
-here you can see that an iron signal is leaking out of the upper ferrous limit and that also in the lower limit there is also a target.
+Here you can see that an iron signal is leaking out of the upper ferrous limit and that also in the lower limit there is also a target.
 
 If you detect tight, iron-heavy patches where nails constantly leak above the upper limit, stepping down to a smaller coil can help—check out my [Manticore M8 vs M9](/manticore-m8-vs-m9-coil/) coil comparison to see which fits your sites best.
 
