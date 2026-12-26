@@ -5,18 +5,14 @@ draft: false
 noindex: false
 topic: coils-and-gear
 tags:
-  - sand
-  - scoop
-  - best
-  - beach
+  - sand scoop
+  - swagier
   - sito
-  - review
-  - video
 cover: /img/b-sand-scoops.webp
 heroVideo: ZCdnr-0rXwE
 summary: best beach metal detecting sand scoops
 seo:
-  title: best sand scoops for metal detecting beach - Blog
+  title: best sand scoops for metal detecting beach
   description: what are the best sand scoops for metal detecting on beaches, we look at Evolution scoops, Swagier Scoops, sito scoops and Anderson Neptune Carbon shafts
   keywords: sand scoop, sito scoops, Swagier scoops, evolution sand scoop, anderson neptune carbon shaft
 ---
