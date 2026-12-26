@@ -25,13 +25,13 @@ Minelab Vanquish 60 metal detector
 
 ![Minelab Vanquish 60 series control box and shaft in close-up](/img/60-series-web.webp "A closer look at the Vanquish 60 series control box")
 
-## The New Minelab Vanquish 560: 
+## The Minelab Vanquish 560:
 
 ### A New Era for Entry-Level Power
 
 > Quick Summary: The Minelab Vanquish 560 heads the new Vanquish 60 series (replacing the 540), adding full 5 m (16 ft) waterproofing, an expanded -19 to 99 target ID range, 30 discrimination segments, manual ground balance in Park and Field modes, iron bias (-1 to 2), a built-in torch and vibration alert, and magnetic USB charging. Crucially, it is also compatible with Minelab Equinox and Coiltek NOX search coils.
 
-Minelab has officially unveiled the Vanquish 60 series, a powerful revamp to the highly successful Vanquish range. With useful upgrades and refinements, the 560 is poised to redefine what entry-level and mid-range detectorists can expect from their detectors along with the Minelab Multi-IQ technology.
+Minelab Vanquish 60 series, a powerful revamp to the highly successful Vanquish range. With useful upgrades and refinements, the 560 is poised to redefine what entry-level and mid-range detectorists can expect from their detectors along with the Minelab Multi-IQ technology.
 
 ![Paul Cee holding a Minelab Vanquish 60 series and a spade in a ploughed field](/img/560-intro.webp "Out testing the new Vanquish 60 series on a farm field")
 
