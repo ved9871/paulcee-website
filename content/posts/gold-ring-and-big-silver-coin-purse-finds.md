@@ -5,7 +5,9 @@ draft: false
 noindex: false
 topic: ctx-3030
 tags:
-  - tips
+  - Minelab Ctx 3030
+  - Beach Metal Detecting
+  - Silver Coins
 cover: /img/280819_ctx.webp
 heroVideo: 5WXemV7s7qo
 summary: Low-tide UK beach hunt with the Minelab CTX 3030—finding a 9k rose gold ring and a coin purse spill of half crowns, a shilling, and sixpence.
