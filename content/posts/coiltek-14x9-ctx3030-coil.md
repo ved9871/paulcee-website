@@ -11,9 +11,9 @@ cover: /img/b-CoiltekLogo.webp
 heroVideo: Et26ZiXH5F0
 summary: coiltek ctx coil, release and review
 seo:
-  title: Coiltek 14x9 coil
-  description: The coiltek 14x9 search coil for the Minelab Detectors this model is for the CTX 3030 but also available for the Minelab Equinox and X-terra Pro
-  keywords: Coiltek coils uk, best coil for a metal detector, metal detecting on the beach, minelab manticore beach
+  title: Coiltek 14x9 Coil Minelab CTX 3030
+  description: The Coiltek 14x9 search coil for the Minelab Detectors this model is for the CTX 3030 but also available for the Minelab Equinox and X-terra and Vanquish.
+  keywords: Coiltek NOX 14x9 coil, Coiltek 14x9 review, Minelab Equinox coils, Equinox 900 water coil, UK beach metal detecting, Coiltek UK, shallow water detecting, Crawfords Metal Detectors, Paul Cee
 ---
 
 ![Minelab ctx3030 CoilTek coil](/img/CTX-14x9.webp "Coiltek's 14 by 9 inch coil for the CTX 3030")
