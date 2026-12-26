@@ -5,12 +5,12 @@ draft: false
 noindex: false
 topic: ctx-3030
 tags:
-  - minelab
-  - ctx
-  - '3030'
-  - beach
-  - metal
-  - detecting
+  - Minelab
+  - CTX 3030
+  - 17" Coil
+  - beach detecting
+  - Crawfords
+  - Paul Cee
 cover: /img/2026-thumb_0bwkmdko.webp
 heroVideo: 5WXemV7s7qo
 summary: beach metal detecting, minelab CTX 3030 and 17 inch coil
