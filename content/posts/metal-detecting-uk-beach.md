@@ -1,6 +1,8 @@
 ---
 title: Metal detecting uk beach
 datePublished: 2020-04-11T06:40:00
+draft: false
+noindex: false
 topic: minelab-vanquish
 tags:
   - Minelab
@@ -9,12 +11,12 @@ tags:
   - Beach
   - metal
   - detecting
-  - "440"
+  - '440'
 cover: /img/b-140320a.webp
 heroVideo: B6xeyyl-Kz4
 summary: Minelab Vanquish and Minelab Equinox Beach Metal Detecting
 seo:
-  title: Beach detecting ban - Blog
+  title: Beach detecting ban
   description: no more metal detecting at cleethorpes for a while on the beaches the ban means its over for a while
   keywords: cleethorpes, metal detecting permit, ban on metal detecting, where to metal detect
 ---
