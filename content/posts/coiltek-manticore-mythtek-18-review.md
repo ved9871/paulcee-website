@@ -1,9 +1,9 @@
 ---
-title: CoilTek Manticore MythTek 18 Review
+title: Coiltek MythTek 18" Coil Review for the Minelab Manticore
 datePublished: 2025-01-02T12:39:00
 draft: false
 noindex: false
-topic: minelab-manticore
+topic: manticore-coils
 tags:
   - coiltek
   - mythtek
@@ -11,14 +11,16 @@ tags:
   - Coiltek coil Uk
 cover: /img/b-mythtek18-review.webp
 heroVideo: ''
-summary: Coiltek MythTek 18 manticore coil
+summary: Real-world review of the 18" Coiltek MythTek coil on the Minelab Manticore—ground coverage, balance tip, low-frequency modes, and Power X.
 seo:
-  title: CoilTek Manticore MythTek 18 Review
-  description: Review of the CoilTek MythTek coil for the Minelab Manticore, the depth and ground coverage, along with sensitivity to smalller targets, is a specilised coil
-  keywords: minelab manticore, coiltek mythtek coil, all terrain high conductors, minelab manticore coil,
+  title: Coiltek MythTek 18" Coil Review for the Minelab Manticore
+  description: Hands-on review of the Coiltek MythTek 18" coil for the Minelab Manticore—455 mm depth coverage, harness & balance tips, best low-frequency modes, and Power X.
+  keywords: Coiltek MythTek 18 review, Coiltek 18 inch Manticore coil, Minelab Manticore big coil, Manticore deep coil UK, All Terrain High Conductors Manticore, Beach Deep Manticore, RNB Power X Manticore, Crawfords Metal Detectors, Paul Cee
 ---
 
-## Coiltek 18" Search Coil for Minelab Manticore Review
+## Coiltek MythTek 18" Coil Review for the Minelab Manticore
+
+> Quick Summary: Measuring 18 inches (455 mm), the Coiltek MythTek is a specialised deep-seeking coil for the Minelab Manticore built to cover open ground and punch down on larger, deeper targets. It shines in clean fields and beaches using lower recovery speeds and modes like All Terrain High Conductors or Beach Deep—and feels far more comfortable when paired with a harness, a slow swing, and the RNB Power X battery pack.
 
 ![Coiltek MythTek 18 inch search coil for the Minelab Manticore lying on grass](/img/DSC02218.webp "The 18 inch MythTek is built for depth on large, deeply buried targets")
 
@@ -32,13 +34,13 @@ Despite its size, the coil does not compromise on sensitivity. It is adept at de
 
 ![Close-up of the 18 inch MythTek label on the Coiltek coil](/img/DSC02279.webp "Despite its size, it still picks up smaller, shallower targets")
 
-But note that in areas where there are many targets and the recovery speed has to be increased to a point where depth will be compromised thus defeating the use of the coil for which it designed, But it excels in finding deeper, larger objects. This balance between size and sensitivity makes it a versatile tool for a range of detecting needs.
+In trashy areas with lots of targets, raising recovery speed high enough to separate them will compromise depth—defeating the main purpose of a big coil. On cleaner ground, however, it excels at finding deeper, larger objects. This balance between size and sensitivity makes it a versatile tool for a range of detecting needs.
 
 However, potential users should be aware of the coil's forward-heavy feel. This design aspect means that using a harness is essential for longer detecting sessions to prevent fatigue.
 
-A Tip for making the Mythtek coil to feel more balanced is to use it "back to front" this makes the fulcrum of the coil change position and feel better to swing.
+A handy tip to make the MythTek coil feel more balanced is to mount it back to front—shifting the pivot point so it feels noticeably lighter to swing.
 
-The Coiltek MythTek 18" coil is specialised equipment, best suited for targeting deeper, larger finds rather than everyday use. Nonetheless, as i say it remains quite capable of locating smaller targets as well in the right locations.
+The Coiltek MythTek 18" coil is specialised equipment, best suited for targeting deeper, larger finds rather than everyday use. Nonetheless, as I say, it remains quite capable of locating smaller targets as well in the right locations.
 
 This coil is particularly suited for using the lower frequency modes of the Minelab Manticore, such as "All Terrain High Conductors" or "Beach Deep."
 
@@ -50,16 +52,46 @@ When it comes to recovery speed, the Coiltek coil performs better with a lower r
 
 It is possible to use on a single frequency but as discussed before, this makes the Multi IQ+ features unused.
 
+{{product key="mythtek18"}}
+
+{{product key="proswing45"}}
+
+{{product key="easyswing4"}}
+
 ![Aerial view of a detectorist wearing a harness and swinging a large coil over grass](/img/DJI_0689-copy.webp "Swing slowly and use a harness to get the best from the big coil")
 
 Additionally, a slower swing speed is recommended when using the Coiltek coil. This careful approach ensures that the coil can accurately process the signals and provide optimal performance in terms of depth and sensitivity.
 
-When using the lower frequency modes, the Minelab Manticore will use more power.
+***
+
+When using the _lower frequency_ modes, the Minelab Manticore will use more power.
 
 It is a good idea to use a power bank to enable you to detect for longer.![RNB Power X battery for the Minelab Manticore](/img/rnb-manticore-battery.webp "Power X clips to the shaft for much longer low-frequency sessions")
 
 I recommend using the "POWER X" power bank that clips onto the shaft of the Manticore (or other detectors) and will allow for a much longer metal detecting session.
 
-In summary, the Coiltek MythTek 18" search coil for the Minelab Manticore is a specialised yet versatile tool that offers impressive depth and sensitivity. It is particularly well-suited for those seeking deeper and larger targets, though it can still handle smaller finds with ease. Just remember to use a harness for extended detecting sessions due to its weight.
+{{product key="power-x"}}
+
+***
 
 ![Paul Cee metal detecting a stubble field with a Minelab Manticore and large Coiltek coil](/img/mythtek18-review1.webp "Putting the MythTek 18 through its paces on a UK stubble field")
+
+***
+
+## Coiltek MythTek 18" Manticore Coil: Frequently Asked Questions
+
+### What kind of detecting is the Coiltek MythTek 18" coil best for?
+
+ It is a specialised coil best suited to clean, open fields and beaches where you want maximum ground coverage and depth on deeper, larger targets rather than everyday trashy sites.
+
+### Which Minelab Manticore modes work best with the MythTek 18"?
+
+ Lower-frequency modes such as All Terrain High Conductors and Beach Deep pair well with the 18" coil, letting you take full advantage of its depth potential. Use a slower recovery speed and a steady, slow swing.
+
+### How do you reduce fatigue when swinging the 18" MythTek coil?
+
+ Because an 18" coil is naturally forward-heavy, wearing a detecting harness (Minelab Pro-Swing 45 or Easy Swing 4) is strongly recommended for longer sessions. Mounting the coil back to front can also shift the balance point so it feels easier to swing. (But _Don't_ mention this to CoilTek).
+
+### Does the PaulCee10 discount code work on Coiltek search coils?
+
+ Yes—code PaulCee10 at Crawfords Metal Detectors applies to accessories (such as coils, headphones, harnesses, battery packs, and sand scoops), not metal detectors.
