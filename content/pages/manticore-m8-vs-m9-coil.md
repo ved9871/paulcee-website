@@ -84,7 +84,13 @@ If you hunt wide-open pastures or low-tide beaches where depth and ground covera
 
 {{youtube id="pGhQu_hRQWA" title="Is The Manticore M9 coil good"}}
 
+{{product key="m9-coil"}}
+
+***
+
 {{youtube id="jG0-J_fj1wQ" title="is the Minelab Manticore M8 Coil any good"}}
+
+{{product key="m8-coil"}}
 
 ***
 
@@ -113,10 +119,6 @@ Because the M9 has a smooth round profile, it glides past twigs, brambles, and r
  Yes, both the Minelab M8 and M9 are waterproof to 5 m (16 ft), making them suitable for wet beaches, shallow riverbeds, and wading. After saltwater use, rinse the coil, skid plate, and lower shaft thoroughly with fresh water to prevent sand or salt build-up from causing false signals.
 
 ***
-
-[ 🛒 Check Current Prices at Crawfords MD ](https://crawfordsmd.com/metal-detectors/minelab)
-
-Authorized Minelab Dealer • UK Stock • Free Delivery over £50
 
 ### 🔥 Save MONEY on Accessories
 
