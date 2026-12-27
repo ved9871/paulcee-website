@@ -1,5 +1,5 @@
 ---
-title: Minelab Manticore M9 coil Review
+title: 'Minelab Manticore M9 Coil Review: Depth, Weight & UK Verdict'
 datePublished: 2025-01-04T06:36:00
 draft: false
 noindex: false
@@ -7,30 +7,27 @@ topic: minelab-manticore
 tags:
   - Minelab
   - Manticore
-  - M9
-  - search
-  - coil
-  - review
-  - metal
-  - detecting
-  - equipment
-  - review
-  - treasure
-  - hunting
+  - M9 coil review
+  - UK Detecting
   - accessories
-  - performance
+  - Paul Cee
+  - Crawfords
 cover: /img/b-m9-review.webp
 heroVideo: ''
-summary: Minelab Manticore M9 Search Coil Review
+summary: A practical review of the 262 g Minelab Manticore M9 search coil—slim water profile, strong lugs, plug-and-play setup, and ideal settings.
 seo:
-  title: Minelab Manticore M9 coil Review - Blog
-  description: 'Discover the best-selling Minelab Manticore search coil: Superior depth detection, accuracy, lightweight (262g), perfect for metal detecting everywhere.'
-  keywords: minelab manticore M9, Manticore m9 search coil, water detecting coil, minelab manticore accessories, manticore m9 coil review, best selling manticore coil
+  title: 'Minelab Manticore M9 Coil Review: Depth, Weight & UK Verdict'
+  description: Hands-on Minelab Manticore M9 coil review—262 g slim profile, water detecting performance, Recovery Speed 5–6 settings, durability, pros, cons, and UK verdict.
+  keywords: Minelab Manticore M9 coil review, Manticore M9 weight 262g, M9 vs stock M11 coil, Manticore M9 water detecting, Manticore M9 recovery speed settings, Manticore search coils UK, Crawfords Metal Detectors, Paul Cee
 ---
 
-## Minelab Manticore M9 Search Coil Review
+## `Minelab Manticore M9 Coil Review: Depth, Weight & UK Verdict`
+
+> Quick Summary: Weighing just 262 grams, the Minelab Manticore M9 is a slim, plug-and-play round coil built for both land and shallow water detecting. It delivers depth comparable to the stock 11" coil with sharper separation in iron-heavy ground—especially when paired with the Manticore's Stabiliser feature and a Recovery Speed of 5 or 6. Strong built-in coil lugs and a replaceable scuff plate make it a durable everyday upgrade.
 
 ![Two rings resting on a Minelab Manticore M9 coil under the review title](/img/m9-review.webp "Rings found while testing the M9 coil")
+
+***
 
 ### Best Selling
 
@@ -42,7 +39,9 @@ One notable feature of the Manticore M9 is its slim profile, which is particular
 
 ### Performance
 
-The Minelab Manticore M9 search coil excels in delivering outstanding performance. It offers exceptional depth detection and precise pinpointing, making it an excellent choice for both beginners and experienced metal detector enthusiasts. Its advanced technology ensures that even small items are accurately detected. Of course its a smaller coil than the stock coil, which means slightly less ground coverage, so an adjusted swing speed of the Manticore is recommended.
+The Minelab Manticore M9 search coil excels in delivering outstanding performance. It offers exceptional depth detection and precise pinpointing, making it an excellent choice for both beginners and experienced metal detector enthusiasts. Its advanced technology ensures that even small items are accurately detected. Of course, it's a smaller coil than the stock 11" coil, which means slightly less ground coverage—so a slightly slower, more deliberate swing speed is recommended.
+
+Still deciding between the two smaller Manticore coils? Compare them side by side in my [M8 vs M9 coil comparison guide.](/m8-vs-m9-coil/)
 
 ### Durability
 
@@ -52,9 +51,9 @@ Strong coil lugs mean NO NEED for 3D printed stiffeners which to be honest are a
 
 ### Ease of Use
 
-The M9 search coil is Plug and Play, so just unscrew the connectors and change coils over, there is no need to do a factory reset or other major adjustment.
+The M9 search coil is plug-and-play—just unscrew the connectors and swap coils over. There is no need to run a factory reset or major adjustment.
 
-Its lightweight design (262 grams) reduces arm fatigue, allowing for extended periods of use without discomfort. The coil’s ergonomic structure make it great to users of all skill levels.
+Its lightweight design (262 grams) reduces arm fatigue, allowing for extended periods of use without discomfort. The coil's ergonomic design makes it comfortable for users of all skill levels.
 
 ### Accuracy
 
@@ -72,34 +71,54 @@ Using the stabiliser feature on the Minelab Manticore, you have the ability to i
 
 Using a recovery speed of 5 or 6 will still maintain a good depth and sharp target tones with the M9 coil. This allows users to effectively detect targets in areas with high trash density without compromising on depth.
 
-Pros:
+To get the most out of the M9 on UK beaches and fields, take a look at my [Minelab Manticore settings guide.](/manticore-settings/)
 
-Superior depth detection for its size
+***
 
-Excellent durability
+## **Minelab Manticore M9 Coil Pro's and Con's**
 
-Lightweight and user-friendly (262 grams)
+### **Pros:**
 
-Slim profile suited for water detecting (262 grams)
+- Superior depth detection for its size
+- Excellent durability
+- Lightweight and user-friendly (262 grams)
+- Slim profile suited for water detecting
+- High accuracy and discrimination
+- Versatile for various terrains
+- Comparable depth to a stock coil despite its smaller size
+- Best-selling coil for the Minelab Manticore
 
-High accuracy and discrimination
+### **Cons:**
 
-Versatile for various terrains
+- Might be on the pricier side for beginners
+- With it being 2" smaller than a stock coil, it has less ground coverage
 
-Comparable depth to a stock coil despite its smaller size
-
-Best-selling coil for the Minelab Manticore
-
-Cons:
-
-Might be on the pricier side for beginners
-
-Requires some time to master advanced settings
-
-With it being 2" smaller than a stock coil, it has less ground coverage
+***
 
 Final Thoughts:
 
-The [Minelab Manticore M9 search coil](https://www.crawfordsmd.com/minelab-m9) is a top-notch choice for anyone serious about metal detecting. Its combination of performance, durability, and ease of use makes it a valuable addition to any metal detectorist's toolkit. While it may come with a higher price tag, the investment is justified by its high-quality features and reliability. This M9 coil will quickly become your coil of choice for the Manticore. For a visual demonstration of the Manticore M9 coil in action, check out Paul Cee on YouTube.
+The [Minelab Manticore M9 search coil](https://www.crawfordsmd.com/minelab-m9) is a top-notch choice for anyone serious about metal detecting. Its combination of performance, durability, and ease of use makes it a valuable addition to any metal detectorist's toolkit. While it may come with a higher price tag, the investment is justified by its high-quality features and reliability. This M9 coil will quickly become your coil of choice for the Manticore. If you are putting together a lightweight travel rig around the M9 coil, check out my essential [Minelab Manticore accessories guide.](/blog/essential-minelab-manticore-accessories/)
 
 {{product key="m9-coil"}}
+
+![Discount Code for Metal Detector Accessories](/img/WEB_AD---Copy_1q7dk814.webp "Discount Code For Minelab M9 Search Coil")
+
+***
+
+## Minelab Manticore M9 Coil: Frequently Asked Questions
+
+### How much does the Minelab Manticore M9 coil weigh?
+
+ The M9 coil weighs just 262 grams, giving it a noticeably lighter, slimmer feel than larger coils—especially during long sessions or when swinging underwater.
+
+### Do you need a 3D-printed stiffener on the Manticore M9 coil lugs?
+
+ No. The M9 features strong built-in coil lugs designed to handle regular field and water use without needing aftermarket stiffeners.
+
+### What Recovery Speed works best with the M9 coil?
+
+ Running a Recovery Speed of 5 or 6 generally keeps target tones sharp in iron-heavy ground while preserving strong depth. Pairing it with the Stabiliser feature can help you run slightly higher sensitivity smoothly.
+
+### Does the PaulCee10 discount code work on the Minelab M9 coil?
+
+ Yes—code PaulCee10 at Crawfords Metal Detectors applies to accessories (such as coils, headphones, shafts, and sand scoops), not metal detectors.
