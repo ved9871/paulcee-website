@@ -1,5 +1,5 @@
 ---
-title: Coiltek Nox 18 inch coil
+title: Coiltek 18" NOX Coil Review
 noindex: false
 showEvents: false
 seo:
@@ -10,11 +10,7 @@ seo:
 
 \[![Minelab X-Terra Pro screen beside a Coiltek 18 inch NOX coil on a beach](/img/nox-18_Review.webp "Coiltek 18 inch NOX coil review for the Equinox 900") \](https://crawfordsmd.com/coiltek-nox18?tracking=fa202437c9)
 
-## Review: Coiltek 18" Coil 
-
-**For Minelab Equinox, Minelab Vanquish 60 series, X-Terra Elite and X-Terra Pro**
-
-The **Coiltek 18" NOX** is the largest Minelab-authorized search coil available for the **Equinox 600, 700, 800, and 900**, **X-Terra Pro and Elite**, and **Vanquish 60 series**. Built as a rugged, waterproof (to 5 m / 16 ft) round Double-D coil weighing **980 g**, it is designed specifically for detectorists covering vast pastures, open plough, and low-tide beaches where maximum ground coverage and depth on larger or deeper targets matter most. Below, you will find full specifications, how it compares head-to-head against the Minelab 15-inch coil, real-world pros and cons, and practical field tips for managing its weight and pinpointing in open ground.
+## Coiltek 18" NOX Coil Review: Equinox, X-Terra & Vanquish 60
 
 ***
 
@@ -29,8 +25,8 @@ The **Coiltek 18" NOX** is the largest Minelab-authorized search coil available 
 | Size & Shape | 18 inches (Round Double D Configuration) |
 | Weight | \~980 g (2.16 lbs) |
 | Compatibility | Minelab Equinox 600, 700, 800, 900; Vanquish 60 series; X-Terra Pro / Elite |
-| Waterproof Rating | Submersible up to 5 m (16 ft) |
-| Warranty | 2Years |
+| Waterproof Rating | Submersible up to 5 m (16 ft) Note: Equinox 700/900 & X-Terra Pro/Elite are rated to 5 m (16 ft); Equinox 600/800 are limited to 3 m (10 ft). |
+| Warranty | 2 Years |
 
 Vanquish 60 series owners fitting the 18" NOX can fine-tune sensitivity, ground balance, and recovery speed using my [Minelab Vanquish 60 settings guide](/minelab-vanquish-60-settings/) to keep the bigger coil quiet on wet sand or mineralised ground.
 
@@ -75,11 +71,13 @@ Surprisingly, despite its size, the coil remains sensitive to small targets. It 
 | --- | --- | --- | --- |
 | Size & Shape | 11" Round Double-D | 15" × 12" Elliptical Double-D | 18" Round Double-D |
 | Weight | \~510 g (1.12 lbs) | \~660 g (1.45 lbs) | \~980 g (2.16 lbs) |
-| Ground Coverage | Baseline (standard) | Noticeably wider per sweep/ Good Separation | Largest (\~60% more than 11") |
+| Ground Coverage | Baseline (standard) | Noticeably wider per sweep; good separation | Largest (\~60% more than 11") |
 | Typical Depth | Baseline (versatile all-rounder) | Boost on medium/large targets | Deepest (\~20–30% more in clean ground) |
 | Pinpointing | Precise & intuitive | Good | Vague on smaller targets (best to X-target or wiggle-back) |
 | Waterproof Rating | Up to 5 m (16 ft) | Up to 5 m (16 ft) | Up to 5 m (16 ft) |
-| Best Use | General Everywhere use | General fields & beaches with light trash | Clean pastures, open plough, deep larger targets (Hoards and the like) |
+| Best Use | General all-round use | General fields & beaches with light trash | Clean pastures, open plough, deep larger targets (Hoards and the like) |
+
+{{product key="nox18"}}
 
 If you are also running a Manticore and weighing up larger search coils for open pastures, check out my [Manticore big coils guide](/manticore-big-coils/) for how big-coil setup and balance compare across machines.
 
@@ -89,7 +87,7 @@ If you are also running a Manticore and weighing up larger search coils for open
 
 The **Coiltek 18" NOX Coil** is a specialized tool built for a specific job. If you spend most of your time in trashy parks or iron-heavy gardens, this is not the right coil for you. However, if you run an **Equinox 600, 700, 800, or 900**, an **X-Terra Pro or Elite**, or a **Vanquish 60 series** and want to cover vast pastures, open plough, or low-tide beaches at speed while chasing deeper targets, it is hard to beat.
 
-Because of its \~980 g weight and wide detection footprint, you will want to pair it with a slower sweep speed, a harness or bungee if you detect long sessions, and a bit of practice X-Ing your targets. Get those habits dialled in, and the extra ground coverage and depth on clean sites make it a worthwhile addition to your kit bag.
+Because of its \~980 g weight and wide detection footprint, you will want to pair it with a slower sweep speed, a harness or bungee if you detect long sessions, and a bit of practice X-ing your targets. Get those habits dialled in, and the extra ground coverage and depth on clean sites make it a worthwhile addition to your kit bag.
 
 **Final Score: 4.5 / 5 (for specialized open-ground & beach use)**
 
