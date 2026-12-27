@@ -3,7 +3,7 @@ title: 'Minelab Manticore M9 Coil Review: Depth, Weight & UK Verdict'
 datePublished: 2025-01-04T06:36:00
 draft: false
 noindex: false
-topic: minelab-manticore
+topic: manticore-coils
 tags:
   - Minelab
   - Manticore
