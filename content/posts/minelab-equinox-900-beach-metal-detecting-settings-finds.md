@@ -93,7 +93,7 @@ Working through the beach turned up modern coins (a modern penny \[[03:34](https
 
 ***
 
-Digging targets out of heavy wet UK sand is far quicker with a reliable scoop—compare the Swagier and Emite-R models I recommend in my [best sand scoop guide.](/best-sand-scoop/)
+Digging targets out of heavy wet UK sand is far quicker with a reliable scoop—compare the Swagier and Emite-R models I recommend in my [best sand scoop guide.](/swagier-scoop/)
 
 ![Crawfords Metal Detectors Discount Code For The Uk](/img/WEB_AD---Copy_sqvu6v9i.webp "Discount Code For Crawfords Metal Detectors")
 
