@@ -1,7 +1,7 @@
 ---
 title: 'Minelab Equinox 900 Beach Metal Detecting: Settings & Finds'
 datePublished: 2026-12-27T05:04:00
-draft: true
+draft: false
 noindex: false
 topic: equinox-settings
 tags:
