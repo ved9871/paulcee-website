@@ -11,7 +11,7 @@ tags:
   - metal
   - detecting
   - treasure
-cover: /img/b-png-logo-2025.webp
+cover: /img/2026-thumb.webp
 heroVideo: WYuEwP8RTYE
 summary: Hunting UK wet sand with the Minelab CTX 3030 and 17" coil—hitting a productive patch of deep old coins just as the incoming tide arrived.
 seo:
