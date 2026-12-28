@@ -1,7 +1,7 @@
 ---
 title: Gold Prospecting in Victoria, Australia with the Minelab GPX 6000
 datePublished: 2026-12-28T19:19:00
-draft: true
+draft: false
 noindex: false
 topic: beginners
 tags:
@@ -22,13 +22,13 @@ seo:
 
 ## Our Adventure in the Victorian Goldfields
 
-> Quick Summary: Taking a trip out to the Victorian goldfields in Australia is a bucket-list experience for any detectorist. Armed with the Minelab GPX 6000, we tackled heavily mineralised outback ground and recovered real natural gold. Powered by GeoSense-PI technology with automatic ground balance and a lightweight 2.1 kg carbon-fibre shaft, the GPX 6000 isn't just great in Australia—it is well suited for goldfields and natural gold detecting anywhere in the world.
+> Quick Summary: Taking a trip out to the Victorian goldfields in Australia is a bucket-list experience for any detectorist. Armed with the **Minelab GPX 6000**, we tackled heavily mineralised outback ground and recovered real natural gold. Powered by GeoSense-PI technology with automatic ground balance and a lightweight 2.1 kg carbon-fibre shaft, the GPX 6000 isn't just great in Australia—it is well suited for goldfields and natural gold detecting anywhere in the world.
 
 ![CMD gold prospecting in the Victorian goldfields of Australia with the Minelab GPX 6000](/img/blogs/gpx-6000-australia.webp "Natural gold found on the Victorian goldfields")
 
 Swapping UK beaches and inland detecting for the **Victorian goldfields in Australia** is a completely different style of metal detecting—and it is an adventure we will not forget. In the video, we take the **Minelab GPX 6000** out onto the historic goldfields of Victoria and share the natural gold we found along the way.
 
-Unlike typical UK detecting where you are chasing coins, hammered silver, or rings in relatively forgiving soil, prospecting in Victoria means dealing with heavily mineralised ground and iron-rich dirt. Having a detector that runs smoothly and keeps ground noise quiet makes all the difference when you are listening for faint, repeatable nugget responses.
+Unlike typical UK detecting where you are chasing coins, hammered silver, or rings in relatively forgiving soil, prospecting in Victoria means dealing with **heavily mineralised ground** and iron-rich dirt. Having a detector that runs smoothly and keeps ground noise quiet makes all the difference when you are listening for faint, repeatable nugget responses.
 
 {{youtube id="2K91h9gzUp8" title="Natural gold found on the Victorian goldfields"}}
 
@@ -36,7 +36,7 @@ Unlike typical UK detecting where you are chasing coins, hammered silver, or rin
 
 ### Why the Minelab GPX 6000 Shines on Goldfields Worldwide
 
-What stands out immediately with the GPX 6000 is how light, compact, and straightforward it feels on a long day in the bush. Rather than spending hours tweaking complicated timings, its GeoSense-PI technology analyses ground and target signals in real time to keep the threshold stable. Best of all, it isn't just built for Australia—thanks to its ability to adapt across varied, mineralised, and salt-affected soils, the GPX 6000 is ideal for virtually any goldfield or natural gold detecting trip around the world.
+What stands out immediately with the **GPX 6000** is how light, compact, and straightforward it feels on a long day in the bush. Rather than spending hours tweaking complicated timings, its GeoSense-PI technology analyses ground and target signals in real time to keep the threshold stable. Best of all, it isn't just built for Australia—thanks to its ability to adapt across varied, mineralised, and salt-affected soils, the **GPX 6000** is ideal for virtually **any** **goldfield** or natural **_gold detecting around the world._**
 
 ![Lots of Minelab GPX 6000 In the gold fields metal detecting](/img/blogs/gpx-6000.webp "Minelab GPX 6000 Gold Detecting in the Uk")
 
@@ -47,9 +47,15 @@ What stands out immediately with the GPX 6000 is how light, compact, and straigh
 - Coil Options: Supplied with waterproof coils suited for fine gold (11" Mono) and mineralised or salt-affected ground (14" Double-D), plus an optional 17" Monoloop for larger terrain coverage
 - Audio: Built-in loudspeaker and included low-latency Bluetooth wireless headphones
 
+{{product key="minelab-gpx6000"}}
+
+{{product key="gold-monster"}}
+
+***
+
 ### What We Took Away for Everyday Detecting
 
-Gold prospecting teaches you audio discipline fast. You are not relying on crisp target ID numbers—you are listening closely for tiny breaks or subtle changes in the threshold hum. Whether you are prospecting in Australia or detecting UK coastlines and fields back home, slowing down and learning what a repeatable faint signal sounds like generally pays off.
+Gold prospecting teaches you **audio discipline fast.** You are not relying on crisp target ID numbers—you are listening closely for tiny breaks or subtle changes in the threshold hum. Whether you are prospecting in Australia or detecting UK coastlines and fields back home, slowing down and learning what a repeatable faint signal sounds like generally pays off.
 
 ***
 
@@ -70,6 +76,8 @@ Gold prospecting teaches you audio discipline fast. You are not relying on crisp
 ### What coils work well on the GPX 6000 in Victoria?
 
  The GPX 6000 features three waterproof Minelab coil options—the 11-inch Monoloop for tight spaces and fine gold, the 14-inch Double-D for mineralised or salt-affected ground, and the 17-inch Monoloop for wider coverage and deeper nuggets.
+
+<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="Gold Prospecting Accessories Discount Code"><figcaption>PaulCee10 at Crawfords Metal Detectors applies to accessories only</figcaption></figure>
 
 ### Does the PaulCee10 discount code work on the Minelab GPX 6000?
 
