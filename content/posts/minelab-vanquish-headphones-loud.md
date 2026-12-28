@@ -3,7 +3,7 @@ title: Minelab Vanquish headphones LOUD
 datePublished: 2020-07-25T11:16:00
 draft: false
 noindex: false
-topic: manticore-settings
+topic: minelab-vanquish
 tags:
   - minelab
   - vanquish
