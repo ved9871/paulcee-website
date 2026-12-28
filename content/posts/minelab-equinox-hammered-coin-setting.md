@@ -3,14 +3,14 @@ title: minelab equinox hammered coin setting
 datePublished: 2026-01-09T07:35:00
 draft: false
 noindex: false
-topic: minelab-equinox
+topic: equinox-settings
 tags:
   - minelab equinox
   - settings
   - Tutorial
 cover: /img/b-hammered-web.webp
 heroVideo: 7uxkIvl8yeA
-summary: setting up to find hammered coins
+summary: Why Park 1 with the 15" elliptical coil finds tiny hammered silver coins on UK fields—and how switching frequency cuts electric pylon EMI.
 seo:
   title: 'Minelab Equinox Hammered Coin Settings: Park 1 & 15" Coil'
   description: Field-tested Minelab Equinox settings for hammered silver coins using Park 1 and the 15" elliptical coil—plus why switching frequency beats EMI near pylons.
