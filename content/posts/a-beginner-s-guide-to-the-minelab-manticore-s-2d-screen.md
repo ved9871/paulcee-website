@@ -3,7 +3,7 @@ title: 'Minelab Manticore 2D Screen Guide: Reading Target ID Maps'
 datePublished: 2025-12-24T11:11:00
 draft: false
 noindex: false
-topic: minelab-manticore
+topic: equinox-settings
 tags:
   - minelab manticore
   - manticore settings
