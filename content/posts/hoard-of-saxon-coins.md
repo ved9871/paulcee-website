@@ -3,7 +3,7 @@ title: Hoard of SAXON COINS
 datePublished: 2026-11-15T09:53:00
 draft: false
 noindex: false
-topic: ''
+topic: finds
 tags:
   - hoard
   - manticore
