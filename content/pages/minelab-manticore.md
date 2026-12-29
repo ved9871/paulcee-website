@@ -90,7 +90,7 @@ Choosing a smaller coil for heavy iron or wading? Compare both options side by s
 
 {{youtube id="5ddRBp33QIU" title="How to Use and Set Up Ferrous Limits on the Minelab Manticore"}}
 
-<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="Minelab Manticore Metal Detecting Accessories Discount Code"><figcaption>C</figcaption></figure>
+<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="Minelab Manticore Metal Detecting Accessories Discount Code"><figcaption>Code PaulCee10 at Crawfords Metal Detectors applies to accessories only</figcaption></figure>
 
 ***
 
