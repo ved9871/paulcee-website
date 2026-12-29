@@ -1,7 +1,7 @@
 ---
 title: Which Minelab Manticore Coil Is Best? Depth & Separation Test
 datePublished: 2026-12-29T08:28:00
-draft: true
+draft: false
 noindex: false
 topic: manticore-settings
 tags:
@@ -13,8 +13,8 @@ tags:
   - coil test
   - UK detecting
   - Paul Cee
-cover: ''
-heroVideo: ''
+cover: /img/blogs/manticore-coils.webp
+heroVideo: https://youtu.be/053l0LSfgDI
 summary: A UK field test comparing the Minelab Manticore M8, M9, stock M11, and M15 coils for depth, iron separation, and beach use—plus WM09 setup.
 seo:
   title: Which Minelab Manticore Coil Is Best? M8, M9, M11 & M15 Test
@@ -24,7 +24,9 @@ seo:
 
 ## Testing All Four Minelab Manticore Coils Side by Side
 
-> Quick Summary: Testing all four Minelab Manticore coils—M11 stock, M9, M8 (8x5.5"), and M15 (15x12")—side by side in a UK test garden at Sensitivity 20 shows each coil has a clear job. The M15 punches deepest on open fields, the M11 remains the balanced all-rounder, the M9 delivers near-M11 depth with sharper separation and a low profile in water, and the M8 dominates heavy iron and trashy dry sand.
+> Quick Summary: Testing all four Minelab Manticore coils—M11 stock, M9, M8 (8x5.5"), and M15 (15x12")—side by side in a UK test garden at Sensitivity 20 shows each coil has a clear job. The M15 punches deepest on open fields, the M11 remains the balanced all-rounder, the M9 delivers near-M11 depth with sharper separation and a low profile in water, and the M8 dominates heavy iron and trashy dry sand and is the **best selling** Manticore coil.
+
+![Minelab Manticore M8, M9, M11 stock, and M15 search coils tested side by side in a UK test garden](/img/blogs/manticore-coils.webp "Minelab Manticore M8, M9, M11 & M15 depth and separation test")
 
 If you have been wondering whether to stick with the **stock 11-inch coil** on your Minelab Manticore or add the **M8, M9, or M15** to your kit, we put the full line-up head to head in a UK test garden \[[01:05](https://www.youtube.com/watch?v=053l0LSfgDI&t=65)].
 
@@ -41,6 +43,8 @@ To keep things fair, every setup ran the same baseline—Noise Cancel completed 
 - Deep silver coin: Hit it, though a difficult signal \[[02:10](https://www.youtube.com/watch?v=053l0LSfgDI&t=130)].
 - Verdict: A reliable, balanced all-rounder that handles most UK sites straight out of the box \[[05:34](https://www.youtube.com/watch?v=053l0LSfgDI&t=334)].
 
+***
+
 ### M9 Coil (9")
 
 - Small jewellery: Harder to hit than the M11, losing a touch of depth on the smallest shallow/edge test \[[02:35](https://www.youtube.com/watch?v=053l0LSfgDI&t=155)].
@@ -48,6 +52,10 @@ To keep things fair, every setup ran the same baseline—Noise Cancel completed 
 - Deep silver coin: Soft but repeatable feedback—almost matching the M11 on depth while being lighter and slicing effortlessly through water with its low profile \[[03:24](https://www.youtube.com/watch?v=053l0LSfgDI&t=204)].
 - Verdict: The standout "best of both worlds" option for mixed fields, iron, and shallow-water beach detecting \[[08:19](https://www.youtube.com/watch?v=053l0LSfgDI&t=499)].
 - Want a closer look at just the two smaller coils? Read my dedicated [M8 vs M9 coil comparison guide.](/m8-vs-m9-coil/)
+
+{{product key="m9-coil"}}
+
+***
 
 ### M8 Coil (8" x 5.5")
 
@@ -57,6 +65,10 @@ To keep things fair, every setup ran the same baseline—Noise Cancel completed 
 - Deep silver coin: Too deep for the M8 \[[04:26](https://www.youtube.com/watch?v=053l0LSfgDI&t=266)].
 - Verdict: The tool to reach for in heavy iron, tight stubble, or trash-littered summertime dry sand \[[05:46](https://www.youtube.com/watch?v=053l0LSfgDI&t=346)].
 
+{{product key="m8-coil"}}
+
+***
+
 ### M15 Coil (15" x 12")
 
 - Small jewellery & cut quarter: Still picks them up, though without the sharp separation of the M11 or M9 \[[04:46](https://www.youtube.com/watch?v=053l0LSfgDI&t=286)].
@@ -64,6 +76,10 @@ To keep things fair, every setup ran the same baseline—Noise Cancel completed 
 - Deep silver coin: A diggable signal all day long \[[05:15](https://www.youtube.com/watch?v=053l0LSfgDI&t=315)].
 - Verdict: Unmatched for ground coverage and deep targets on clean, open fields \[[05:24](https://www.youtube.com/watch?v=053l0LSfgDI&t=324)].
 - For more real-world field notes on stepping up in coil size, check out my [Manticore big coils guide.](/manticore-big-coils/)
+
+{{product key="m15-coil"}}
+
+***
 
 ## Manticore Coil Comparison at a Glance
 
@@ -76,17 +92,23 @@ To keep things fair, every setup ran the same baseline—Noise Cancel completed 
 
 ### Which Coil Should You Choose?
 
-A great approach on a brand-new field is starting with the M15 to cover ground quickly and map out where the hotspots and iron patches sit—then switching straight to the M9 or M8 once you lock onto iron-heavy ground \[[07:49](https://www.youtube.com/watch?v=053l0LSfgDI&t=469)]. On the beach, the M9 slices smoothly through the water, while the M8 shines on busy summertime dry sand packed with modern targets \[[06:50](https://www.youtube.com/watch?v=053l0LSfgDI&t=410)].
+A great approach on a brand-new field is starting with the **M15** to cover ground quickly and map out where the hotspots and iron patches sit—then switching straight to the **M9 or M8** once you lock onto iron-heavy ground \[[07:49](https://www.youtube.com/watch?v=053l0LSfgDI&t=469)]. On the beach, the **M9** slices smoothly through the water, while the M8 shines on busy summertime dry sand packed with modern targets \[[06:50](https://www.youtube.com/watch?v=053l0LSfgDI&t=410)].
 
 ***
 
 ## Pairing the Minelab WM09 Wireless Audio Module
+
+![Minelab WM09 wireless audio module paired with wired earbuds for the Manticore](/img/wm09.webp "Minelab WM09 wireless module setup")
 
 At the end of the video \[[08:38](https://www.youtube.com/watch?v=053l0LSfgDI&t=518)], we also look at the **Minelab WM09 wireless module**—handy if you want to plug in your own favourite wired headphones or lightweight earbuds in warm weather while staying wireless \[[08:57](https://www.youtube.com/watch?v=053l0LSfgDI&t=537)].
 
 - How to pair: Hold power on until the blue light flashes, press the wireless button until it flashes rapidly, then press and hold the wireless button on your detector until it beeps \[[09:32](https://www.youtube.com/watch?v=053l0LSfgDI&t=572)].
 - Water tip: The module resists splashes, but wireless signals do not transmit underwater—if the unit is fully submerged, you will lose audio \[[10:18](https://www.youtube.com/watch?v=053l0LSfgDI&t=618)].
 - Compatibility: Works across the newer Minelab range, including the Manticore, Equinox 700, Equinox 900, X-Terra Pro, and X-Terra Elite \[[10:52](https://www.youtube.com/watch?v=053l0LSfgDI&t=652)].
+
+{{product key="wm09"}}
+
+<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="Discount Code For Minelab Accessories"><figcaption>PaulCee10 at Crawfords Metal Detectors applies to accessories</figcaption></figure>
 
 ***
 
