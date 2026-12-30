@@ -30,7 +30,7 @@ The footprints of lost towns and villages.
 
 Hidden earthworks and ancient settlements.
 
-[**TRY THE ARCHIUK Maps**](https://www.archiuk.com/)
+**[TRY THE ARCHIUK Maps](https://www.archiuk.com/)**
 
 [![Thumbnail blending an aerial landscape, LiDAR scan and historic map of a stone circle](/img/archiuk.webp "ArchiUK is a handy place to view old maps and LiDAR")](https://www.archiuk.com/)
 
@@ -40,13 +40,14 @@ Whether you are field walking looking for pottery scatters or using the best met
 
 <strong>Our research strategy includes:</strong>
 
-<strong>Side-by-Side Map Comparisons:</strong> View old English maps next to modern satellite imagery to spot changes in the landscape.
+- <strong>Side-by-Side Map Comparisons:</strong> View old English maps next to modern satellite imagery to spot changes in the landscape.
+- <strong>Historic Find Spots:</strong> Locate recorded areas where ancient settlements and historic find spots have been documented.
+- <strong>Footpath &amp; Road Analysis:</strong> Use old footpath maps to trace routes that have been used for centuries—prime spots for dropped coins and relics.
+- Beyond vanished buildings and trackways, the names of the fields themselves often give away old homesteads, mills, and river crossings. Check out my **[historic UK field names glossary](/blog/what-old-uk-field-names-tell-metal-detectorists-and-where-to-look-first/)** to decode what you spot on the map.
 
-<strong>Historic Find Spots:</strong> Locate recorded areas where ancient settlements and historic find spots have been documented.
+***
 
-<strong>Footpath &amp; Road Analysis:</strong> Use old footpath maps to trace routes that have been used for centuries—prime spots for dropped coins and relics.
-
-**Planning Your Metal Detecting Adventure**
+### Planning Your Metal Detecting Adventure
 
 Once you have identified a potential site, precision is vital. We explain how to use tools like **What3Words** to pinpoint exact locations, plan your entry points, and log your find spots for future reference.
 
@@ -54,13 +55,15 @@ Stop guessing and start discovering. Use our resources to master metal detecting
 
 {{youtube id="-v_ye2cnzOc" title="Discover the best old maps and LiDAR tools for metal detecting"}}
 
-**_How towns and villages got their Names._**
+### How towns and villages got their Names.
 
 If you spend enough time studying Ordnance Survey maps of Lincolnshire—or walking the fields with your eyes open to the lay of the land—the countryside stops looking like a random scattering of villages and starts reading like an open history book. Every village suffix holds a linguistic timestamp, and every parish boundary tells a story of who arrived first, who claimed the prime agricultural land, and who was left to work the margins.
 
 From the laser-straight alignment of Ermine Street to the chalk valleys of the Wolds, the Romans, Anglo-Saxons, and Vikings left an unmistakable blueprint across the county. Here is how to decode those clues straight off the map.
 
-**_The Mystery of Lincolnshire’s Strip Parishes_**
+***
+
+### The Mystery of Lincolnshire’s Strip Parishes
 
 Look closely at the parish boundaries hugging the Jurassic limestone ridge—known locally as the Lincoln Edge or Cliff—north and south of Lincoln. Instead of neat, circular territories, the parishes are drawn as long, narrow ribbons stretching east to west, cutting perpendicular across the contour lines of the ridge.
 
@@ -72,7 +75,9 @@ In early medieval Britain, a rural community had to be almost entirely self-sust
 
 By surveying each parish as an elongated east–west strip, every single village secured a balanced slice of valley wetland, spring water, arable soil, and upland pasture.
 
-**Anglo-Saxons and the Race for the Spring-Line**
+***
+
+### Anglo-Saxons and the Race for the Spring-Line
 
 When the Angles settled the ancient Kingdom of Lindsey between the 5th and 7th centuries, they had the first pick of the terrain—and they claimed the prime real estate along the freshwater spring-line.
 
@@ -82,6 +87,8 @@ Trace the B1398 and A607 corridors along the western edge of the Cliff and you w
 - **South of Lincoln:** Waddington, Harmston, Coleby, Boothby, Navenby, Leadenham, and Fulbeck.
 
 The linguistic markers here are the Old English suffixes **-hām** (a prominent homestead or estate) and early **-tūn** (an enclosed farmstead or village). These early Saxon settlers built their timber halls directly beside natural springs, tucked neatly beneath the limestone ridge for shelter against bitter east winds.
+
+***
 
 ### Why Did Early Settlers Avoid Ermine Street?
 
@@ -98,7 +105,9 @@ Instead of turning Ermine Street into a village main street, the Anglo-Saxons re
 
 Where historic settlements _do_ sit directly on the Roman road—such as **Ancaster** or **Brough**—they almost always began as fortified Roman roadside stations equipped with deep, stone-lined wells that remained usable long after the legions left.
 
-## Enter the Vikings: Settling the Margins
+***
+
+### Enter the Vikings: Settling the Margins
 
 When the Danish Great Army arrived in the late 9th century and Lincolnshire became part of the Danelaw, the prime spring-line estates were already occupied by well-established Anglo-Saxon communities. Incoming Scandinavian farmers had to carve out livings in the gaps left over, creating a distinct pattern of secondary settlement across the map.
 
@@ -113,7 +122,9 @@ When the Danish Great Army arrived in the late 9th century and Lincolnshire beca
 
 Because **-thorpe** settlements were established as subordinate satellite farms dependent on an older manor, they rarely occupy the county's finest arable soil. Even centuries later, medieval church records show that many _-thorpe_ hamlets lacked their own burial rights and remained dependent chapels attached to older Anglo-Saxon mother parishes.
 
-## Grimston Hybrids: Evidence of a Viking Takeover
+***
+
+### Grimston Hybrids: Evidence of a Viking Takeover
 
 Not every Viking leader settled for sandy heath or marshland. War-band commanders with sufficient military strength seized established, wealthy Anglo-Saxon manors outright. Landscape historians call these **Grimston hybrids**.
 
@@ -126,7 +137,9 @@ In these settlements, an incoming Norse lord took over a productive Saxon villag
 
 Unlike _-thorpe_ hamlets on marginal ground, Grimston hybrids almost always sit on rich, well-watered land—preserving the exact moment a Danish leader took control of an already thriving Saxon enterprise.
 
-## Four Ways to Read Your Local Map
+***
+
+### Five Ways to Read Your Local Map
 
 Whether you are researching local parish history, planning a countryside walk, or studying old field boundaries, four quick map checks will tell you how a landscape evolved:
 
@@ -134,6 +147,11 @@ Whether you are researching local parish history, planning a countryside walk, o
 - **Follow straight roads that act as parish borders:** When a parish boundary runs cleanly down the centre of a straight road for miles, you are likely looking at a Roman road or prehistoric ridgeway recycled as an estate boundary.
 - **Spot the spring-line clusters:** Chains of **-ham** and early **-ton** names sitting along the foot of an escarpment mark the oldest, best-watered Anglo-Saxon settlement cores.
 - **Track the -by and -thorpe outliers:** Scandinavian names tucked into secondary valleys, sandy heaths, or fen margins show where 9th- and 10th-century settlers expanded farming into tougher terrain.
+- Beyond **vanished buildings and trackways,** the names of the fields themselves often give away old homesteads, mills, and river crossings. Check out my **[historic UK field names glossary](/blog/what-old-uk-field-names-tell-metal-detectorists-and-where-to-look-first/)** to decode what you spot on the map.
+
+***
+
+***
 
 ## Frequently Asked Questions
 
