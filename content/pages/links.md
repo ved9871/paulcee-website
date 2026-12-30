@@ -16,15 +16,23 @@ The NCMD is a representative body of elected volunteers formed in 1981 to provid
 
 The NCMD has gained Government recognition as an organisation which represents metal detector users countrywide. It has played a major role in representing the views of those metal detector users to Government Departments regarding legislation affecting the hobby.
 
-The National Council for Metal Detecting has a written Constitution which is available to all members. It is a member of the Sport + Recreation Alliance (formerly the Central Council for Physical Recreation).
+### NCMD Affiliated Organiser Programme & Clubs/Groups Registration
 
-<strong>Visit:</strong> [www.sportandrecreation.org.uk](http://www.sportandrecreation.org.uk/) to learn more.
+[![NCMD National Council for Metal Detecting Affiliated shield badge showing a UK map, a metal detectorist silhouette, and the motto To Promote, To Protect, To Encourage](/img/events/ncmd-affiliated-event-organiser-badge-uk.webp "NCMD Affiliated badge for responsible UK metal detecting event organisers and registered clubs")](https://www.ncmd.co.uk/clubs-groups/)
+
+If you run [metal detecting rallies](/detecting-rallies/), **charity digs,** or **group events in the UK**—whether through a traditional committee-run club or an online social media group—the National Council for Metal Detecting (NCMD) offers both an Affiliated Organiser programme and free Clubs and Online Groups Registration. Registering shows landowners and attendees that you follow the **NCMD Code of Conduct**, promotes responsible finds recording with the **Portable Antiquities Scheme (PAS)** and Treasure reporting, and gives eligible NCMD member organisers free enhanced insurance cover for activities they run directly related to metal detecting. Registered clubs and groups can also be listed on the NCMD Directory—accessible to around 40,000 members—and gain a voice in the event organisers workgroup. Register or view the standards here:[https://www.ncmd.co.uk/clubs-groups/](https://www.ncmd.co.uk/clubs-groups/)
+
+The National Council for Metal Detecting has a written Constitution which is available to all members. It is a member of the Sport + Recreation Alliance (formerly the Central Council for Physical Recreation).
 
 The NCMD have been great of late with getting the ban on metal detecting on the beach at Cleethorpes lifted, now with a daily permit scheme.
 
+***
+
 If you are new to the hobby and still getting your head around permissions, insurance, and the law, start with my [beginner's guide to metal detecting in the UK](/blog/beginners-guide-to-metal-detecting-in-the-uk/) for a clear step-by-step overview.
 
-\[![NCMD National Council for Metal Detecting logo with map of the UK](/img/ncmd-logo.webp "NCMD offers insurance and represents UK detectorists") \](https://www.ncmd.co.uk/)
+\[[![NCMD National Council for Metal Detecting logo with map of the UK](/img/ncmd-logo.webp "small: NCMD offers insurance and represents UK detectorists")](https://www.ncmd.co.uk/) \](https://www.ncmd.co.uk/)
+
+***
 
 \[![Portable Antiquities Scheme logo with the finds.org.uk web address](/img/logo-portable-antiquities-scheme.webp "Record your finds on the Portable Antiquities Scheme database") \](https://finds.org.uk/)
 
@@ -33,6 +41,8 @@ If you are new to the hobby and still getting your head around permissions, insu
 The Portable Antiquities Scheme is a voluntary scheme to record archaeological objects found by members of the public in England and Wales. Every year many thousands of objects are discovered, many of these by metal-detector users, but also by people whilst out walking, gardening or going about their daily work. Such discoveries offer an important source for understanding our past.
 
 Their website provides background information on the Portable Antiquities Scheme, news articles, events listings and access to their database of objects and images of finds.
+
+***
 
 \[![The Crown Estate logo in green with a crown emblem](/img/logo-crown-estate.webp "Crown Estate foreshore permits cover many UK beaches") \](https://www.thecrownestate.co.uk/rural-and-coastal/coastal/metal-detecting/metal-detecting-permit-application/terms-and-conditions/)
 
@@ -48,7 +58,9 @@ The Crown Estate generally seeks to encourage access over, and responsible use o
 
 At present The Crown Estate does not grant permits for the sea bed as the Treasure Act does not apply below the foreshore.
 
-Finds above the low water mark are generally the property of the landowner, unless classified as Treasure. Wreck on the seabed may still legally belong to a third party; therefore, we recommend that any finds, particularly whilst you are diving or snorkelling, are not removed and are reported to English Heritage and the Receiver of Wreck.
+Finds above the low water mark are generally the property of the landowner, unless classified as Treasure. Wreck on the seabed may still legally belong to a third party; therefore, we recommend that any finds, particularly whilst you are diving or snorkelling, are not removed and are reported to Historic England and the Receiver of Wreck.
+
+***
 
 ![Detectorist digging on a wet beach as a police officer runs over with a penalty notice](/img/clee-beach.webp "Cleethorpes beach: get the free permit before you detect")
 
