@@ -15,8 +15,8 @@ seo:
 - Explore for [metal detecting rallies and weekends](/detecting-rallies/) or day detecting events, this list is updated every week and includes the popular detecting digs and weekends.
 - If your a beginner and looking for [metal detecting advice](/minelab-vanquish-60-settings/) or settings we got you covered.
 - A comparison of the latest[ Top 5 Minelab Metal detectors ](/top-5-beginners-metal-detectors/)with features and functions.
-- [Search Coil comparisons](/manticore-m8-vs-m9-coil/) from the huge Coiltek MythTek to the tiny Minelab Nox 6 inch coil
-- And of course [Sand scoops for metal detecting ](/swagier-scoop/)on the beach what scoops i use
+- [Search Coil comparisons](/manticore-m8-vs-m9-coil/) from the huge Coiltek MythTek to the tiny Minelab Nox 6 inch coil.
+- And of course [Sand scoops for metal detecting ](/swagier-scoop/)on the beach what scoops I use.
 - And if you like [researching sites for metal detecting](/old-maps-for-metal-detecting/) we have a section on that also.
 
 ***
