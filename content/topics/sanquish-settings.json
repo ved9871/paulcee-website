@@ -1,6 +1,6 @@
 {
   "label": "Minelab Vanquish Settings",
-  "key": "sanquish-settings",
+  "key": "vanquish-settings",
   "description": "Settings for the Minelab Vanquish Metal Detectors",
   "match": "vanquish",
   "order": null
