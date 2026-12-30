@@ -123,7 +123,7 @@ Below is a reference list of historic field names you are likely to encounter ac
 3. Spot the topography: Line those field names up with high dry ground, gentle south-facing slopes, springs, or old footpaths.
 4. Check for designations: Run the field boundary through the heritage register to make sure there are no scheduled areas inside your permission.
 5. Grid strategically: Start around approaches, gateways, and slightly raised ground rather than wandering randomly across a 40-acre arable block.
-6. Want a step-by-step walkthrough of overlaying Tithe Maps and 19th-century OS sheets onto modern satellite views? Read my [researching with old maps guide.](/researching-with-old-maps/)
+6. Want a step-by-step walkthrough of overlaying Tithe Maps and 19th-century OS sheets onto modern satellite views? Read my [researching with old maps guide.](/old-maps-for-metal-detecting/)
 7. Looking to get out on new land across the UK this year? Browse upcoming club digs and weekenders in my [UK metal detecting rallies and events guide.](/detecting-rallies/)
 
 <figure><img src="/img/blogs/medieval-finds-metal-detecting-uk.webp" alt="Muddy gloved hand holding a hammered silver long-cross coin, a small copper-alloy buckle, and a flat button over dug soil in a UK ploughed field with a digging spade beside it" title="small: Medieval finds from a UK ploughed field: hammered silver coin, buckle, and button"><figcaption>Medieval finds from a UK ploughed field: hammered silver coin, buckle, and button</figcaption></figure>
@@ -136,7 +136,7 @@ Below is a reference list of historic field names you are likely to encounter ac
 
 ### Where can I find the historic names of fields I detect?
 
- The best free starting points are the National Library of Scotland (NLS) online map viewer for 19th-century OS maps, your local County Record Office or online Tithe Map archives (for 1830s–1850s field-by-field names and land use), and the Key to English Place-Names database run by the University of Nottingham.
+ The best free starting points are the National Library of Scotland (NLS) online map viewer for 19th-century OS maps, your local County Record Office or online Tithe Map archives (for 1830s–1850s field-by-field names and land use), and the Key to English Place-Names database run by the University of Nottingham. For a full walkthrough of using those free map overlays effectively, check out my [**old maps for metal detecting guide**.](/old-maps-for-metal-detecting/)
 
 ### What does "Coldharbour" mean on an old UK map?
 
