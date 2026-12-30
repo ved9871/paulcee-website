@@ -61,7 +61,7 @@ Ferrous Limits on the Minelab Manticore control what the detector classifies as 
 
 ***
 
-<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="Paul Cee and Crawfords Metal Detectors Discount Code"><figcaption>Code PaulCee10 at Crawfords Metal Detectors applies to accessories only</figcaption></figure>
+<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="Paul Cee and Crawfords Metal Detectors Discount Code" title="small: Paul Cee and Crawfords Metal Detectors Discount Code"><figcaption>Code PaulCee10 at Crawfords Metal Detectors applies to accessories only</figcaption></figure>
 
 ***
 
