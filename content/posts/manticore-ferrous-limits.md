@@ -8,13 +8,14 @@ tags:
   - minelab manticore
   - manticore ferrous limits
   - manticore settings
+  - Paul Cee
 cover: /img/b-custom-ferrous-limits.webp
 heroVideo: Kt3HQN17ank
-summary: Learn how to set and customise upper and lower Ferrous Limits on the Minelab Manticore. Stop false iron signals on UK fields using the 2D ID Map screen.
+summary: How to set and customise Upper and Lower Ferrous Limits on the Minelab Manticore—reading the 2D ID Map and saving Custom 1–4 iron patterns.
 seo:
   title: 'Minelab Manticore Ferrous Limits: How to Set & Customise'
-  description: Learn how to set and customise upper and lower Ferrous Limits on the Minelab Manticore. Stop false iron signals on UK fields using the 2D ID Map screen.
-  keywords: Minelab Manticore, Manticore ferrous limits, Manticore settings, 2D ID Map, metal detecting UK, iron discrimination
+  description: Learn how to set and customise Minelab Manticore Ferrous Limits—Upper vs Lower bands, 2D ID Map tips, Custom 1–4 slots, and stopping iron nails from leaking, using the 2D ID Map screen.
+  keywords: Minelab Manticore Ferrous Limits, how to set Ferrous Limits Manticore, Manticore Custom 1 to 4 ferrous limits, Manticore 2D ID Map iron falsing, Upper vs Lower Ferrous Limits, Manticore settings UK, Crawfords Metal Detectors, Paul Cee
 ---
 
 ## What Are Minelab Manticore Ferrous Limits
@@ -25,7 +26,7 @@ seo:
 
 > Quick Summary: Ferrous Limits on the Minelab Manticore tell the detector which targets to classify as iron on the 2D ID Map—they are separate from your discrimination pattern. Lowering both limits opens up maximum performance when ground is clean, while raising or customising the upper ferrous limit helps quieten nails and iron falsing on UK fields and beaches.
 
-In the world of manticore detecting, setting up custom ferrous limits can make all the difference in your treasure hunting adventures. And when it comes to the Minelab Manticore, this feature takes your detecting game to a whole new level. Whether you're a seasoned detectorist or a beginner, understanding and utilizing the ferrous limits on your Manticore can greatly enhance your ability to discriminate between valuable targets and unwanted iron junk.
+Setting up custom Ferrous Limits on the Minelab Manticore can make a big difference in the field. Whether you are a seasoned detectorist or just starting out, understanding and utilising Ferrous Limits lets you separate valuable non-ferrous targets from unwanted iron junk far more effectively.
 
 ***
 
@@ -33,29 +34,26 @@ In the world of manticore detecting, setting up custom ferrous limits can make a
 
 ### 
 
-### Ferrous limits ARE NOT DISCRIMINATION they are what the detector Classifies as IRON.
+### Ferrous Limits are NOT discrimination—they control what the detector classifies as iron on the 2D ID Map.
 
-If you have no need to use the ferrous limits then you should lower both the upper and lower limits to increase performance of the manticore.
-
-Mainly when metal detecting on fields in the Uk, the lower ferrous limits will not be needed but usually the upper limits will be needed and can either be used as a solid line or as we look at here customising to suit the field on which we are detecting.
+- If you have no need to use the ferrous limits then you should lower both the upper and lower limits to increase performance of the manticore.
+- When metal detecting on most UK fields, the lower ferrous limit will not need much adjustment, while the upper limit usually does the heavy lifting—either as a solid line or customised to suit the field you are detecting.
 
 When you start detecting watch the manticore 2D screen and look at the information that is being shown on the screen. For a full overview of sensitivity, recovery speed, and mode choices to pair with your Ferrous Limits, see my [Minelab Manticore settings guide](/manticore-settings/).
 
 ![Minelab Manticore 2D screen on sand showing target ID 21 and the ferrous limit bands](/img/ferrous-limit-screen.webp "small: Iron signal leaking out of the upper ferrous limit on the 2D screen")
 
-Here you can see that an iron signal is leaking out of the upper ferrous limit and that also in the lower limit there is also a target.
+Here you can see an iron signal leaking out of the upper ferrous limit, along with a target plotting inside the lower limit.
 
-If you detect tight, iron-heavy patches where nails constantly leak above the upper limit, stepping down to a smaller coil can help—check out my [Manticore M8 vs M9](/manticore-m8-vs-m9-coil/) coil comparison to see which fits your sites best.
+If you detect tight, iron-heavy patches where nails constantly leak above the upper limit, stepping down to a smaller coil can help—check out my [Manticore M8 vs M9](/manticore-m8-vs-m9-coil/) coil comparison to see which fits your sites best. We can adjust the Ferrous Limits to suit the site and reduce where iron is creeping out of the upper ferrous limit.![Minelab Manticore Ferrous Limits menu with Custom 1 selected, held over a beach](/img/custom-ferrous-limit-screen.webp "small: Adjusting and saving a Custom 1 ferrous limit")
+
+[Custom Ferrous Limits](/manticore-settings/) can be saved on the Manticore so you can build up a set of profiles tailored to each site you detect.
+
+If you mostly adjust Ferrous Limits for wet sand and black-sand shorelines, compare your setup against my [Minelab Manticore UK beach settings.](/blog/minelab-manticore-uk-beach-settings/)
 
 ***
 
-### we can adjust the ferrous limits to suit what we need to eliminate where the iron is creeping out the upper ferrous limit.
-
-![Minelab Manticore Ferrous Limits menu with Custom 1 selected, held over a beach](/img/custom-ferrous-limit-screen.webp "small: Adjusting and saving a Custom 1 ferrous limit")
-
-[Custom ferrous limits](/manticore-settings/) can be saved on the manticore so you can build up a collection of customised ferrous limits for where you detect.
-
-If you mostly adjust Ferrous Limits for wet sand and black-sand shorelines, compare your setup against my [Minelab Manticore UK beach settings.](/blog/minelab-manticore-uk-beach-settings/)
+![Paul Cee and Crawfords Metal Detectors Discount Code](/img/blogs/crawfords-discount-code.webp "small: Paul Cee and Crawfords Metal Detectors Discount Code")
 
 ***
 
