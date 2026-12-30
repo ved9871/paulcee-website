@@ -3,7 +3,7 @@ title: Minelab Vanquish 360 Tutorial
 datePublished: 2026-11-14T09:31:00
 draft: false
 noindex: false
-topic: beginners
+topic: minelab-vanquish-60-tutorials
 tags:
   - vanquish 360
   - minelab vanquish
