@@ -3,7 +3,7 @@ title: Minelab Vanquish 60 Series Beginners Guide
 datePublished: 2026-12-15T19:32:00
 draft: false
 noindex: false
-topic: beginners
+topic: minelab-vanquish-60-tutorials
 tags:
   - Minelab Vanquish 60 Series
   - Vanquish 360
