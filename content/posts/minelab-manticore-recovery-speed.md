@@ -5,17 +5,21 @@ draft: false
 noindex: false
 topic: manticore-settings
 tags:
-  - manticore
-  - recovery
-  - speed
-  - tutorial
+  - Minelab
+  - Manticore
+  - recovery speed
+  - iron separation
+  - UK detecting
+  - Paul Cee
+  - settings
+  - All-Terrain Fast
 cover: /img/b-manticore-recovery-speed.webp
 heroVideo: nP16m-fupVE
 summary: How to set Minelab Manticore Recovery Speed (0–8) for UK fields and beaches—comparing slow depth settings, fast iron separation, and pre-sets.
 seo:
   title: 'Minelab Manticore Recovery Speed: Fast vs Slow Settings UK'
   description: Complete UK guide to Minelab Manticore Recovery Speed (0–8)—when to run slow (0) vs fast (8), why 4–6 suits most sites, coil tips & All-Terrain Fast preset.
-  keywords: minelab manticore, manticore recovery speed, manticore best settings, manticore coils, best recovery speed, recovery speed help
+  keywords: Minelab Manticore recovery speed, Manticore recovery 0 vs 8, best recovery speed Minelab Manticore, All-Terrain Fast preset Manticore, Manticore iron separation UK, Manticore M8 M15 recovery speed, Crawfords Metal Detectors, Paul Cee
 ---
 
 ![Minelab Manticore recovery speed tutorial thumbnail comparing fast and slow settings](/img/manticore-recovery-speed.webp "Video guide: choosing between fast and slow recovery on the Manticore")
