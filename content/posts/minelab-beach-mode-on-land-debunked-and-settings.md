@@ -1,5 +1,5 @@
 ---
-title: minelab beach mode on land debunked and settings
+title: Minelab Beach Mode on Land Debunked & Settings
 datePublished: 2026-12-24T09:31:00
 draft: false
 noindex: false
@@ -12,12 +12,14 @@ cover: /img/blogs/beach-to-land-settings.webp
 heroVideo: ''
 summary: Should you run Beach Low Conductors on wet fenland soil? Here is why Beach mode reduces inland performance, an official Minelab breakdown of common online Manticore myths, and how to quiet down Field mode properly.
 seo:
-  title: minelab beach mode on land debunked and settings
+  title: Minelab Beach Mode on Land Debunked & Settings
   description: Learn why running Beach mode on dry land cuts depth on Minelab Multi-IQ detectors, read the official Minelab response debunking popular "Beach-to-Land" Manticore settings, and get the right Field and Equinox setups
   keywords: Minelab Beach mode on land, Minelab Manticore Beach Low Conductors, Minelab Field mode chatter, Manticore Stabilizer, Equinox 900 Recovery Speed, Equinox 900 Iron Bias
 ---
 
-## Why Beach Mode Isn't Beneficial on Dry Land (And Debunking the Popular "Beach-to-Land" Setup)
+## Why Beach Mode Isn't Beneficial on Dry Land 
+
+### And Debunking the Popular "Beach-to-Land" Setup
 
 One of the most _common mistakes_ detectorists make when heading inland is leaving their Minelab Multi-IQ detector in **Beach mode** because it sounds quieter. While it will still detect coins and relics on dry land, running Beach mode on fields, parks, or pasture typically reduces your detection depth and could cause you to miss smaller, thinner targets.
 
