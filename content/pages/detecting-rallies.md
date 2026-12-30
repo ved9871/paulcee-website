@@ -17,6 +17,12 @@ seo:
 
 Discover the latest listings for metal detecting rallys , Metal Detecting Event weekenders, and club digs across the UK, Europe, and worldwide. Whether you are looking for a casual 1-day club dig or a full-scale detecting weekender complete with camping, catering, and evening entertainment, our directory is updated regularly as organizers release new dates.
 
+Running a UK Detecting Rally or Club? Join the NCMD Affiliated & Registration Programmes
+
+Whether you are organising a local charity dig, a traditional club outing, or an online group weekend rally, displaying the NCMD Affiliated badge and registering with the NCMD Clubs and Online Groups scheme reassures landowners, local authorities, and detectorists that your event is well run and responsible. Registered organisers agree to clear standards—including written landowner agreements, on-site marshals, PAS/Treasure reporting, charity transparency, and ensuring every attendee carries individual insurance—while qualifying NCMD member organisers benefit from free enhanced organiser cover and a listing in the NCMD Club/Group Directory. Find out more and register here: [https://www.ncmd.co.uk/clubs-groups/](https://www.ncmd.co.uk/clubs-groups/)
+
+[![NCMD National Council for Metal Detecting Affiliated shield badge showing a UK map, a metal detectorist silhouette, and the motto To Promote, To Protect, To Encourage](/img/events/ncmd-affiliated-event-organiser-badge-uk.webp "small: NCMD Affiliated badge for responsible UK metal detecting event organisers and registered clubs")](https://www.ncmd.co.uk/clubs-groups/)
+
 ***
 
 ## What to Expect from Our Metal Detecting Event Listings
