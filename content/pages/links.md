@@ -30,11 +30,11 @@ The NCMD have been great of late with getting the ban on metal detecting on the 
 
 If you are new to the hobby and still getting your head around permissions, insurance, and the law, start with my [beginner's guide to metal detecting in the UK](/blog/beginners-guide-to-metal-detecting-in-the-uk/) for a clear step-by-step overview.
 
-\[[![NCMD National Council for Metal Detecting logo with map of the UK](/img/ncmd-logo.webp "small: NCMD offers insurance and represents UK detectorists")](https://www.ncmd.co.uk/) \](https://www.ncmd.co.uk/)
+[![NCMD National Council for Metal Detecting logo with map of the UK](/img/ncmd-logo.webp "small: NCMD offers insurance and represents UK detectorists")](https://www.ncmd.co.uk/) 
 
 ***
 
-\[![Portable Antiquities Scheme logo with the finds.org.uk web address](/img/logo-portable-antiquities-scheme.webp "Record your finds on the Portable Antiquities Scheme database") \](https://finds.org.uk/)
+![Portable Antiquities Scheme logo with the finds.org.uk web address](/img/logo-portable-antiquities-scheme.webp "Record your finds on the Portable Antiquities Scheme database") 
 
 ## Portable Antiquities Scheme
 
@@ -44,7 +44,7 @@ Their website provides background information on the Portable Antiquities Scheme
 
 ***
 
-\[![The Crown Estate logo in green with a crown emblem](/img/logo-crown-estate.webp "Crown Estate foreshore permits cover many UK beaches") \](https://www.thecrownestate.co.uk/rural-and-coastal/coastal/metal-detecting/metal-detecting-permit-application/terms-and-conditions/)
+![The Crown Estate logo in green with a crown emblem](/img/logo-crown-estate.webp "Crown Estate foreshore permits cover many UK beaches") 
 
 ## The Crown Estate Foreshore Permit for Metal Detecting on Beaches
 
@@ -62,7 +62,7 @@ Finds above the low water mark are generally the property of the landowner, unle
 
 ***
 
-![Detectorist digging on a wet beach as a police officer runs over with a penalty notice](/img/clee-beach.webp "Cleethorpes beach: get the free permit before you detect")
+![Detectorist digging on a wet beach as a police officer runs over with a penalty notice](/img/clee-beach.webp "small: Cleethorpes beach: get the free permit before you detect")
 
 ### Cleethorpes Beach Metal Detecting
 
