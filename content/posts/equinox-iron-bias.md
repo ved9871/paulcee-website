@@ -13,9 +13,7 @@ tags:
   - UK detecting
 cover: /img/b-iron-bias-explained.webp
 heroVideo: o6n_H_onH3o
-summary: |-
-  What is IRON BIAS on the Minelab Equinox
-  here Minelab Equinox developer explains what is iron bias and how to use it
+summary: Plain-English UK guide to Minelab Iron Bias—how it handles false high tones from iron, when to raise or lower it, and field-testing tips.
 seo:
   title: 'Minelab Iron Bias Explained: Equinox, X-Terra & Vanquish'
   description: Learn how Iron Bias works on Minelab detectors—when to lower it for masked coins, when to raise it for rusty iron, and how to test it on UK ground.
