@@ -71,7 +71,7 @@ On a heavily worked beach, your ears matter more than the target ID screen. Deep
 1. Centre the signal with short, tight "wiggles" over the target.
 2. Take a full scoop straight down—often removing the first 4–6 inches of sand instantly sharpens the tone and locks the ID.
 3. Re-check the hole before refilling, and always flatten your spoils and fill every hole neatly.
-4. Digging deep holes in wet sand is much easier with the right tool—check out my guide to the [best sand scoops for beach metal detecting.](/blog/best-sand-scoop-beach-metal-detecting/)
+4. Digging deep holes in wet sand is much easier with the right tool—check out my guide to the [best sand scoops for beach metal detecting.](/swagier-scoop/)
 
 ***
 
