@@ -93,6 +93,8 @@ Similarly, you should never scrub or scrape coins in order to remove tarnish or 
 
 If you have a handful of crusty, low-value decimal pennies or heavily greened Victorian coppers from the beach or farmland, a rotary tumbler can save a lot of elbow grease. Load the coins with warm water, a small drop of gentle soap, and aquarium gravel (or stainless steel shot), and let the tumbler do the work over a few hours—checking them regularly so you do not overdo it. Remember to keep copper coins separate from silver or clad coins so they do not discolour the batch, and never put Rare, Roman, or hammered coins in a tumbler.
 
+Got a common pre-1971 bronze penny cleaned up and looking for a project? Read my step-by-step guide on **[how to make a ring from a coin](/blog/how-to-make-a-ring-from-a-coin-uk/)** to turn it into a wearable band.
+
 ***
 
 {{product key="cmd-cleaning-kit"}}
