@@ -72,6 +72,8 @@ Tier 1: Bare-Bones Beginner Setup (\~£45–£95)
 
 Best if you are testing the hobby on a pre-1971 bronze penny or a pre-1947 florin using hand tools. If you already own safety glasses, pliers, a drill, sandpaper, and a simple kitchen/DIY butane torch, your out-of-pocket spend can drop to around £30–£45.
 
+Working with a crusted bronze penny or halfpenny you’ve dug up? Check out my guide to **[cleaning corroded old copper coins](/blog/clean-corroded-old-copper-coins/)** before you start annealing and shaping it.
+
 {{product key="cmd-cleaning-kit"}}
 
 | **Tool** | **What It's For** | **Approx. Cost (UK)** |
@@ -125,12 +127,13 @@ Metal work-hardens and becomes brittle as you bend it, so your first step is ann
 ***
 
 ### 
+
 <figure><img src="/img/blogs/coin-rings/vintage-uk-one-penny-punched-center-hole.webp" alt="A clean, centred hole is essential for keeping your coin ring an even width as it folds." title="small: Find the middle of a coin and make a hole"><figcaption>A clean, centred hole is essential for keeping your coin ring an even width as it folds.</figcaption></figure>
 Making the Hole in the coin
 
 - Find the exact centre of the coin so the finished band stays an even width all the way around. Use a centre punch or a self-centring coin punch set to cut a clean starter hole right through the middle. Typically, a hole between 6 mm and 13 mm works well depending on the coin size and your target band width.
-
 - Deburr and Smooth the Inside Edge.
+
 This is one of the most important steps for preventing cracks. Any tiny jagged nick on the inside edge of the hole can split open once you start stretching the coin. Use a deburring tool, round needle file, and fine wet-and-dry paper to smooth the inside rim until it feels completely smooth under your fingernail.
 
 ***
