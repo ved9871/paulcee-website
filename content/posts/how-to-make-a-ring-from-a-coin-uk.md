@@ -3,7 +3,7 @@ aliases:
   - /blog/how-to-make-a-ring-from-a-coin-a-uk-beginner-s-guide/
 title: "How to Make a Ring From a Coin: A UK Beginner's Guide"
 datePublished: 2026-12-31T09:05:00
-draft: true
+draft: false
 noindex: false
 topic: beginners
 tags:
