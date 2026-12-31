@@ -12,16 +12,16 @@ tags:
   - beginners
 cover: /img/b-tumbler_web.webp
 heroVideo: hT9R-bmuCDU
-summary: Learn how to safely clean corroded copper coins found metal detecting—comparing water, gentle soap, composite pencils, and when to leave rare coins untouched.
+summary: Safe ways to clean old copper and bronze coins found metal detecting—what to avoid, distilled water, cleaning pencils, olive oil & when not to clean.
 seo:
-  title: clean corroded old copper coins
-  description: Learn how to safely clean corroded copper coins found metal detecting—comparing water, gentle soap, composite pencils, and when to leave rare coins untouched.
-  keywords: how to clean old copper coins, how to clean corroded coins, how to clean coins in bulk, coins found with a metal detector, ultrasonic cleaner, clean coins in acid
+  title: 'How to Clean Corroded Old Copper Coins: UK Beginner Guide'
+  description: Safe ways to clean old copper and bronze coins found metal detecting—what to avoid, distilled water, cleaning pencils, olive oil & when not to clean.
+  keywords: how to clean corroded old copper coins, cleaning copper coins metal detecting UK, how to clean Victorian pennies, clean Georgian copper coins safely, distilled water coin cleaning, Renaissance Wax for coins, CMD coin cleaning Pencils, Paul Cee Minelab Detexpert
 ---
 
-![Paul Cee smiling with folded arms in a field, wearing a Detexpert shirt](/img/2026-thumb_fi4vubdi.webp "Paul Cee shares how he cleans corroded finds")
+![Paul Cee smiling with folded arms in a field, wearing a Detexpert shirt](/img/2026-thumb_fi4vubdi.webp "small: Paul Cee shares how he cleans corroded finds")
 
-![Before and after of a corroded George VI penny cleaned back to bright copper](/img/tumbler_web.webp "From green corrosion to clear detail after tumbling")
+![Side-by-side comparison of an encrusted Victorian bronze penny and a gently cleaned penny showing legible lettering and intact patina](/img/tumbler_web.webp "small: Before and After: Gentle Coin Cleaning Results")
 
 ***
 
@@ -121,6 +121,8 @@ Inside the bundle you get:
 
 {{product key="finds-vice"}}
 
+{{product key="cmd-cleaning-kit"}}
+
 - [Composite Cleaning Pencil](https://crawfordsmd.com/composite-pencil)
 - [Aventor Gold & Silver Cleaning Fluid](https://crawfordsmd.com/aventor-coin-gold-silver)
 - [Aventor Copper & Bronze Cleaning Fluid](https://crawfordsmd.com/aventor-coin-copper-bronze)
@@ -133,6 +135,9 @@ Inside the bundle you get:
 - Copper and bronze finds
 - General coin cleaning and detailing
 - Metal detecting finds preparation
+- Picking up detecting accessories in the UK? Use code PaulCee10 at Crawfords Metal Detectors online, in store, or over the phone to save on accessories (accessories only, not metal detectors).
+
+<figure><img src="/img/blogs/crawfords-discount-code.webp" alt="coin cleaning accessories from crawfords metal detectors" title="small: Coin Cleaning Products From Crawfords Metal Detectors"><figcaption>Use code PaulCee10 at Crawfords Metal Detectors </figcaption></figure>
 
 ***
 
@@ -153,3 +158,15 @@ It is generally better to use lukewarm distilled water rather than tap water. Tr
 ### How do you remove green corrosion (verdigris) from copper coins?
 
 Start gently with a soft coin brush or a soak in lukewarm distilled water to loosen surface soil. For stubborn, crusty green deposits on common field finds, carefully work at the crust using a composite cleaning pencil while holding the coin steady by its edges—this lifts away encrusted dirt without relying on harsh acids or wire brushes.
+
+### Why should I use distilled water instead of tap water to clean old coins?
+
+ Tap water contains chlorine and dissolved minerals that can react with copper and bronze, encouraging further discolouration and corrosion. Distilled or deionised water is chemically neutral and safely softens soil and salts without adding reactive chemicals.
+
+### Can I use vinegar or lemon juice to clean old metal detecting coins?
+
+ It is best to avoid acids like vinegar or lemon juice on historic coins. Acid rapidly strips away the coin's natural patina, often leaving the surface pitted, porous, and an unnatural pink colour—which dramatically reduces both eye appeal and collector value.
+
+### What is the best way to preserve a copper coin after cleaning?
+
+ Make sure the coin is completely dry first, then optionally apply a very thin layer of microcrystalline wax such as Renaissance Wax. It protects the surface from moisture and handling oils while helping faint lettering stand out clearly.
