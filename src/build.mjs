@@ -220,7 +220,7 @@ function footer() {
       ${cols}
     </div>
     <p class="footer__disclosure"><strong>Affiliate disclosure.</strong> ${esc(DISCLOSURE)}</p>
-    <div class="footer__legal"><span>© ${new Date().getFullYear()} Paul Cee Metal Detecting · Loxley Media</span><span><a href="${pageUrl('privacy')}">Privacy &amp; cookies</a> · <a href="${pageUrl('links')}">Useful links</a> · <a href="${url('blog/')}">Blog</a></span></div>
+    <div class="footer__legal"><span>© <span id="fy">${new Date().getFullYear()}</span> Paul Cee Metal Detecting · Loxley Media<script>document.getElementById("fy").textContent=new Date().getFullYear()</script></span><span><a href="${pageUrl('privacy')}">Privacy &amp; cookies</a> · <a href="${pageUrl('links')}">Useful links</a> · <a href="${url('blog/')}">Blog</a></span></div>
   </div>
 </footer>`;
 }
@@ -375,7 +375,12 @@ function renderPage(r) {
   const content = renderBlocks(r.blocks, { toc });
   const group = NAV.find(n => n.groups && n.groups.some(g => g.items.some(([s]) => s === r.slug)));
   const related = group ? group.groups.flatMap(g => g.items).filter(([s]) => s !== r.slug).slice(0, 6) : [];
-  const relPosts = posts.filter(p => r.slug.includes(p.topic.key.replace('minelab-', '')) || (p.topic.key.startsWith('minelab-') && r.slug.includes(p.topic.key.split('-').pop()))).slice(0, 4);
+  // Posts in the catch-all "Detecting" topic are related to nothing in particular, so they never appear here.
+  const pageTopic = topicOf({ category: '', title: `${h1} ${r.seo.title}`, slug: r.slug, topicKey: null });
+  const relPosts = posts.filter(p => p.topic.key !== 'detecting'
+    && (p.topic.key === pageTopic.key
+      || r.slug.includes(p.topic.key.replace('minelab-', ''))
+      || (p.topic.key.startsWith('minelab-') && r.slug.includes(p.topic.key.split('-').pop())))).slice(0, 4);
   const text = `${h1} ${r.seo.title}`;
   const gear = productsFor(text, 3);
   const ytGroup = YT.groups.find(g => g.hub === r.slug) || YT.groups.find(g => g.key !== 'more' && g.re.test(text));
