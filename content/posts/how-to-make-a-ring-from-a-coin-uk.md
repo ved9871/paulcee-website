@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /blog/how-to-make-a-ring-from-a-coin-a-uk-beginner-s-guide/
 title: "How to Make a Ring From a Coin: A UK Beginner's Guide"
 datePublished: 2026-12-31T09:05:00
 draft: true
@@ -27,7 +29,7 @@ seo:
 
 > Quick Summary: Turning an old British coin into a double-sided ring involves annealing the metal with a torch, punching and deburring a centred hole, folding it into a cone, and stretching it to your UK ring size on a steel mandrel. Pre-1947 British silver coins (like florins, shillings, and half crowns) offer the best balance of softness and cost, while pre-1971 bronze pennies are ideal for cheap practice. Starter hand tools typically cost around £45–£95 in the UK.
 
-Turning an old coin into a piece of wearable jewellery is a craft that blends British history with hands-on metalwork. Unlike hammering a coin flat into a spoon-style ring, the folded coin ring method pushes the centre outward so the original date, lettering, and border wrap neatly around the outside and inside of the band.
+Turning an **old coin** into a piece of _wearable jewellery_ is a craft that blends British history with hands-on metalwork. Unlike hammering a coin flat into a spoon-style ring, the folded coin ring method pushes the centre outward so the original date, lettering, and border wrap neatly around the outside and inside of the band.
 
 Whether you are crafting a keepsake from a meaningful pre-decimal year or trying silversmithing for the first time, this guide walks you through choosing the right UK coins, the tools and approximate costs, and every step from raw coin to polished ring.
 
@@ -37,13 +39,10 @@ Whether you are crafting a keepsake from a meaningful pre-decimal year or trying
 
 Picking the right coin makes a big difference to how smoothly the metal folds:
 
-Pre-1947 British silver (50% silver): The sweet spot for most UK makers. Coins like the florin (two shillings), half crown, shilling, and sixpence from 1920–1946 are affordable, easy to source from car boot sales or coin dealers, and soften predictably when heated.
-
-Pre-1920 British silver (92.5% sterling silver): Much softer and easier to fold, with a richer shine—though older dates can carry higher collector value, so check before you punch a rare one.
-
-Old bronze pennies & halfpennies (pre-1971): Ideal as cheap practice coins before you work on silver. Just bear in mind that copper and bronze can leave a slight greenish mark on skin unless you seal the inside band with clear jewellery lacquer or wax.
-
-Avoid post-1947 cupronickel coins for your first try: Standard post-war British silver-coloured coins (cupronickel) are much harder and more prone to cracking while learning. Also avoid zinc-core or plated modern coins, which tend to flake.
+- Pre-1947 British silver (50% silver): The sweet spot for most UK makers. Coins like the florin (two shillings), half crown, shilling, and sixpence from 1920–1946 are affordable, easy to source from car boot sales or coin dealers, and soften predictably when heated.
+- Pre-1920 British silver (92.5% sterling silver): Much softer and easier to fold, with a richer shine—though older dates can carry higher collector value, so check before you punch a rare one.
+- Old bronze pennies & halfpennies (pre-1971): Ideal as cheap practice coins before you work on silver. Just bear in mind that copper and bronze can leave a slight greenish mark on skin unless you seal the inside band with clear jewellery lacquer or wax.
+- Avoid post-1947 cupronickel coins for your first try: Standard post-war British silver-coloured coins (cupronickel) are much harder and more prone to cracking while learning. Also avoid zinc-core or plated modern coins, which tend to flake.
 
 ***
 
@@ -59,7 +58,9 @@ Half Crown (32.3 mm): Bold, wide statement ring (roughly UK sizes R–Z).
 
 Crown (38.6 mm): Very wide band; best attempted once you have a proper folding die set.
 
-A quick legal note for the UK: Under UK law (including the Coinage Act 1971), destroying or melting down current legal tender without permission is restricted. Stick to demonetised, pre-decimal, or vintage coins that are no longer in circulation.
+### A quick legal note for the UK: 
+
+Under UK law (including the Coinage Act 1971), destroying or melting down current legal tender without permission is restricted. Stick to demonetised, pre-decimal, or vintage coins that are no longer in circulation.
 
 ***
 
@@ -70,6 +71,8 @@ Depending on whether you want to try making a single ring on a budget or set up 
 Tier 1: Bare-Bones Beginner Setup (\~£45–£95)
 
 Best if you are testing the hobby on a pre-1971 bronze penny or a pre-1947 florin using hand tools. If you already own safety glasses, pliers, a drill, sandpaper, and a simple kitchen/DIY butane torch, your out-of-pocket spend can drop to around £30–£45.
+
+{{product key="cmd-cleaning-kit"}}
 
 | **Tool** | **What It's For** | **Approx. Cost (UK)** |
 | --- | --- | --- |
@@ -115,19 +118,32 @@ Heavy-duty hydraulic or arbor press: Replaces hand hammering on thick or tougher
 1. Anneal the Coin
 Metal work-hardens and becomes brittle as you bend it, so your first step is annealing (heating to soften it). Place the coin on a fireproof brick and heat it evenly with a butane torch until it reaches a dull cherry-red glow—be careful not to overheat and melt the fine surface details. Immediately drop it into cold water with tongs to quench it. Dry it off; it is now softer and ready to punch.
 
-![annealing a silver coin on a workbench with a heat torch on a fireproof block ](/img/blogs/coin-rings/annealing-vintage-british-coin-butane-torch.webp "small: Annealing a silver coin")
+![annealing a silver coin on a workbench with a heat torch on a fireproof block](/img/blogs/coin-rings/annealing-vintage-british-coin-butane-torch.webp "small: Annealing a silver coin")
 
-- Punch a Centred Hole
-<figure><img src="/img/blogs/coin-rings/vintage-uk-one-penny-punched-center-hole.webp" alt="A clean, centred hole is essential for keeping your coin ring an even width as it folds." title="small: Find the middle of a coin and make a hole"><figcaption>A clean, centred hole is essential for keeping your coin ring an even width as it folds.</figcaption></figure>
-- Find the exact centre of the coin so the finished band stays an even width all the way around. Use a centre punch or a self-centring coin punch set to cut a clean starter hole right through the middle. Typically, a hole between 6 mm and 13 mm works well depending on the coin size and your target band width.
-- Deburr and Smooth the Inside Edge.
-This is one of the most important steps for preventing cracks. Any tiny jagged nick on the inside edge of the hole can split open once you start stretching the coin. Use a deburring tool, round needle file, and fine wet-and-dry paper to smooth the inside rim until it feels completely smooth under your fingernail.
-- Fold the Coin Into a Cone
-Anneal and quench the coin a second time. Place it into a doming block or folding die, and gently tap a punch into the centre hole to start bending the coin walls downward. Go slowly and turn the coin as you work so it folds evenly. Once you hit roughly a 45-degree cone shape, anneal and quench it again to reduce stress fractures.
-- Stretch and Shape on a Ring Mandrel
-Slide the cone-shaped coin onto a UK-marked steel ring mandrel. Using a rawhide or nylon mallet (avoid a bare steel hammer, as it can flatten the coin's lettering), tap downward all around the thicker bottom edge to drive the band further down the mandrel.
+### 
 
 ***
+
+### 
+<figure><img src="/img/blogs/coin-rings/vintage-uk-one-penny-punched-center-hole.webp" alt="A clean, centred hole is essential for keeping your coin ring an even width as it folds." title="small: Find the middle of a coin and make a hole"><figcaption>A clean, centred hole is essential for keeping your coin ring an even width as it folds.</figcaption></figure>
+Making the Hole in the coin
+
+- Find the exact centre of the coin so the finished band stays an even width all the way around. Use a centre punch or a self-centring coin punch set to cut a clean starter hole right through the middle. Typically, a hole between 6 mm and 13 mm works well depending on the coin size and your target band width.
+
+- Deburr and Smooth the Inside Edge.
+This is one of the most important steps for preventing cracks. Any tiny jagged nick on the inside edge of the hole can split open once you start stretching the coin. Use a deburring tool, round needle file, and fine wet-and-dry paper to smooth the inside rim until it feels completely smooth under your fingernail.
+
+***
+
+![Close-up of a vintage copper penny with a neatly punched hole in the centre resting on a steel bench block beside a centre punch and jeweller's saw](/img/blogs/coin-rings/folding-uk-coin-doming-block-dapping-punch.webp "small: Punching the Centre Hole in a Vintage British Coin")
+
+Fold the Coin Into a Cone:
+Anneal and quench the coin a second time. Place it into a doming block or folding die, and gently tap a punch into the centre hole to start bending the coin walls downward. Go slowly and turn the coin as you work so it folds evenly. Once you hit roughly a 45-degree cone shape, anneal and quench it again to reduce stress fractures.
+
+***
+
+Stretch and Shape on a Ring Mandrel
+Slide the cone-shaped coin onto a UK-marked steel ring mandrel. Using a rawhide or nylon mallet (avoid a bare steel hammer, as it can flatten the coin's lettering), tap downward all around the thicker bottom edge to drive the band further down the mandrel.
 
 As the ring straightens from a cone into a cylindrical band, remove it from the mandrel, anneal it periodically whenever the metal feels stiff, and flip it upside down occasionally so both rims end up evenly balanced.
 
@@ -135,13 +151,18 @@ As the ring straightens from a cone into a cylindrical band, remove it from the 
 
 - Fine-Tune the Size and Shape
 Continue tapping the ring down the mandrel until it sits just shy of your desired UK ring size (for example, size N or R). If one side is slightly wider (a tapered band), gently tap only the narrower side or use a flat reducing die to bring the walls closer to parallel.
-- Sand, Antique, and Polish
+
+***
+
+Sand, Antique, and Polish
 <figure><img src="/img/blogs/coin-rings/coin-ring-polishing.webp" alt="Macro close-up photograph of a freshly polished handmade silver coin ring on dark slate, showing the embossed vintage lettering and wreath details wrapping around the band" title="small: Macro Close-Up of a Polished Handmade Coin Ring"><figcaption>Buffing the raised lettering while leaving the recessed background darker gives a coin ring its classic antique contrast.</figcaption></figure>
 
 ### Remove any fire scale and dull oxidation from the high points:
 
 - Smooth the rim edges: Run wet-and-dry sandpaper (400, then 800, then 1500+ grit) across the top and bottom edges and inside the band so the ring feels comfortable against the skin.
 - Polish the details: Buff the whole ring with fine steel wool and a dab of metal polish such as Silvo, Brasso, or Peek. The raised lettering and borders will brighten to a crisp shine, while the recessed areas stay slightly darker—giving the coin ring its signature antique contrast.
+
+{{product key="cmd-cleaning-kit"}}
 
 Optional seal: If you used a bronze, copper, or cupronickel coin, apply a thin coat of clear microcrystalline wax (such as Renaissance Wax) or clear jewellery sealant to help prevent tarnishing and skin discolouration.
 
@@ -183,6 +204,8 @@ Optional seal: If you used a bronze, copper, or cupronickel coin, apply a thin c
 
 Your first coin ring rarely turns out perfect—and that is half the charm. Start with an inexpensive pre-1971 bronze penny to get a feel for the torch and mallet before moving on to a meaningful pre-1947 silver florin or half crown. Once you get the rhythm of annealing, deburring, and slow folding, you can typically turn a forgotten bit of British history into an heirloom-quality band in an afternoon.
 
-![paul cee and crawfords metal detectors discount code](/img/blogs/crawfords-discount-code.webp "small: paul cee and crawfords metal detectors discount code")
+***
 
-Picking up detecting accessories in the UK? Use code PaulCee10 at Crawfords Metal Detectors online, in store, or over the phone to save on accessories (accessories only, not metal detectors).
+Picking up detecting accessories in the UK? Use **code PaulCee10** at [Crawfords Metal Detectors](https://crawfordsmd.com/) online, in store, or over the phone to save on accessories (accessories only, not metal detectors).
+
+[![paul cee and crawfords metal detectors discount code](/img/blogs/crawfords-discount-code.webp "small: paul cee and crawfords metal detectors discount code")](https://crawfordsmd.com/accessories-minelab)
