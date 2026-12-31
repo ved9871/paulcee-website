@@ -45,6 +45,8 @@ seo:
 
 If you have coins that have little value and you are not planning to collect or sell to a collector, you may wish to clean these for purely aesthetic reasons. It’s also up to you whether or not to clean extremely dirty coins. If a coin is so blackened or tarnished that its face is all but invisible, you may decide to accept the risk and clean it.
 
+Got a common pre-1971 bronze penny cleaned up and looking for a project? Read my step-by-step guide on **[how to make a ring from a coin](/blog/how-to-make-a-ring-from-a-coin-uk/)** to turn it into a wearable band.
+
 ***
 
 ## Clean old coins with water.
